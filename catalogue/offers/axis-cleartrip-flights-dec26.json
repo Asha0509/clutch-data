@@ -1,0 +1,26 @@
+{
+  "id": "axis-cleartrip-flights-dec26",
+  "bank": "Axis Bank",
+  "title": "Up to ₹700 off on Cleartrip domestic flights",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": []
+  },
+  "merchant": "cleartrip",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_flat",
+    "max_inr": 700
+  },
+  "valid": {
+    "from": "2026-12-01",
+    "to": "2026-12-31"
+  },
+  "promo_code": "CTADNAIR",
+  "source": {
+    "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-cleartrip-offer-on-axis-bank-cards.pdf",
+    "verified_at": "2026-12-01"
+  }
+}

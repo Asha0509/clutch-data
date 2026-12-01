@@ -1,0 +1,33 @@
+{
+  "id": "axis-tata-cliq-emi-dec26",
+  "bank": "Axis Bank",
+  "title": "12% instant discount at Tata CLiQ stores on credit card EMI, up to ₹1,500",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": []
+  },
+  "merchant": "tata-cliq",
+  "channels": [
+    "in_store"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 12,
+    "max_inr": 1500
+  },
+  "min_txn_inr": 10000,
+  "emi_only": true,
+  "limit": {
+    "per": "card",
+    "count": 1,
+    "period": "month"
+  },
+  "valid": {
+    "from": "2026-11-01",
+    "to": "2026-12-31"
+  },
+  "source": {
+    "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-tata-cliq-campaign-on-axis-bank-credit-card-on-emi.pdf",
+    "verified_at": "2026-12-01"
+  }
+}

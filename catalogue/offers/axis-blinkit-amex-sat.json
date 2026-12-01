@@ -1,0 +1,38 @@
+{
+  "id": "axis-blinkit-amex-sat",
+  "bank": "Axis Bank",
+  "title": "Up to ₹150 off on Blinkit (Axis Amex-network credit cards, Saturdays)",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [],
+    "networks": [
+      "amex"
+    ]
+  },
+  "merchant": "blinkit",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_flat",
+    "max_inr": 150
+  },
+  "min_txn_inr": 1500,
+  "limit": {
+    "per": "user",
+    "count": 1,
+    "period": "month"
+  },
+  "valid": {
+    "from": "2026-07-01",
+    "to": "2027-03-31",
+    "days_of_week": [
+      6
+    ]
+  },
+  "promo_code": "AMEXWEEKEND",
+  "source": {
+    "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-blinkit-offer-on-axis-bank-cards-mar-27.pdf",
+    "verified_at": "2026-12-01"
+  }
+}

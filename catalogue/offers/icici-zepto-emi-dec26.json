@@ -1,0 +1,33 @@
+{
+  "id": "icici-zepto-emi-dec26",
+  "bank": "ICICI Bank",
+  "title": "5% off on Zepto app on Credit Card EMI, up to ₹4,000",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": []
+  },
+  "merchant": "zepto",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 5,
+    "max_inr": 4000
+  },
+  "min_txn_inr": 3000,
+  "emi_only": true,
+  "limit": {
+    "per": "user",
+    "count": 1,
+    "period": "month"
+  },
+  "valid": {
+    "from": "2026-10-03",
+    "to": "2026-12-31"
+  },
+  "source": {
+    "url": "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf",
+    "verified_at": "2026-12-01"
+  }
+}

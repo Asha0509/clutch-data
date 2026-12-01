@@ -1,0 +1,39 @@
+{
+  "id": "icici-makemytrip-intl-flights-mon",
+  "bank": "ICICI Bank",
+  "title": "Up to 10% off international flights at MakeMyTrip on Mondays, up to ₹7,500",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [],
+    "excluded_card_ids": [
+      "icici-amazonpay"
+    ]
+  },
+  "merchant": "makemytrip",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 10,
+    "max_inr": 7500
+  },
+  "min_txn_inr": 15000,
+  "limit": {
+    "per": "card",
+    "count": 1,
+    "period": "month"
+  },
+  "valid": {
+    "from": "2026-10-01",
+    "to": "2026-12-31",
+    "days_of_week": [
+      1
+    ]
+  },
+  "promo_code": "MMTICICIINT",
+  "source": {
+    "url": "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf",
+    "verified_at": "2026-12-01"
+  }
+}

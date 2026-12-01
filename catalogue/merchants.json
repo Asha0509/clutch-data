@@ -65,6 +65,15 @@
   "category": "grocery"
  },
  {
+  "id": "blinkit",
+  "names": [
+   "Blinkit"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "grocery"
+ },
+ {
   "id": "bookmyshow",
   "names": [
    "BookMyShow"
@@ -110,6 +119,15 @@
   "upi_handles": [],
   "mcc": null,
   "category": "dining"
+ },
+ {
+  "id": "easemytrip",
+  "names": [
+   "EaseMyTrip"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
  },
  {
   "id": "fitpass",
@@ -163,6 +181,15 @@
   "names": [
    "IHCL",
    "Taj Hotels"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
+ },
+ {
+  "id": "makemytrip",
+  "names": [
+   "MakeMyTrip"
   ],
   "upi_handles": [],
   "mcc": null,
@@ -223,6 +250,15 @@
   "upi_handles": [],
   "mcc": null,
   "category": "dining"
+ },
+ {
+  "id": "reliance-digital",
+  "names": [
+   "Reliance Digital"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "electronics"
  },
  {
   "id": "sony-liv",
@@ -327,6 +363,15 @@
   "upi_handles": [],
   "mcc": null,
   "category": "travel"
+ },
+ {
+  "id": "zepto",
+  "names": [
+   "Zepto"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "grocery"
  },
  {
   "id": "zomato",

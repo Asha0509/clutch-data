@@ -1,0 +1,36 @@
+{
+  "id": "sbi-yatra-dec26",
+  "bank": "SBI Card",
+  "title": "Flat ₹1,000 off Yatra domestic flights on EMI (1 pax, min ₹5,000)",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [],
+    "excluded_card_ids": [
+      "sbi-cashback"
+    ]
+  },
+  "merchant": "yatra",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_flat",
+    "value_inr": 1000
+  },
+  "min_txn_inr": 5000,
+  "emi_only": true,
+  "limit": {
+    "per": "card",
+    "count": 1,
+    "period": "offer"
+  },
+  "valid": {
+    "from": "2026-12-01",
+    "to": "2026-12-31"
+  },
+  "promo_code": "YRSBICEMI",
+  "source": {
+    "url": "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page",
+    "verified_at": "2026-12-01"
+  }
+}

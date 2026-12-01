@@ -1,0 +1,32 @@
+{
+  "id": "sbi-amazon-dec26",
+  "bank": "SBI Card",
+  "title": "10% instant discount on Amazon EMI, up to ₹1,000 (min ₹5,000)",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [],
+    "excluded_card_ids": [
+      "sbi-cashback"
+    ]
+  },
+  "merchant": "amazon",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 10,
+    "max_inr": 1000
+  },
+  "min_txn_inr": 5000,
+  "emi_only": true,
+  "valid": {
+    "from": "2026-11-15",
+    "to": "2026-12-31"
+  },
+  "promo_code": null,
+  "source": {
+    "url": "https://www.sbicard.com/en/personal/offer/amazon-nov26.page",
+    "verified_at": "2026-12-01"
+  }
+}

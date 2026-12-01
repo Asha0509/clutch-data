@@ -48,6 +48,55 @@
   "last_modified": "Mon, 13 Jul 2026 12:25:09 GMT",
   "sha256": "f89c7202242642f7a79c8dbc07088db86025eadad73f9c4881341c92f78d9c8f"
  },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-blinkit-offer-on-axis-bank-cards-mar-27.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.axis.bank.in-2bfd1a133a.txt",
+  "last_modified": "Wed, 30 Sep 2026 14:59:46 GMT",
+  "sha256": "1c396297cd9229e8c93bd1097cff25955e4bf315de9dfdd2caa29736d424e4bc"
+ },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-cleartrip-offer-on-axis-bank-cards.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.axis.bank.in-87f8585b88.txt",
+  "last_modified": "Thu, 05 Nov 2026 12:52:03 GMT",
+  "sha256": "bee1bef527fc5e1f5c764dc471415936fa3ce17359a41410570cf47ff3f63803"
+ },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-makemytrip-wednesday-delights-offer-on-axis-bank-cards.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.axis.bank.in-e1f71ceb4a.txt",
+  "last_modified": "Tue, 06 Oct 2026 09:21:42 GMT",
+  "sha256": "24568f67f574a2db8cc384094e6d4895cb8fbffa4952c802e31aaed30941f2a9"
+ },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-swiggy-offer-on-axis-bank-cards-mar-27.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.axis.bank.in-d727c07df4.txt",
+  "last_modified": "Wed, 30 Sep 2026 14:59:53 GMT",
+  "sha256": "d9d860195a0ac30ac5c0b6737e4b380893009c7cf5238fb840131d4abcd14e8e"
+ },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-tata-cliq-campaign-on-axis-bank-credit-card-on-emi.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.axis.bank.in-8d7c2ce471.txt",
+  "last_modified": "Thu, 26 Nov 2026 14:11:50 GMT",
+  "sha256": "4a84e9fb31067d5afe4a6fcb3a30ad78e1724b52b2d75184be0fceccfb88e2d9"
+ },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-yatra-gold-offer-on-axis-bank-cards.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.axis.bank.in-059eca17b4.txt",
+  "last_modified": "Wed, 21 Oct 2026 10:12:54 GMT",
+  "sha256": "940c3cd25e4d50b5ca43065566d776b54399836b41dcde6bb8950143a99293a9"
+ },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-zomato-offer-on-axis-bank-cards-mar-27.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.axis.bank.in-50b8ccb27c.txt",
+  "last_modified": "Wed, 30 Sep 2026 14:59:50 GMT",
+  "sha256": "62fe2e14192f1fd294e21690bc33ec530db81e26d6b3f59b6603c676230d8859"
+ },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/faq-millennia.pdf": {
   "checked_at": "2026-12-01",
   "etag": "\"46cfa-64aff2863a9c0-gzip\"",
@@ -111,6 +160,13 @@
   "last_modified": "Wed, 25 Nov 2026 12:24:13 GMT",
   "sha256": "5dafc49d6ca66eb0ebefe49ad4da93c56e11bc70716ff19e2fb4e56cc42545e5"
  },
+ "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": "\"188275-6618b24cc9680\"",
+  "file": "text/www.icici.bank.in-14a01d5cd8.txt",
+  "last_modified": "Tue, 01 Dec 2026 04:41:46 GMT",
+  "sha256": "fc5245ccd3643fdeabf2bbe5aab50814e29297596481ee6d758c68c73346609b"
+ },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc-cc-gk-t.pdf": {
   "checked_at": "2026-12-01",
   "etag": "\"490ae-656a3e16dee80\"",
@@ -130,7 +186,7 @@
   "etag": null,
   "file": "text/www.icici.bank.in-ccc2b049eb.txt",
   "last_modified": null,
-  "sha256": "0252ea488c8d3bbc72ba78997ebed89957de991e75d111b68571c2e2518c3ab3"
+  "sha256": "6e5f1122a3d422a41621b72117f10f5c89cbf209855a5f8c8ed6fc8276747324"
  },
  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card-Communication-May-26.pdf": {
   "checked_at": "2026-12-01",
@@ -180,6 +236,27 @@
   "file": "text/www.sbicard.com-fcb24fd5c5.txt",
   "last_modified": null,
   "sha256": "47107482b961382c13af9f153cd9a70fa4a0aa81eefb001e0ea031a33e405b1a"
+ },
+ "https://www.sbicard.com/en/personal/offer/amazon-nov26.page": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-c83e5b7311.txt",
+  "last_modified": null,
+  "sha256": "fa9ef42f9b6421e1456c8ea7e4d1ffa976751f3cf5b87ba7d201a8ccb8a6a840"
+ },
+ "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-bc7369355b.txt",
+  "last_modified": null,
+  "sha256": "bda2730059185996d9f74e2ffb03d2aacbe7be269503e3c4c0280733963c1305"
+ },
+ "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-6809543678.txt",
+  "last_modified": null,
+  "sha256": "51103a6aa2e5d6035294dd528cb2206e5b6539215092bafe4071fa3d588b8127"
  },
  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simplyclick-sbi-card.json": {
   "checked_at": "2026-12-01",

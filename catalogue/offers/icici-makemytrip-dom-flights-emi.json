@@ -1,0 +1,37 @@
+{
+  "id": "icici-makemytrip-dom-flights-emi",
+  "bank": "ICICI Bank",
+  "title": "Up to 12% off domestic flights at MakeMyTrip on Credit Card EMI, up to ₹2,000",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [],
+    "excluded_card_ids": [
+      "icici-amazonpay"
+    ]
+  },
+  "merchant": "makemytrip",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 12,
+    "max_inr": 2000
+  },
+  "min_txn_inr": 4000,
+  "emi_only": true,
+  "limit": {
+    "per": "card",
+    "count": 1,
+    "period": "offer"
+  },
+  "valid": {
+    "from": "2026-10-01",
+    "to": "2026-12-31"
+  },
+  "promo_code": "ICICIEMI",
+  "source": {
+    "url": "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf",
+    "verified_at": "2026-12-01"
+  }
+}

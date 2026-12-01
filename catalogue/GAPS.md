@@ -75,3 +75,25 @@ Ten independent checkers re-read every cited source and found **0 mismatches**. 
 - idfc-first-millennia: the rent fee applies to domestic payments only.
 - axis-flipkart: "Stoga by FITPASS" is on the 4% preferred list but not in the merchant table.
 - axis-ace: tolls (MCC 4784) added to exclusions; gift cards have no MCC.
+
+## Offers (first entry, 2026-12-01)
+
+22 offers from the banks' own offer pages and T&C (ICICI 9, Axis 10, SBI 3). Checked against the
+sources by `validate_numbers.py` and reviewed in a PR.
+
+- **HDFC: 0 offers.** Its merchant listings are gift-voucher or SmartBuy-portal deals, need coupon
+  codes shown only on third-party pages, or apply to single products (iPhone 17 Pro at Croma). Nearly
+  all say "all cards except co-branded": enter future ones with
+  `excluded_card_ids: ["hdfc-swiggy", "hdfc-tata-neu-infinity"]`.
+- **EMI-only offers** (most SBI and ICICI ones) are listed but never added to a suggestion's value:
+  Clutch doesn't suggest EMI.
+- **"Up to ₹X off" with no percent** (Axis Swiggy, Zomato, Blinkit, Cleartrip and Yatra flights):
+  valued at ₹0 until the bank states the discount.
+- **"Up to X%"** (ICICI MakeMyTrip): stored as X%, which may overstate. These offers exclude the only
+  ICICI card in the catalogue (Amazon Pay), so no user sees them yet.
+- **Flights vs hotels, domestic vs international:** the schema can't tell them apart; the
+  category is only in the title. Offers apply at merchant level.
+- **Start dates:** Axis Cleartrip and Yatra state only an end date, so the start is the date we
+  verified the offer (2026-12-01).
+- **Product-limited offers** (a single phone model) are skipped. A `products` field would let them
+  be listed as display-only.

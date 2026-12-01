@@ -193,6 +193,12 @@ async def crawl(urls, state, client):
             failed.append({"url": url, "error": f"extract: {type(e).__name__}"})
             return
         digest = hashlib.sha256(text.encode()).hexdigest()
+        # A page that suddenly loses most of its text is usually a bot wall or
+        # an error page, not a real change: keep the old snapshot, flag it.
+        old_len = st.get("length") or 0
+        if old_len and len(text) < old_len * 0.3:
+            failed.append({"url": url, "error": f"text shrank {old_len} -> {len(text)} chars"})
+            return
         if digest != st.get("sha256"):
             (SNAP / "text").mkdir(parents=True, exist_ok=True)
             (SNAP / "text" / f"{slug(url)}.txt").write_text(f"{url}\n\n{text}\n", encoding="utf-8")
@@ -201,6 +207,7 @@ async def crawl(urls, state, client):
             "etag": r.headers.get("etag"),
             "last_modified": r.headers.get("last-modified"),
             "sha256": digest,
+            "length": len(text),
             "checked_at": today,
             "file": f"text/{slug(url)}.txt",
         }

@@ -70,3 +70,21 @@ def test_same_text_is_not_a_change(tmp_path, monkeypatch):
     url = "https://bank.example/a"
     assert run([url], state, handler, tmp_path, monkeypatch)[0] == [url]
     assert run([url], state, handler, tmp_path, monkeypatch)[0] == []
+
+
+def test_a_page_that_loses_most_text_is_flagged_not_saved(tmp_path, monkeypatch):
+    body = {"text": "<p>" + "offer terms " * 200 + "</p>"}
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404)
+        return httpx.Response(200, headers={"content-type": "text/html"}, text=body["text"])
+
+    state = {}
+    url = "https://bank.example/offer"
+    assert run([url], state, handler, tmp_path, monkeypatch)[0] == [url]
+    body["text"] = "<p>Login</p>"  # bot wall
+    changed, failed = run([url], state, handler, tmp_path, monkeypatch)
+    assert changed == []
+    assert "shrank" in failed[0]["error"]
+    assert "offer terms" in (tmp_path / state[url]["file"]).read_text()

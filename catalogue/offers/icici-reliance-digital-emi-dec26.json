@@ -1,0 +1,33 @@
+{
+  "id": "icici-reliance-digital-emi-dec26",
+  "bank": "ICICI Bank",
+  "title": "5% instant discount at Reliance Digital stores on Credit Card EMI, up to ₹12,500",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": []
+  },
+  "merchant": "reliance-digital",
+  "channels": [
+    "in_store"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 5,
+    "max_inr": 12500
+  },
+  "min_txn_inr": 10000,
+  "emi_only": true,
+  "limit": {
+    "per": "card",
+    "count": 1,
+    "period": "month"
+  },
+  "valid": {
+    "from": "2026-10-01",
+    "to": "2026-12-31"
+  },
+  "source": {
+    "url": "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf",
+    "verified_at": "2026-12-01"
+  }
+}

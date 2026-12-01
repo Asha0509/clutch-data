@@ -1,0 +1,34 @@
+{
+  "id": "icici-easemytrip-dom-emi-dec26",
+  "bank": "ICICI Bank",
+  "title": "12% off domestic flights & hotels at EaseMyTrip on Credit Card EMI, up to ₹1,500",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": []
+  },
+  "merchant": "easemytrip",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 12,
+    "max_inr": 1500
+  },
+  "min_txn_inr": 5000,
+  "emi_only": true,
+  "limit": {
+    "per": "card",
+    "count": 1,
+    "period": "month"
+  },
+  "valid": {
+    "from": "2026-10-01",
+    "to": "2026-12-31"
+  },
+  "promo_code": "ICICIEMI",
+  "source": {
+    "url": "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf",
+    "verified_at": "2026-12-01"
+  }
+}
