@@ -16,6 +16,17 @@
   "earn": [
     {
       "match": {
+        "international": true
+      },
+      "label": "No rewards on international spends",
+      "rate_pct": 0,
+      "source": {
+        "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/tc-for-amazon-pay-credit-card.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
         "merchants": [
           "amazon"
         ]

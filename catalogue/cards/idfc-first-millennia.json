@@ -16,6 +16,18 @@
   "earn": [
     {
       "match": {
+        "international": true
+      },
+      "label": "10 points per ₹200 on international spends",
+      "points": 10,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card-Communication-May-26.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
         "mccs": [
           "5812",
           "5813",

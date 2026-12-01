@@ -38,7 +38,7 @@ These are bank rules we know about but can't model. Each is under-counted or ove
 | Fees that start once a **cycle or monthly total** passes a threshold | almost all | **Modelled** for HDFC (monthly, fee on the whole total). SBI/Axis: basis not stated, still per payment | `surcharges[].period_threshold_inr` + `basis` |
 | Flat-rupee fees (₹199 on rent) | sbi-cashback, sbi-simplyclick | **Modelled** (`surcharges[].flat_inr`) | Done |
 | Fee caps (1% up to ₹3,000 / ₹4,999) | hdfc-millennia, hdfc-swiggy, hdfc-tata-neu-infinity | **Modelled** (`surcharges[].max_inr`) | Done |
-| International spends: no rewards (ICICI) / 10X (IDFC) | icici-amazonpay, idfc-first-millennia | Base rate | `match.international` + `international_no_rewards` |
+| International spends: no rewards (ICICI) / 10X (IDFC) | icici-amazonpay, idfc-first-millennia | **Modelled** (`match.international`) | Done |
 | Bonus for N transactions a month (Amex: 4 × ₹1,500) | amex-mrcc | Not counted | A transaction-count milestone type |
 | Per-payment tiers (UPI 1X up to ₹2,000, 3X above) | idfc-first-millennia | No UPI rule | `earn[].tiers` |
 | Caps on the cardholder's **statement quarter** | axis-flipkart | Uses the calendar quarter | `period: statement_quarter` |
