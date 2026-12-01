@@ -56,3 +56,5 @@ Verified 2026-11-30. HDFC now serves its site from `hdfc.bank.in` (the RBI-manda
 - "Cash Advances" -> 6010, 6011, 6012, 6051 (EMI/cash/quasi-cash row)
 - Utility surcharge -> 4900
 - "No minimum transaction value for earning" (FAQ Q8) -> `min_txn_inr: 0`
+
+- **2026-12-01:** Uber 5% now limited to MCC 4121 (`match.require_all`); other Uber spends earn 1%.

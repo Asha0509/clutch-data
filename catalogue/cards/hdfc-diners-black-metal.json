@@ -17,6 +17,27 @@
   "earn": [
     {
       "match": {
+        "mccs": [
+          "5812",
+          "5813",
+          "5814"
+        ],
+        "days_of_week": [
+          6,
+          7
+        ]
+      },
+      "label": "10 points per ₹150 on weekend dining (2X)",
+      "points": 10,
+      "per_inr": 150,
+      "min_txn_inr": 150,
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/diners-club-black-metal-edition-credit-card/diners-club-metal-tandc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
         "categories": [
           "insurance"
         ]

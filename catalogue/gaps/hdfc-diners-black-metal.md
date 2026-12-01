@@ -51,3 +51,5 @@ Sources used:
 - Surcharges (MITC, all consumer cards): rent 1% max ₹4,999/txn; fuel 1% on txns above ₹15,000 (fee on whole
   amount, max ₹4,999); utilities 1% on the month's total once > ₹50,000 (max ₹4,999/month); wallet loads 1% on
   the month's total once > ₹10,000 (max ₹4,999/month). Monthly caps stored as `max_inr`.
+
+- **2026-12-01:** Weekend-dining 2X now modelled (`match.days_of_week: [6, 7]`, MCC 5812/5813/5814, min ₹150).

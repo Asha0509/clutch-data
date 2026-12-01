@@ -24,11 +24,28 @@
           "sony-liv",
           "swiggy",
           "tata-cliq",
-          "uber",
           "zomato"
         ]
       },
       "label": "5% cashback on Amazon, Flipkart, Myntra, Swiggy, Zomato, Uber and 4 more",
+      "rate_pct": 5,
+      "cap_id": "five-pct",
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "match": {
+        "merchants": [
+          "uber"
+        ],
+        "mccs": [
+          "4121"
+        ],
+        "require_all": true
+      },
+      "label": "5% cashback on Uber rides (MCC 4121)",
       "rate_pct": 5,
       "cap_id": "five-pct",
       "source": {
