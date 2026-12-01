@@ -1,6 +1,6 @@
 {
- "version": "2026.12.01-5",
- "generated_at": "2026-12-01T08:43:40Z",
+ "version": "2026.12.01-6",
+ "generated_at": "2026-12-01T08:47:13Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -1728,6 +1728,17 @@
    "earn": [
     {
      "match": {
+      "international": true
+     },
+     "label": "No rewards on international spends",
+     "rate_pct": 0,
+     "source": {
+      "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/tc-for-amazon-pay-credit-card.pdf",
+      "verified_at": "2026-12-01"
+     }
+    },
+    {
+     "match": {
       "merchants": [
        "amazon"
       ]
@@ -1953,6 +1964,18 @@
     }
    },
    "earn": [
+    {
+     "match": {
+      "international": true
+     },
+     "label": "10 points per ₹200 on international spends",
+     "points": 10,
+     "per_inr": 200,
+     "source": {
+      "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card-Communication-May-26.pdf",
+      "verified_at": "2026-12-01"
+     }
+    },
     {
      "match": {
       "mccs": [
