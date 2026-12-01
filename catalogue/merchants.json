@@ -27,6 +27,15 @@
   "category": "fashion"
  },
  {
+  "id": "akasa-air",
+  "names": [
+   "Akasa Air"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
+ },
+ {
   "id": "amazon",
   "names": [
    "Amazon",
@@ -55,6 +64,26 @@
   "category": "pharmacy"
  },
  {
+  "id": "axis-travel-edge",
+  "names": [
+   "Axis Bank Travel EDGE",
+   "Travel EDGE"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
+ },
+ {
+  "id": "bharat-gas",
+  "names": [
+   "Bharat Gas",
+   "BharatGas"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "utilities"
+ },
+ {
   "id": "bigbasket",
   "names": [
    "bigbasket",
@@ -81,6 +110,16 @@
   "upi_handles": [],
   "mcc": null,
   "category": "entertainment"
+ },
+ {
+  "id": "bpcl",
+  "names": [
+   "BPCL",
+   "Bharat Petroleum"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "fuel"
  },
  {
   "id": "cleartrip",
@@ -190,6 +229,16 @@
   "names": [
    "IHCL",
    "Taj Hotels"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
+ },
+ {
+  "id": "indigo",
+  "names": [
+   "IndiGo",
+   "InterGlobe Aviation"
   ],
   "upi_handles": [],
   "mcc": null,
@@ -308,6 +357,15 @@
   "upi_handles": [],
   "mcc": null,
   "category": "entertainment"
+ },
+ {
+  "id": "spicejet",
+  "names": [
+   "SpiceJet"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
  },
  {
   "id": "swiggy",

@@ -1,0 +1,272 @@
+{
+  "id": "sbi-bpcl-octane",
+  "bank": "SBI Card",
+  "name": "BPCL SBI Card OCTANE",
+  "networks": [
+    "visa",
+    "rupay"
+  ],
+  "fee": {
+    "annual_inr": 1499,
+    "joining_inr": 1499,
+    "waiver_spend_inr": 200000,
+    "source": {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "merchants": [
+          "bpcl"
+        ],
+        "channels": [
+          "upi"
+        ]
+      },
+      "label": "No points on BPCL fuel paid by UPI (RuPay credit card)",
+      "rate_pct": 0,
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "merchants": [
+          "bharat-gas"
+        ]
+      },
+      "label": "25 points per ₹100 on Bharat Gas LPG bookings (website & app)",
+      "points": 25,
+      "per_inr": 100,
+      "cap_id": "bharat-gas",
+      "ignores_exclusions": true,
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "merchants": [
+          "bpcl"
+        ]
+      },
+      "label": "25 points per ₹100 at BPCL fuel & lubricants (6.25% back)",
+      "points": 25,
+      "per_inr": 100,
+      "cap_id": "bpcl",
+      "ignores_exclusions": true,
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "merchants": [
+          "metro-cash-carry",
+          "walmart"
+        ]
+      },
+      "label": "1 point per ₹100 at Metro Cash & Carry, Walmart (no 10X)",
+      "points": 1,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "5411",
+          "5311",
+          "7832",
+          "7922",
+          "5812",
+          "5813",
+          "5814"
+        ]
+      },
+      "label": "10 points per ₹100 on groceries, departmental stores, movies, dining",
+      "points": 10,
+      "per_inr": 100,
+      "cap_id": "accelerated",
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1 point per ₹100 on other spends (not fuel)",
+      "points": 1,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "bpcl",
+      "period": "statement_cycle",
+      "limit_points": 2500,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "bharat-gas",
+      "period": "statement_cycle",
+      "limit_points": 500,
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "accelerated",
+      "period": "calendar_month",
+      "limit_points": 7500,
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983",
+    "6513",
+    "6540",
+    "6541"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "flat_inr": 199,
+      "label": "₹199 fee on each rent payment",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "6540",
+        "6541"
+      ],
+      "pct": 1,
+      "min_txn_inr": 1000,
+      "label": "1% fee on wallet loads above ₹1,000",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "4111",
+        "4784",
+        "4131"
+      ],
+      "pct": 1,
+      "min_txn_inr": 30000,
+      "label": "1% fee on transport spends above ₹30,000",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "4900"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all utility bills once they pass ₹50,000 in a cycle",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "5172",
+        "5541",
+        "5542",
+        "5983"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all fuel once it passes ₹50,000 in a cycle",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "id": "y-3l",
+      "spend_inr": 300000,
+      "period": "fee_year",
+      "value_inr": 2000,
+      "label": "₹2,000 e-gift voucher (Aditya Birla Fashion, Yatra or Hush Puppies) at ₹3 lakh yearly spend",
+      "source": {
+        "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "vouchers": 0.25
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "verified_at": "2026-12-01"
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "max_txn_inr": 4000,
+    "max_per_cycle_inr": 100,
+    "merchants": [
+      "bpcl"
+    ],
+    "source": {
+      "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+      "verified_at": "2026-12-01"
+    }
+  }
+}

@@ -1,0 +1,635 @@
+https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json
+
+{
+ "locale": "en",
+ "categoryLookup": {
+  "category": "travel-and-fuel"
+ },
+ "tagLookup": {
+  "tag": "trending"
+ },
+ "filterBenefitsLookup": [
+  {
+   "filterBenefits": "airport-lounge-access"
+  },
+  {
+   "filterBenefits": "milestone-benefits"
+  },
+  {
+   "filterBenefits": "co-branded-perks"
+  },
+  {
+   "filterBenefits": "upi-payments"
+  }
+ ],
+ "monthlyIncomeRangeLookup": {
+  "monthlyIncomeRange": "50k-99k"
+ },
+ "isVerticalCardImage": "yes",
+ "isCoreCard": "no",
+ "cardImage": "/static-resources/img/card/card-face-assets/for-website/front/vertical/horizontal-converted-to-vertical/bpcl-octane-vertical.png",
+ "cardImageAltText": "bpcl octane front",
+ "cardBackSideImage": "/static-resources/img/card-face/back/horizontal/bpcl-octane-back.png",
+ "cardBackSideImageAltText": "bpcl octane back",
+ "cardKeyPoints": {
+  "keyPointsIconLookup": [
+   {
+    "keyPointsIcon": "10x-reward-points",
+    "keyPointsText": "Get 6000 bonus reward points worth Rs.1,500 as welcome gift"
+   },
+   {
+    "keyPointsIcon": "card-cashback",
+    "keyPointsText": "Enjoy 7.25% value back on BPCL purchases"
+   },
+   {
+    "keyPointsIcon": "lounge-benefits",
+    "keyPointsText": "4 complimentary domestic VISA lounge visits per calendar year "
+   }
+  ]
+ },
+ "cardKeyHighlights": {
+  "keyHighlightsLookup": [
+   {
+    "keyHighlights": "reward-benefits"
+   },
+   {
+    "keyHighlights": "milestone-benefits"
+   },
+   {
+    "keyHighlights": "value-back-benefits"
+   }
+  ]
+ },
+ "ctaSection": [
+  {
+   "ctaText": "APPLY NOW",
+   "ctaView": "primary",
+   "ctaTarget": "_blank",
+   "urlType": "external",
+   "internalurl": "https://www.sbicard.com/sprint/bpcl-octane",
+   "externalurl": "/sprint/c/bpcl-octane?CS=sbic&GEMID1=bpcl_octane_home_product_catalog_eapply&GEMID2=org_rp",
+   "popupid": ""
+  },
+  {
+   "ctaText": "SEE BENEFITS",
+   "ctaView": "secondary",
+   "ctaTarget": "_self",
+   "urlType": "external",
+   "internalurl": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+   "externalurl": "/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+   "popupid": ""
+  }
+ ],
+ "isCompare": "yes",
+ "isOnline": "yes",
+ "isVisibleOnWebsite": "yes",
+ "cardLaunchDate": "2020-12-15 00:00:00",
+ "productType": "BPCO",
+ "themeInfoLookup": {
+  "themeInfo": "card-elite-black-without-golden dark-template"
+ },
+ "leftBannerSection": {
+  "cardTitle": "BPCL SBI Card OCTANE",
+  "cardSubTitle": "Get more smiles per mile",
+  "bestForLabel": "Best For",
+  "bestForLookup": [
+   {
+    "bestFor": "fuel-reward-benefits"
+   },
+   {
+    "bestFor": "milestone-benefits"
+   },
+   {
+    "bestFor": "value-back-benefits"
+   }
+  ],
+  "bestForMoreText": "Make each mile memorable with exclusive Value Back and Rewards",
+  "labelLookup": [
+   {
+    "label": "best-for-more-label"
+   },
+   {
+    "label": "best-for-less-label"
+   }
+  ],
+  "ctaSection": {
+   "ctaText": "APPLY NOW",
+   "ctaView": "primary",
+   "ctaTarget": "_blank",
+   "urlType": "external",
+   "internalurl": "https://www.sbicard.com/sprint/bpcl-octane",
+   "externalurl": "/sprint/c/bpcl-octane?CS=sbic&GEMID1=bpcl_octane_home_product_catalog_eapply&GEMID2=org_rp",
+   "popupid": ""
+  },
+  "isVerticalCardImage": "no",
+  "cardImage": "/static-resources/img/card-face/front/horizontal/bpcl-octane-sbi-card.png",
+  "cardImageAltText": "bpcl octane card front",
+  "cardBackSideImage": "/static-resources/img/card-face/back/horizontal/bpcl-octane-back.png",
+  "cardBackSideImageAltText": "bpcl octane card back",
+  "backgroundImage": "/static-resources/img/card/product-detail-assets/all-other-cards-left-banners/bpcl-octane-sbi-card/bpcl-octane.jpg",
+  "backgroundImageAltText": "background image",
+  "isFloralImage": "no",
+  "leftFloralImage": "",
+  "leftFloralImageAltText": "",
+  "rightFloralImage": "",
+  "rightFloralImageAltText": ""
+ },
+ "subNavigationContainer": {
+  "subNavigationLookup": [
+   {
+    "subNavigation": "benefits"
+   },
+   {
+    "subNavigation": "privileges"
+   },
+   {
+    "subNavigation": "rewards"
+   },
+   {
+    "subNavigation": "fees"
+   },
+   {
+    "subNavigation": "features"
+   }
+  ]
+ },
+ "keyBenefitsContainer": {
+  "title1": "Key",
+  "title2": "BENEFITS",
+  "keyBenefitsLookup": [
+   {
+    "keyBenefits": "reward-points",
+    "benefitsText": "Get 6000 bonus reward points worth Rs. 1,500 as welcome gift"
+   },
+   {
+    "keyBenefits": "card-cashback",
+    "benefitsText": "Enjoy 7.25% value back on BPCL purchases"
+   },
+   {
+    "keyBenefits": "lounge-benefits",
+    "benefitsText": "4 Complimentary domestic VISA lounge visits per calendar year"
+   }
+  ],
+  "cardImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/travel-and-fuel/key-benefits-desktop.jpg",
+  "cardImageAltText": "key benefits"
+ },
+ "exclusivePrivilegesContainer": {
+  "title1": "Exclusive",
+  "title2": "PRIVILEGES",
+  "exclusivePrivilegesLookup": [
+   {
+    "exclusivePrivileges": "welcome-benefits",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Get 6000 bonus reward points worth Rs. 1,500 on payment of Annual Fee"
+    },
+    "backCard": {
+     "list": "Reward points will be credited to cardholders Account within 30 days of annual fee payment"
+    },
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "value-back-benefits",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Enjoy 7.25% value back ~25X Reward Points on fuel purchases at BPCL petrol pumps. Maximum 2,500 Reward points per billing cycle"
+    },
+    "backCard": {
+     "list": "6.25% + 1% Fuel surcharge waiver on every BPCL transaction up to Rs. 4,000 (exclusive of GST and other Charges)"
+    },
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "reward-benefits",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "25 Reward points on every Rs. 100 spent at BPCL Fuel, Lubricants & Bharat Gas (Website and app only)"
+    },
+    "backCard": {
+     "list": "10 Reward points on every Rs. 100 spent at Dining, Departmental sties, Grocery & movies (Up to 7,500 Reward Points per month)"
+    },
+    "moreCard": [
+     {
+      "list": "25 Reward Points on every Rs. 100 spent at BPCL Fuel, Lubricants & Bharat Gas (Website and app only)"
+     },
+     {
+      "list": "10 Reward Points on every Rs. 100 spent at Dining, Departmental Stores, Grocery & Movies (Up to 7,500 Reward Points per month)"
+     },
+     {
+      "list": "1 Reward point per Rs. 100 spent on other retail purchases (except Mobile wallet upload & Non-BPCL fuel spends)."
+     },
+     {
+      "list": "25 Reward Points on every Rs. 100 spent on Bharat Gas (Website and app only). Capped at 500 Reward Points per billing cycle"
+     },
+     {
+      "list": "4 Reward Points = Re. 1"
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "milestone-benefits",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "e-Gift Vouchers worth Rs. 2,000 from Aditya Birla fashion or Yatra or Hush Puppies on annual spend of Rs. 3 Lakhs."
+    },
+    "backCard": {
+     "list": "Aditya Birla fashion Voucher can be redeemed at the following brand stores - Louis Philippe, Van Heusen, Allen Solly, Peter England, Planet fashion, and Simon Carter"
+    },
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "lounge-benefits",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "4 complimentary domestic lounge visits per calendar year (max. 1 visit per quarter)"
+     },
+     {
+      "list": "For list of lounges, <a href=\"https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page\"> click here</a> "
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "fuel-surcharge-waiver",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Enjoy a 1% fuel surcharge waiver across all BPCL petrol pumps in India (applicable only on swiping card at POS machines),on transactions up to Rs. 4,000"
+    },
+    "backCard": {
+     "list": "Maximum waiver of Rs. 100 per statement cycle, per credit card account, which is equivalent to an annual savings of Rs. 1,200."
+    },
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "other-benefits",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "Complimentary Fraud Liability cover of 1 Lakh"
+     },
+     {
+      "list": "Spend Based fee reversal benefit on annual spends of 2 Lakhs."
+     },
+     {
+      "list": "Spend based Renewal fee will be reversed within 30 days from Annual fee charged date."
+     }
+    ],
+    "backCard": [
+     {
+      "list": "Instant Redemption of Reward Points at select BPCL petrol pumps."
+     },
+     {
+      "list": "Redeem Rewards Points at Shop n Smile Rewards Catalogue."
+     }
+    ],
+    "moreCard": [
+     {
+      "list": "Complimentary Fraud Liability cover of 1 Lakh"
+     },
+     {
+      "list": "Spend Based fee reversal benefit on annual spends of 2 lakhs."
+     },
+     {
+      "list": "Instant Redemption of Reward Points at select BPCL petrol pumps."
+     },
+     {
+      "list": "Redeem Rewards Points at Shop n Smile Rewards Catalogue."
+     },
+     {
+      "list": "Retail <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/cards/ro-list-for-pos-redemption.pdf\"> outlet list</a> for POS redemption"
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/travel/Steps to Use BPCL Fuel E-Voucher.pdf\">Click here</a> For Steps to redeem BPCL Fuel e-voucher at BPCL Retail Outlet"
+     }
+    ],
+    "compareText": ""
+   }
+  ],
+  "mobileExclusivePrivilegesImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/travel-and-fuel/exclusive-privileges-mobile.jpg",
+  "mobileExclusivePrivilegesImageText": "exclusive privileges mobile image",
+  "mobileSmallImage": "/static-resources/img/exlusive-privilage-small.png",
+  "mobileSmallImageText": "exclusive privilege small image",
+  "mobileLargeImage": "/static-resources/img/exlusive-privilage-large.png",
+  "mobileLargeImageText": "exclusive privilege large image",
+  "labelLookup": [
+   {
+    "label": "exclusive-privileges-more"
+   },
+   {
+    "label": "exclusive-privileges-less"
+   }
+  ]
+ },
+ "exploreRewardsContainer": {
+  "title1": "Explore",
+  "title2": "REWARDS",
+  "exploreRewardsLookup": [
+   {
+    "exploreRewards": "milestone-benefits",
+    "listType": "bullet",
+    "description": [
+     {
+      "list": "e-Gift Vouchers worth Rs. 2,000 from Aditya Birla fashion or Yatra or Bata/ hush Puppies on annual spend of Rs. 3 Lakhs."
+     },
+     {
+      "list": "Aditya Birla fashion Voucher can be redeemed at the following brand stores - Louis Philippe, Van Heusen, Allen Solly, Peter England, Planet fashion, and Simon Carter"
+     }
+    ],
+    "bonusRewardsImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/travel-and-fuel/exclusive-milestone.png",
+    "bonusRewardsImageAltText": "reward bg",
+    "milestoneNumber": [
+     {
+      "rewardTitle": "Waiver",
+      "rewardSubTitle": "of Renewal Fee",
+      "milestoneLabels": "2 Lakhs"
+     },
+     {
+      "rewardTitle": "Rs. 2000",
+      "rewardSubTitle": "e-Gift Vouchers",
+      "milestoneLabels": "3 Lakhs"
+     }
+    ]
+   },
+   {
+    "exploreRewards": "reward-benefits",
+    "listType": "bullet",
+    "description": [
+     {
+      "list": "25 Reward Points on every Rs. 100 spent at BPCL Fuel, Lubricants & Bharat Gas (Website and app only"
+     },
+     {
+      "list": "10 Reward points on every Rs. 100 spent at Dining, Departmental sties, Grocery & movies (Up to 7,500 Reward Points per month)"
+     },
+     {
+      "list": "1 reward point per Rs. 100 spent on other retail purchase (except Mobile wallet upload & Non-BPCL fuel spends)"
+     },
+     {
+      "list": "25 Reward Points on every Rs. 100 spent on Bharat Gas (Website and app only). Capped at 500 Reward Points per billing cycle"
+     },
+     {
+      "list": "4 Reward Points = Re. 1"
+     }
+    ],
+    "bonusRewardsImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/travel-and-fuel/exclusive-rewards.png",
+    "bonusRewardsImageAltText": "reward bg"
+   }
+  ]
+ },
+ "feesAndChargesContainer": {
+  "title1": "Credit Card",
+  "title2": "FEES & CHARGES",
+  "annualFeeLabel": "Annual Fee: Rs. ",
+  "annualFeeAmount": "1499",
+  "taxesLabel": "taxes",
+  "zeroFeeLabel": "",
+  "renewalFeeLabel": "Renewal Fee (per annum): Rs.",
+  "renewalFeeAmount": "1499",
+  "feesAndChargesSection": [
+   {
+    "tabLabel": "Fees & Charges",
+    "tabIconImage": "/static-resources/img/product/tab-rupee.svg",
+    "tabIconImageAltText": "tab rupee",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "section image",
+    "descriptionSection": [
+     {
+      "title": "Fees",
+      "listType": "bullet",
+      "description": [
+       {
+        "list": "Annual Fee: Rs. 1,499 + taxes"
+       },
+       {
+        "list": "Renewal Fee (per annum): Rs. 1,499 + taxes"
+       },
+       {
+        "list": "Renewal Fee is reversible if annual spend for last year ≥ Rs. 200,000"
+       },
+       {
+        "list": "Add-on Fee (per annum): Nil"
+       }
+      ]
+     },
+     {
+      "title": "Fees and Charges",
+      "listType": "bullet",
+      "description": {
+       "list": "For information regarding fees and other applicable charges, please refer to the <a href=\"https://www.sbicard.com/en/most-important-terms-and-conditions.page\"> Most Important Terms & Conditions</a>\n "
+      }
+     }
+    ]
+   },
+   {
+    "tabLabel": "FAQs",
+    "tabIconImage": "/static-resources/img/product/tab-faq.svg",
+    "tabIconImageAltText": "tab faq",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "section image",
+    "descriptionSection": {
+     "title": "FAQs",
+     "listType": "bullet",
+     "description": [
+      {
+       "list": "<b>What is Joining Fee and Renewal Fee of the card?</b></br>\nThe Joining Fee of the card is Rs. 1,499 + taxes. The Renewal Fee is Rs. 1,499 + taxes from second year onwards. Renewal Fee is reversible if the annual spend for last year ≥ Rs. 200,000.\n"
+      },
+      {
+       "list": "<b>Can I use my card internationally?</b></br>\nYes, you can use your BPCL SBI Card OCTANE at over 24 million outlets across the globe, including 3,25,000 outlets in India. You can make payments at any outlet that accepts Visa or MasterCard.\n"
+      },
+      {
+       "list": "<b>How can I apply for the card?</b></br>\nYou can apply for an SBI Credit Card through our Website <a href=\"https://www.sbicard.com/en/eapply.page\">sbicard.com</a> or via our Chatbot ILA. Alternatively, you can call SBI Card Helpline 39 02 02 02 (prefix your city STD code) or visit the nearest SBI branch."
+      }
+     ]
+    }
+   },
+   {
+    "tabLabel": "Things To Know",
+    "tabIconImage": "Things To Know",
+    "tabIconImageAltText": "/static-resources/img/img/things-to-know-icon.svg",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "Things To Know",
+    "descriptionSection": {
+     "title": "Things To Know",
+     "listType": "bullet",
+     "description": [
+      {
+       "list": "Cheques payable outside clearing the zones are not accepted. We accept payment through local cheques or drafts payable in Delhi only."
+      },
+      {
+       "list": "All taxes would be charged as applicable on all the above Fees, Interest & Charges."
+      },
+      {
+       "list": "The value proposition of the co-brand product may be funded jointly by SBI Card and the co-brand partner basis the financial arrangement between both the parties. Accordingly, there may be fee and revenue sharing between the two parties."
+      },
+      {
+       "list": "Your continued use of the card will be deemed acceptance of amendments in all Terms and Conditions"
+      },
+      {
+       "list": "For assistance, please call SBI Card Helpline at : Dial 1860 180 1290 or 39 02 02 02 ( Prefix local STD code)"
+      },
+      {
+       "list": "Any disputes arising out of the Offer between the Cardholder and SBICPSL shall be subject to arbitration by a sole arbitrator appointed by SBICPSL for this purpose. The proceedings of the arbitration shall be conducted as per the provisions of Arbitration and Conciliation Act, 1996. The place of arbitration shall be at New Delhi and language of arbitration shall be English. The existence of a dispute, if any, shall not constitute a claim against SBICPSL"
+      },
+      {
+       "list": "\"SBICPSL\" may engage, hire, use the services of agent(s) and/or any third party(ies) for the purpose of providing marketing or sales related services or any other related services in relation to its products on its behalf and the customer may be required to deal with such agents/third parties/service providers with respect to such product/services."
+      }
+     ]
+    }
+   }
+  ],
+  "labelLookup": [
+   {
+    "label": "fee-more"
+   },
+   {
+    "label": "fee-less"
+   }
+  ]
+ },
+ "termsAndDocumentsContainer": {
+  "title1": "Terms &",
+  "title2": "DOCUMENTS",
+  "ctaSection": [
+   {
+    "ctaText": "Digital Membership Kit",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://static.sbicard.com/brochures-master/BPCLOctane/brochure/brochure.html#p=1",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Order of Payment Settlement",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/en/order-of-payment-settlement.page",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Most Important Terms & Conditions",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Terms & Conditions",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+    "popupid": ""
+   }
+  ]
+ },
+ "otherFeaturesContainer": {
+  "title1": "Other",
+  "title2": "FEATURES",
+  "otherFeaturesImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/travel-and-fuel/other-features.png",
+  "otherFeaturesAltText": "other features",
+  "otherFeaturesLookup": [
+   {
+    "otherFeatures": "contactless-advantage",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "<b>Tap & Pay with Ease:</b> Make everyday payments effortlessly with BPCL SBI Card OCTANE. Simply tap your card on a secure reader for instant transactions."
+     },
+     {
+      "list": "<b>Fast & Convenient:</b> No need to hand over your card or fumble for cash or coins. Tap and go for small, everyday payments in seconds."
+     },
+     {
+      "list": "<b>Secure Transactions:</b> Your card stays in your hand during the transaction, reducing the risk of loss or fraud. Visa PayWave's unique security key ensures that even if that card is tapped multiple times, only one transaction is processed."
+     },
+     {
+      "list": "Please <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-signature-contactless-card/Signature Contactless FAQ.pdf\">Click here</a> to download the FAQs"
+     },
+     {
+      "list": "Please <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/cards/list-of-stores.pdf\">Click here</a> to download the list of Merchants enabled for transactions"
+     }
+    ]
+   },
+   {
+    "otherFeatures": "global-acceptance",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Accepted at over 24 million outlets globally, including 3,25,000 in India"
+     },
+     {
+      "list": "Use your card to make payments at any outlet that accepts Visa or MasterCard"
+     }
+    ]
+   },
+   {
+    "otherFeatures": "flexipay-emi",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Convert eligible purchases into easy monthly EMIs"
+     },
+     {
+      "list": "Applicable on transactions of Rs. 2,500 or more"
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/en/personal/benefits/lower-interest-option/flexi-pay.page\">Click here</a> to learn how to apply for Flexipay EMI"
+     }
+    ]
+   },
+   {
+    "otherFeatures": "add-on-cards",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Empower your family with <a href=\"https://www.sbicard.com/en/personal/benefits/add-on-card.page\">add-on cards</a> for your parents, spouse, children or siblings above the age of 18"
+    }
+   },
+   {
+    "otherFeatures": "easy-bill-pay-facility",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Pay your electricity, telephone, mobile and other utility bills using the Easy Bill Pay facility. <a href=\"https://www.sbicard.com/en/personal/benefits.page\">Click here</a> to know more"
+    }
+   },
+   {
+    "otherFeatures": "balance-transfer-on-emi",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Save money on your credit card repayments. "
+     },
+     {
+      "list": "Transfer outstanding balances of other banks’ credit cards to your BPCL SBI Card OCTANE at a lower interest rate and repay in easy EMIs. <a href=\"https://www.sbicard.com/en/personal/benefits/lower-interest-option/balance-transfer-on-emi.page\">Click here</a> to know about Balance Transfer on EMI."
+     },
+     {
+      "list": "Login to your account to avail this facility."
+     }
+    ]
+   }
+  ],
+  "labelLookup": [
+   {
+    "label": "other-features-more"
+   },
+   {
+    "label": "other-features-less"
+   }
+  ]
+ },
+ "productVideosContainer": {
+  "title1": "Product",
+  "title2": "VIDEOS",
+  "productVideosSection": {
+   "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/bpcl-sbi-card-octane-credit-card-benefits-rewards-sbi-fuel-credit-card-01.jpg",
+   "previewImageAltText": "video thumbnail",
+   "videoLabel": "BPCL SBI Card Octane | Credit Card Benefits & Rewards | SBI Fuel Credit Card",
+   "videoLink": "https://www.youtube.com/watch?v=_pdIp-w70SE"
+  }
+ }
+}

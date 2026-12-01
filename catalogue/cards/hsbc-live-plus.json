@@ -1,0 +1,249 @@
+{
+  "id": "hsbc-live-plus",
+  "bank": "HSBC",
+  "name": "Live+ Credit Card",
+  "networks": [
+    "visa"
+  ],
+  "fee": {
+    "annual_inr": 999,
+    "joining_inr": 999,
+    "waiver_spend_inr": 200000,
+    "source": {
+      "url": "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "merchants": [
+          "amazon",
+          "flipkart",
+          "myntra"
+        ]
+      },
+      "label": "1.5% cashback on Amazon, Flipkart, Myntra (no 10%)",
+      "rate_pct": 1.5,
+      "source": {
+        "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "4812",
+          "4814",
+          "4900",
+          "5261",
+          "5309",
+          "5310",
+          "5311",
+          "5331",
+          "5399",
+          "5411",
+          "5422",
+          "5441",
+          "5451",
+          "5462",
+          "5499",
+          "5611",
+          "5621",
+          "5631",
+          "5641",
+          "5651",
+          "5655",
+          "5661",
+          "5681",
+          "5691",
+          "5697",
+          "5698",
+          "5699",
+          "5732",
+          "5735",
+          "5811",
+          "5812",
+          "5813",
+          "5814",
+          "5921",
+          "5931",
+          "5933",
+          "5941",
+          "5945",
+          "5948",
+          "5950",
+          "5964",
+          "5965",
+          "5969",
+          "5977",
+          "5992",
+          "5993",
+          "5997",
+          "5998",
+          "5999",
+          "7251",
+          "7296",
+          "7622",
+          "7631"
+        ]
+      },
+      "label": "10% cashback on dining, food delivery, grocery, shopping, utilities",
+      "rate_pct": 10,
+      "cap_id": "accelerated",
+      "source": {
+        "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "international": true
+      },
+      "label": "No 1.5% cashback on international spends",
+      "rate_pct": 0,
+      "source": {
+        "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1.5% cashback on other spends",
+      "rate_pct": 1.5,
+      "source": {
+        "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "accelerated",
+      "period": "statement_cycle",
+      "limit_inr": 1200,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "2741",
+    "2791",
+    "2842",
+    "4111",
+    "4784",
+    "4829",
+    "5013",
+    "5021",
+    "5039",
+    "5044",
+    "5045",
+    "5046",
+    "5047",
+    "5051",
+    "5065",
+    "5072",
+    "5074",
+    "5085",
+    "5094",
+    "5099",
+    "5111",
+    "5122",
+    "5131",
+    "5137",
+    "5139",
+    "5169",
+    "5172",
+    "5192",
+    "5193",
+    "5198",
+    "5199",
+    "5300",
+    "5541",
+    "5542",
+    "5552",
+    "5932",
+    "5937",
+    "5944",
+    "5960",
+    "5983",
+    "6010",
+    "6011",
+    "6012",
+    "6051",
+    "6211",
+    "6300",
+    "6513",
+    "6540",
+    "7012",
+    "7311",
+    "7322",
+    "7333",
+    "7349",
+    "7361",
+    "7372",
+    "7375",
+    "7379",
+    "7395",
+    "7399",
+    "7829",
+    "7995",
+    "8062",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "8351",
+    "8398",
+    "8641",
+    "8734",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9950"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent",
+      "source": {
+        "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "fuel_waiver": null,
+  "forex_markup_pct": 1.99,
+  "source": {
+    "url": "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf",
+      "verified_at": "2026-12-01"
+    }
+  ]
+}

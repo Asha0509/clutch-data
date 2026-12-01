@@ -1,0 +1,109 @@
+{
+  "id": "indusind-platinum-rupay",
+  "bank": "IndusInd Bank",
+  "name": "Platinum RuPay Credit Card",
+  "networks": [
+    "rupay"
+  ],
+  "fee": {
+    "annual_inr": 0,
+    "source": {
+      "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "4900",
+          "6300",
+          "5960",
+          "9211",
+          "9222",
+          "9311",
+          "9399",
+          "9402",
+          "8211",
+          "8220",
+          "8241",
+          "8244",
+          "8249",
+          "8299"
+        ]
+      },
+      "label": "0.7 points per ₹100 on utilities, insurance, government and education (UPI or card)",
+      "points": 0.7,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "channels": [
+          "upi"
+        ]
+      },
+      "label": "2 points per ₹100 on UPI payments",
+      "points": 2,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-rupay-credit-card.html",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1 point per ₹100 on other (non-UPI) spends",
+      "points": 1,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-rupay-credit-card.html",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "source": {
+      "url": "https://www.indusind.bank.in/in/en/personal/tnc-platinum-rupay-fuel-surcharge-waiver.html",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "point_value_inr": {
+    "vouchers": 0.6,
+    "statement_credit": 0.35
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-rupay-credit-card.html",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/tnc-platinum-rupay-fuel-surcharge-waiver.html",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/tnc-rupay-cc-cash-credit.html",
+      "verified_at": "2026-12-01"
+    }
+  ]
+}
