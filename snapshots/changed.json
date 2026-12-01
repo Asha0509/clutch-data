@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-01",
+ "changed": [
+  "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
+  "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-ace-credit-card-tncs.pdf",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/flipkart-axis-bank-credit-card-preferred-merchants.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/faq-millennia.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/combined-mitc-02-sept-2026-swiggy.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/terms-and-conditions-swiggy-hdfc-bank-credit-card-18092026.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_tnc.pdf",
+  "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc-cc-gk-t.pdf",
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/tc-for-amazon-pay-credit-card.pdf",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card-Communication-May-26.pdf",
+  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card.pdf",
+  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+  "https://www.idfcfirst.bank.in/credit-card/millennia"
+ ],
+ "failed": [
+  {
+   "url": "https://www.npci.org.in/uploads/UPI_Consolidated_Circular_f9c023a0ef.pdf",
+   "error": "HTTP 403"
+  },
+  {
+   "url": "https://www.sbicard.com/en/faq/cashback-sbi-card-faq.page",
+   "error": "ConnectTimeout"
+  },
+  {
+   "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+   "error": "ConnectTimeout"
+  },
+  {
+   "url": "https://www.sbicard.com/en/personal/credit-cards/rewards/cashback-sbi-card.page",
+   "error": "ConnectTimeout"
+  },
+  {
+   "url": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.page",
+   "error": "ConnectTimeout"
+  },
+  {
+   "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplyClick-TnC.pdf",
+   "error": "ConnectTimeout"
+  },
+  {
+   "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf",
+   "error": "ConnectTimeout"
+  },
+  {
+   "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/cashback-tnc-ekit.pdf",
+   "error": "ConnectTimeout"
+  }
+ ],
+ "total": 31
+}
