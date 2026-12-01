@@ -57,3 +57,16 @@ def test_reviewed_numbers_are_skipped():
 
 def test_mcc_codes_and_ids_are_not_checked():
     assert check(card(reward_excluded_mcc=["9999"]), [SOURCE]) == []
+
+
+def test_rupee_prefix_with_dot():
+    # Amex writes "Rs.1,50,000": the "." belongs to "Rs.", not to a decimal.
+    assert found(150000, normalise("spend is Rs.1,50,000 and above"))
+    assert not found(5, normalise("rate 0.5% on rent"))
+
+
+def test_card_level_sources_are_searched():
+    from validate_numbers import source_urls
+    rec = {"source": {"url": "a", "verified_at": "x"},
+           "sources": [{"url": "mitc", "verified_at": "x"}]}
+    assert source_urls(rec) == ["a", "mitc"]

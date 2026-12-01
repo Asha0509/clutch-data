@@ -13,6 +13,10 @@ Writes snapshots/text/<slug>.txt for changed pages, snapshots/state.json, and
 snapshots/changed.json (what changed today, what failed).
 
     uv run python crawler/crawl.py
+    uv run python crawler/crawl.py --hosts www.sbicard.com,www.npci.org.in
+
+Some banks block non-Indian IPs (GitHub's runners are abroad). Run those hosts
+with --hosts from a laptop in India and commit snapshots/; CI keeps the rest.
 """
 
 import asyncio
@@ -36,6 +40,15 @@ UA = "ClutchCatalogueBot/0.1 (+https://github.com/Asha0509/clutch-data)"
 MAX_IN_FLIGHT = 8
 DELAY = (2.0, 5.0)
 RETRIES = 3
+
+# Hosts the daily CI crawl can't reach. Crawl them with --hosts from India.
+LOCAL_ONLY = {
+    "www.sbicard.com": "times out from GitHub's (non-Indian) runners",
+}
+# Hosts that refuse crawlers: check by hand (NPCI list: monthly, per the plan).
+MANUAL = {
+    "www.npci.org.in": "403 for bots; check the UPI circular by hand monthly",
+}
 
 
 def sources():
@@ -191,7 +204,20 @@ async def crawl(urls, state, client):
 
 
 def main():
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hosts", help="comma-separated hosts to crawl (default: all)")
+    a = ap.parse_args()
     urls = sources()
+    if a.hosts:
+        keep = set(a.hosts.split(","))
+        urls = [u for u in urls if urlsplit(u).hostname in keep]
+    else:
+        skipped = {urlsplit(u).hostname for u in urls} & (LOCAL_ONLY.keys() | MANUAL.keys())
+        for h in sorted(skipped):
+            print(f"SKIP {h}: {LOCAL_ONLY.get(h) or MANUAL[h]}")
+        urls = [u for u in urls if urlsplit(u).hostname not in skipped]
     state_path = SNAP / "state.json"
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     limits = httpx.Limits(max_connections=MAX_IN_FLIGHT)

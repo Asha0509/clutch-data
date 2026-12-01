@@ -41,6 +41,9 @@ def source_urls(record):
         s = record.get("source")
         if isinstance(s, dict) and "url" in s:
             urls.append(s["url"])
+        for extra in record.get("sources") or []:
+            if isinstance(extra, dict) and "url" in extra:
+                urls.append(extra["url"])
         for v in record.values():
             urls += source_urls(v)
     elif isinstance(record, list):
@@ -77,7 +80,9 @@ def forms(v):
 
 def found(v, text):
     return any(
-        re.search(rf"(?<![\d.]){re.escape(f)}0*(?![\d])", text) for f in forms(v)
+        # Not preceded by a digit or by "digit." (so 5 doesn't match 0.5 or 15),
+        # but "rs.150000" is fine.
+        re.search(rf"(?<!\d)(?<!\d\.){re.escape(f)}0*(?![\d])", text) for f in forms(v)
     )
 
 
