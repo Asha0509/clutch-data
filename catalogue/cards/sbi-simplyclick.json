@@ -123,6 +123,17 @@
         "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
         "verified_at": "2026-11-30"
       }
+    },
+    {
+      "mccs": [
+        "6513"
+      ],
+      "flat_inr": 199,
+      "label": "₹199 fee on each rent payment",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
     }
   ],
   "fuel_waiver": {

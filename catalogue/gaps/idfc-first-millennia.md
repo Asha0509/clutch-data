@@ -1,3 +1,5 @@
+> **2026-12-01:** network set to **Visa**, confirmed by the Clutch founder from a physical card. No IDFC FIRST page states it.
+
 # Gaps: IDFC FIRST Millennia (`idfc-first-millennia`)
 
 Verified 2026-11-30. idfcfirstbank.com now 301-redirects to **idfcfirst.bank.in** (the RBI `.bank.in` domain), so all sources are on that domain.

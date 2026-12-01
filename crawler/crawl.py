@@ -101,8 +101,14 @@ def to_text(body: bytes, content_type: str) -> str:
     if "pdf" in content_type or body[:5] == b"%PDF-":
         import pdfplumber
 
+        # Close each page after reading it: pdfplumber caches every parsed
+        # page, and a 100-page T&C PDF otherwise grows to gigabytes of RAM.
+        out = []
         with pdfplumber.open(io.BytesIO(body)) as pdf:
-            return "\n".join(page.extract_text() or "" for page in pdf.pages)
+            for page in pdf.pages:
+                out.append(page.extract_text() or "")
+                page.close()
+        return "\n".join(out)
     if "json" in content_type:
         return json.dumps(json.loads(body), ensure_ascii=False, indent=1)
     p = _Text()

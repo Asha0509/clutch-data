@@ -11,7 +11,7 @@ Verified on 2026-11-30.
 
 | Card | Gap | Effect today | How to close |
 |---|---|---|---|
-| idfc-first-millennia | **Network not stated** on any official page (UPI runs on a separate RuPay add-on) | `networks: []`; the user picks the network when adding the card | Confirm with the bank's helpline or a physical card |
+| idfc-first-millennia | Network not stated on any official page | **Visa**, confirmed from a physical card on 2026-12-01 | Done |
 | hdfc-millennia | Networks only appear on an old HDFC features page (visa, mastercard, diners) | Diners may no longer be issued | Re-check when HDFC updates its product page |
 | axis-flipkart | Network only appears in a 2019 press release (Mastercard) | Newer cards may be on another network | Confirm with Axis |
 | axis-ace | Network only appears in a press-release title (Visa) | n/a | Confirm with Axis |
@@ -33,11 +33,11 @@ These are bank rules we know about but can't model. Each is under-counted or ove
 
 | Rule type | Cards | Today | Fix (engine + schema, additive) |
 |---|---|---|---|
-| Per-rule minimum spend (10% on Swiggy only from ₹249) | hdfc-swiggy | Shows 10% on ₹100–₹248 orders | `earn[].min_txn_inr` |
-| A merchant-specific earn that beats an MCC exclusion (bills via Google Pay / Amazon Pay) | axis-ace, icici-amazonpay | Shows ₹0 instead of 5% / 2% | Check merchant rules before exclusions |
-| Fees that start once a **cycle total** passes a threshold (utilities, fuel, wallet, gaming) | almost all | Only single payments above the threshold are charged | `surcharges[].cycle_threshold_inr` |
-| Flat-rupee fees (₹199 on rent) | sbi-cashback, sbi-simplyclick | Not charged | `surcharges[].flat_inr` |
-| Fee caps (1% up to ₹3,000) | hdfc-millennia, hdfc-swiggy | Uncapped above ₹3 lakh | `surcharges[].max_inr` |
+| Per-rule minimum spend (10% on Swiggy only from ₹249) | hdfc-swiggy | **Modelled** (`earn[].min_txn_inr`) | Done |
+| A merchant-specific earn that beats an MCC exclusion (bills via Google Pay / Amazon Pay) | axis-ace, icici-amazonpay | Shows ₹0 instead of 5% / 2% | Engine supports `earn[].ignores_exclusions`, but the payee resolves to the biller, not Google Pay, so the rule can't match yet |
+| Fees that start once a **cycle or monthly total** passes a threshold | almost all | **Modelled** for HDFC (monthly, fee on the whole total). SBI/Axis: basis not stated, still per payment | `surcharges[].period_threshold_inr` + `basis` |
+| Flat-rupee fees (₹199 on rent) | sbi-cashback, sbi-simplyclick | **Modelled** (`surcharges[].flat_inr`) | Done |
+| Fee caps (1% up to ₹3,000 / ₹4,999) | hdfc-millennia, hdfc-swiggy, hdfc-tata-neu-infinity | **Modelled** (`surcharges[].max_inr`) | Done |
 | International spends: no rewards (ICICI) / 10X (IDFC) | icici-amazonpay, idfc-first-millennia | Base rate | `match.international` + `international_no_rewards` |
 | Bonus for N transactions a month (Amex: 4 × ₹1,500) | amex-mrcc | Not counted | A transaction-count milestone type |
 | Per-payment tiers (UPI 1X up to ₹2,000, 3X above) | idfc-first-millennia | No UPI rule | `earn[].tiers` |

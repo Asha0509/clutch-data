@@ -2,7 +2,9 @@
   "id": "idfc-first-millennia",
   "bank": "IDFC FIRST Bank",
   "name": "FIRST Millennia",
-  "networks": [],
+  "networks": [
+    "visa"
+  ],
   "fee": {
     "annual_inr": 0,
     "joining_inr": 0,
