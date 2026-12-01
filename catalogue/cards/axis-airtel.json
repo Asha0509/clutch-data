@@ -1,0 +1,124 @@
+{
+  "id": "axis-airtel",
+  "bank": "Axis Bank",
+  "name": "Airtel",
+  "networks": [],
+  "fee": {
+    "annual_inr": 500,
+    "joining_inr": 500,
+    "source": {
+      "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "merchants": [
+          "zomato",
+          "blinkit"
+        ]
+      },
+      "label": "10% value back on Zomato and Blinkit (min ₹499, up to ₹200/month per partner)",
+      "rate_pct": 10,
+      "min_txn_inr": 499,
+      "cap_id": "partner-10pct",
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1% base cashback on other spends",
+      "rate_pct": 1,
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "partner-10pct",
+      "period": "calendar_month",
+      "limit_inr": 200,
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 4000,
+    "max_per_cycle_inr": 500,
+    "source": {
+      "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "surcharges": [
+    {
+      "label": "1% fee on rent",
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "label": "1% fee on wallet loads (₹10,000+/cycle)",
+      "mccs": [
+        "6540"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 10000,
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "label": "1% fee on utilities (₹25,000+/cycle)",
+      "mccs": [
+        "4900"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 25000,
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "label": "1% fee on fuel (₹50,000+/cycle)",
+      "mccs": [
+        "5541",
+        "5542"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "6513",
+    "6540"
+  ],
+  "source": {
+    "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+    "verified_at": "2026-12-01"
+  }
+}

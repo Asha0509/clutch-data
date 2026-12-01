@@ -1,0 +1,39 @@
+{
+  "id": "hdfc-infinia",
+  "bank": "HDFC Bank",
+  "name": "Infinia Metal",
+  "networks": [],
+  "fee": {
+    "annual_inr": 12500,
+    "joining_inr": 12500,
+    "waiver_spend_inr": 1000000,
+    "source": {
+      "url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "default": true
+      },
+      "label": "5 reward points per ₹150 spent",
+      "points": 5,
+      "per_inr": 150,
+      "source": {
+        "url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-01"
+    }
+  ]
+}

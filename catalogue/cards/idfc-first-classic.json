@@ -1,0 +1,95 @@
+{
+  "id": "idfc-first-classic",
+  "bank": "IDFC FIRST Bank",
+  "name": "FIRST Classic",
+  "networks": [],
+  "fee": {
+    "annual_inr": 0,
+    "joining_inr": 0,
+    "source": {
+      "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "point_value_inr": {
+    "default": 0.25
+  },
+  "earn": [
+    {
+      "match": {
+        "international": true
+      },
+      "label": "10X Reward Points on international spends",
+      "points": 10,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "5812",
+          "5813",
+          "5814"
+        ]
+      },
+      "label": "10X Reward Points on dining",
+      "points": 10,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "4814",
+          "4816",
+          "4899",
+          "4900",
+          "5960",
+          "6300",
+          "4111",
+          "4112",
+          "4784"
+        ]
+      },
+      "label": "1X Reward Point per ₹200 on utilities, insurance, railways, and FASTag",
+      "points": 1,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "3X Reward Points per ₹200 on other spends",
+      "points": 3,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 200,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 200,
+    "source": {
+      "url": "https://www.idfcfirst.bank.in/credit-card/classic",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "source": {
+    "url": "https://www.idfcfirst.bank.in/credit-card/classic",
+    "verified_at": "2026-12-01"
+  }
+}
