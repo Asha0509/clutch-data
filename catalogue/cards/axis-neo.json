@@ -1,0 +1,159 @@
+{
+  "id": "axis-neo",
+  "bank": "Axis Bank",
+  "name": "Neo",
+  "networks": [
+    "rupay"
+  ],
+  "fee": {
+    "annual_inr": 250,
+    "joining_inr": 250,
+    "source": {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "merchants": [
+          "blinkit"
+        ]
+      },
+      "label": "10% off on Blinkit (min ₹750, up to ₹250 a month, code AXISNEO)",
+      "rate_pct": 10,
+      "min_txn_inr": 750,
+      "cap_id": "blinkit",
+      "source": {
+        "url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-neo-power-of-10.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1 EDGE REWARD point per ₹200 spent",
+      "points": 1,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "blinkit",
+      "period": "calendar_month",
+      "limit_inr": 250,
+      "source": {
+        "url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-neo-power-of-10.pdf",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "4814",
+    "4900",
+    "5541",
+    "5542",
+    "5944",
+    "5960",
+    "5983",
+    "6010",
+    "6011",
+    "6051",
+    "6300",
+    "6513",
+    "6540",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent",
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "pct": 1,
+      "label": "1% fee on education paid via third-party apps",
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "5541",
+        "5542",
+        "5983"
+      ],
+      "pct": 1,
+      "label": "1% fuel surcharge (no refund on this card)",
+      "source": {
+        "url": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "fuel_waiver": null,
+  "point_value_inr": {
+    "vouchers": 0.2
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/neo-edge-rewards-mcc-exclusions.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-neo-credit-card.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://campaign.axis.bank.in/generic/terms-and-conditions-neo.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.axis.bank.in/cards/credit-card/rupay-credit-card",
+      "verified_at": "2026-12-01"
+    }
+  ]
+}

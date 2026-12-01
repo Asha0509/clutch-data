@@ -7,5 +7,8 @@
     "milestones[5].spend_inr",
     "milestones[6].spend_inr",
     "milestones[7].spend_inr"
+  ],
+  "amex-platinum-travel": [
+    "point_value_inr.travel"
   ]
 }

@@ -1,29 +1,41 @@
 {
  "date": "2026-12-01",
  "changed": [
-  "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
-  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-atlas-credit-card.pdf",
-  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-of-features-of-axis-bank-atlas-credit-card.pdf",
-  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/diners-club-black-metal-edition-credit-card/diners-club-metal-tandc.pdf",
-  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card/fees-and-charges",
-  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
-  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf",
-  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf",
-  "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
-  "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
-  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-rupay-credit-card.html",
-  "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html",
-  "https://www.indusind.bank.in/in/en/personal/tnc-platinum-rupay-fuel-surcharge-waiver.html",
-  "https://www.indusind.bank.in/in/en/personal/tnc-rupay-cc-cash-credit.html",
-  "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
-  "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
-  "https://www.sbicard.com/en/personal/offer/amazon-nov26.page",
-  "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page",
-  "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page",
-  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json",
-  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf"
+  "https://campaign.axis.bank.in/generic/terms-and-conditions-neo.pdf",
+  "https://gokiwi.in/cards/yesbank/",
+  "https://gokiwi.in/rewards-policy-v2/",
+  "https://www.americanexpress.com/content/dam/amex/in/benefits/Membership_Rewards_Terms_Others.pdf",
+  "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/taj-terms-and-conditions.pdf",
+  "https://www.americanexpress.com/in/benefits/platinum-travel-credit-card/",
+  "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-neo-power-of-10.pdf",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/neo-edge-rewards-mcc-exclusions.pdf",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-neo-credit-card.pdf",
+  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Select-Credit-Card-Communication-May-26.pdf",
+  "https://www.idfcfirst.bank.in/credit-card/select",
+  "https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/DreamDifferent.pdf",
+  "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd",
+  "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd/terms-and-conditions"
  ],
- "failed": [],
- "total": 81
+ "failed": [
+  {
+   "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf",
+   "error": "ReadTimeout"
+  },
+  {
+   "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT0D7487AE860E45A6A28CEF0199C9AC63/native/redemption_rules.pdf",
+   "error": "ReadTimeout"
+  },
+  {
+   "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+   "error": "ReadTimeout"
+  },
+  {
+   "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTD761E1D607794FB484485C383950BC34/native/ybl_yes_bank_user_guide_klick_rupay_credit_card.pdf",
+   "error": "ReadTimeout"
+  }
+ ],
+ "total": 101
 }

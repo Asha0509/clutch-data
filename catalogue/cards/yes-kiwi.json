@@ -1,0 +1,246 @@
+{
+  "id": "yes-kiwi",
+  "bank": "YES Bank",
+  "name": "Kiwi YES Bank Klick RuPay Credit Card",
+  "networks": [
+    "rupay"
+  ],
+  "fee": {
+    "annual_inr": 0,
+    "joining_inr": 0,
+    "source": {
+      "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "channels": [
+          "upi"
+        ]
+      },
+      "label": "1.5% back (6 Kiwis per ₹100) on UPI Scan & Pay in the Kiwi app",
+      "points": 6,
+      "per_inr": 100,
+      "source": {
+        "url": "https://gokiwi.in/rewards-policy-v2/",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "channels": [
+          "online"
+        ]
+      },
+      "label": "0.5% back (2 Kiwis per ₹100) on online spends",
+      "points": 2,
+      "per_inr": 100,
+      "source": {
+        "url": "https://gokiwi.in/rewards-policy-v2/",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "2 YES reward points per ₹200 on other non-UPI spends",
+      "points": 2,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTD761E1D607794FB484485C383950BC34/native/ybl_yes_bank_user_guide_klick_rupay_credit_card.pdf",
+        "verified_at": "2026-12-01"
+      },
+      "point_value_inr": 0.1
+    }
+  ],
+  "reward_excluded_mcc": [
+    "0742",
+    "0743",
+    "0744",
+    "0763",
+    "0780",
+    "0820",
+    "0821",
+    "0822",
+    "0823",
+    "0824",
+    "0825",
+    "4784",
+    "4789",
+    "4812",
+    "4813",
+    "4814",
+    "4816",
+    "4821",
+    "4829",
+    "4899",
+    "4900",
+    "5094",
+    "5172",
+    "5451",
+    "5511",
+    "5521",
+    "5531",
+    "5532",
+    "5533",
+    "5541",
+    "5542",
+    "5599",
+    "5944",
+    "5947",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5967",
+    "5968",
+    "5969",
+    "5983",
+    "6011",
+    "6012",
+    "6051",
+    "6300",
+    "6381",
+    "6399",
+    "6513",
+    "6529",
+    "6540",
+    "7311",
+    "7512",
+    "7523",
+    "7531",
+    "7535",
+    "7538",
+    "7631",
+    "8111",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "8675",
+    "8931",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9400",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent (min ₹199 above ₹1,000)",
+      "source": {
+        "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "6540"
+      ],
+      "pct": 1,
+      "min_txn_inr": 2000,
+      "max_inr": 5000,
+      "label": "1% fee on wallet loads above ₹2,000",
+      "source": {
+        "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "5172",
+        "5541",
+        "5542",
+        "5983",
+        "9752"
+      ],
+      "pct": 1,
+      "min_txn_inr": 10000,
+      "max_inr": 5000,
+      "label": "1% fee on fuel payments above ₹10,000",
+      "source": {
+        "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "4784",
+        "4131",
+        "4214",
+        "4789",
+        "4011"
+      ],
+      "pct": 1,
+      "min_txn_inr": 10000,
+      "max_inr": 5000,
+      "label": "1% fee on tolls/transport payments above ₹10,000",
+      "source": {
+        "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "4111",
+        "4112"
+      ],
+      "pct": 1,
+      "min_txn_inr": 30000,
+      "max_inr": 5000,
+      "label": "1% fee on railway tickets above ₹30,000",
+      "source": {
+        "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "cashback": 0.25
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://gokiwi.in/cards/yesbank/",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://gokiwi.in/rewards-policy-v2/",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTD761E1D607794FB484485C383950BC34/native/ybl_yes_bank_user_guide_klick_rupay_credit_card.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT0D7487AE860E45A6A28CEF0199C9AC63/native/redemption_rules.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf",
+      "verified_at": "2026-12-01"
+    }
+  ]
+}
