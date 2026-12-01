@@ -1,0 +1,47 @@
+https://www.kotak.bank.in/content/dam/Kotak/gsfcfiles/credit-cards/list-of-mccs-with-respect-to-revised-fees-and-rewards_june_01_2025.pdf
+
+List of Merchant Category Codes (MCC) under the different categories specified for levy of
+transaction fees and exclusions for reward points, milestone, annual fee waiver on Kotak Credit
+Cards
+1. MCC codes on which transaction fees will be levied as per the defined spend thresholds
+Category MCC
+Utility 4900, 4814, 4899
+Wallet load 6540
+Rent 6513
+Fuel* 5172, 5541, 5542, 5983
+Education 8211, 8220, 8241, 8244, 8249, 8299
+Online skill-based gaming 5816
+Passenger Railways 4111, 4112
+Tolls and Bridges 4784
+Not applicable on Kotak Private, Kotak Solitaire, White Reserve, Kotak Infinite and Kotak Signature
+* Note: Transaction fee on fuel purchases under above-mentioned MCC are not applicable for IndianOil
+Kotak Credit Card
+2. MCC codes which are excluded from reward points earning, milestone credit and annual fee waiver
+as per the defined spends and related thresholds.
+Category MCC
+Utility 4900, 4814, 4899
+Insurance* 5960, 6300
+Wallet load 6540
+Rent 6513
+Government* 9211, 9222, 9311, 9399, 9402, 9405
+Fuel* 5541, 5542
+Education 8211, 8220, 8241, 8244, 8249, 8299
+Online skill-based gaming 5816
+Passenger Railways 4111, 4112
+Tolls and Bridges 4784
+1
+B2B and B2B related 2741, 2791, 2842, 5021, 5039, 5046, 5051, 5065, 5072, 5074, 5085, 5099,
+transactions 5111, 5131, 5137, 5139, 5169, 5199, 7311, 7361, 7372, 7375, 7379, 7395,
+7399, 8734
+Agricultural Services 0763, 0780, 5261
+Contractor 1520, 1711, 1731, 1740, 1750, 1761, 1771, 1799
+Merchant Category Codes (MCCs) are 4-digit numbers assigned to merchants or businesses by card networks
+such as VISA, RuPay etc.
+The Bank further reserves the right to modify MCC list from time to time at its sole discretion while
+determining or applying rewards restrictions, levying transaction fees, crediting milestone achievement and
+annual fee waiver conditions. For complete details, including all terms and conditions, please read the MITC
+and the product variant webpage for details on reward points, milestones credit and annual fee waiver
+conditions.
+GST and other taxes, as notified by the Government of India, apply to all fees, interest, and other charges and
+are subject to changes in accordance with the relevant regulations set forth by the Government of India.
+2

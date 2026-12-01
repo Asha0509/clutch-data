@@ -1,8 +1,29 @@
 {
  "date": "2026-12-01",
  "changed": [
-  "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page"
+  "https://campaign.axis.bank.in/generic/terms-and-conditions-myzone.pdf",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/rupay-credit-card",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-myzone-credit-card.pdf",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/common/Credit-Cards/Regalia-Gold-Product-feature-change.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/pdfs/regalia-gold-credit-card-reward-points-t-and-cs.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/reward-points-redemption-through-smartbuy.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/terms-and-conditions.pdf",
+  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
+  "https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-league-platinum.pdf",
+  "https://www.kotak.bank.in/content/dam/Kotak/gsfcfiles/credit-cards/list-of-mccs-with-respect-to-revised-fees-and-rewards_june_01_2025.pdf",
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
+  "https://www.sbicard.com/en/personal/credit-cards/lifestyle/sbi-card-elite.page",
+  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/Shop-Smile-TC-updated.pdf",
+  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-card-elite/elite-terms-and-conditions-2016.pdf"
  ],
  "failed": [],
- "total": 10
+ "total": 63
 }

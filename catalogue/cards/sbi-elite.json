@@ -1,0 +1,240 @@
+{
+  "id": "sbi-elite",
+  "bank": "SBI Card",
+  "name": "SBI Card ELITE",
+  "networks": [
+    "visa",
+    "mastercard",
+    "amex"
+  ],
+  "fee": {
+    "annual_inr": 4999,
+    "joining_inr": 4999,
+    "waiver_spend_inr": 1000000,
+    "source": {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "merchants": [
+          "metro-cash-carry",
+          "flipkart-wholesale",
+          "walmart"
+        ]
+      },
+      "label": "2 points per ₹100 at Metro Cash & Carry, Flipkart Wholesale, Walmart (no 5X)",
+      "points": 2,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/Shop-Smile-TC-updated.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "5812",
+          "5813",
+          "5814",
+          "5311",
+          "5411"
+        ]
+      },
+      "label": "10 points per ₹100 (5X) on dining, departmental stores, grocery",
+      "points": 10,
+      "per_inr": 100,
+      "cap_id": "accelerated",
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-card-elite/elite-terms-and-conditions-2016.pdf",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "2 points per ₹100 on other spends",
+      "points": 2,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "accelerated",
+      "period": "calendar_month",
+      "limit_points": 10000,
+      "source": {
+        "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-card-elite/elite-terms-and-conditions-2016.pdf",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "6540",
+    "6541"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "flat_inr": 199,
+      "label": "₹199 fee on each rent payment",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "6540",
+        "6541"
+      ],
+      "pct": 1,
+      "min_txn_inr": 1000,
+      "label": "1% fee on wallet loads above ₹1,000",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "4111",
+        "4784",
+        "4131"
+      ],
+      "pct": 1,
+      "min_txn_inr": 30000,
+      "label": "1% fee on transport spends above ₹30,000",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "4900"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all utility bills once they pass ₹50,000 in a cycle",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "5172",
+        "5541",
+        "5542",
+        "5983"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all fuel once it passes ₹50,000 in a cycle",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 4000,
+    "max_per_cycle_inr": 250,
+    "source": {
+      "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "milestones": [
+    {
+      "id": "y-3l",
+      "spend_inr": 300000,
+      "period": "fee_year",
+      "value_inr": null,
+      "label": "10,000 bonus points at ₹3 lakh yearly spend",
+      "source": {
+        "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "y-4l",
+      "spend_inr": 400000,
+      "period": "fee_year",
+      "value_inr": null,
+      "label": "10,000 bonus points at ₹4 lakh yearly spend",
+      "source": {
+        "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "y-5l",
+      "spend_inr": 500000,
+      "period": "fee_year",
+      "value_inr": null,
+      "label": "15,000 bonus points at ₹5 lakh yearly spend",
+      "source": {
+        "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "y-8l",
+      "spend_inr": 800000,
+      "period": "fee_year",
+      "value_inr": null,
+      "label": "15,000 bonus points at ₹8 lakh yearly spend",
+      "source": {
+        "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "statement_credit": 0.25
+  },
+  "forex_markup_pct": 1.99,
+  "source": {
+    "url": "https://www.sbicard.com/en/personal/credit-cards/lifestyle/sbi-card-elite.page",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-card-elite/elite-terms-and-conditions-2016.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/Shop-Smile-TC-updated.pdf",
+      "verified_at": "2026-12-01"
+    }
+  ]
+}

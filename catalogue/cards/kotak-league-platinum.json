@@ -1,0 +1,248 @@
+{
+  "id": "kotak-league-platinum",
+  "bank": "Kotak Mahindra Bank",
+  "name": "League Platinum Credit Card",
+  "networks": [],
+  "fee": {
+    "annual_inr": 499,
+    "joining_inr": 499,
+    "waiver_spend_inr": 50000,
+    "source": {
+      "url": "https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-league-platinum.pdf",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "4812",
+          "4814",
+          "4899",
+          "4900"
+        ]
+      },
+      "label": "4 points per ₹150 on utility/telecom, up to ₹35,000 spend a cycle",
+      "points": 4,
+      "per_inr": 150,
+      "cap_id": "utility",
+      "source": {
+        "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "4722",
+          "4723",
+          "4511",
+          "5311"
+        ]
+      },
+      "label": "8 points per ₹150 on travel agencies, airlines, department stores",
+      "points": 8,
+      "per_inr": 150,
+      "source": {
+        "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "4 points per ₹150 on other spends",
+      "points": 4,
+      "per_inr": 150,
+      "source": {
+        "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "utility",
+      "period": "statement_cycle",
+      "source": {
+        "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
+        "verified_at": "2026-12-01"
+      },
+      "limit_spend_inr": 35000
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5960",
+    "6300",
+    "6381",
+    "6399",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "6513",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "6540",
+    "5816",
+    "4011",
+    "4112",
+    "9211",
+    "4111",
+    "4784",
+    "2741",
+    "2791",
+    "2842",
+    "5021",
+    "5039",
+    "5046",
+    "5051",
+    "5065",
+    "5072",
+    "5074",
+    "5085",
+    "5099",
+    "5111",
+    "5131",
+    "5137",
+    "5139",
+    "5169",
+    "5199",
+    "7311",
+    "7361",
+    "7372",
+    "7375",
+    "7379",
+    "7395",
+    "7399",
+    "8734",
+    "0763",
+    "0780",
+    "5261",
+    "1520",
+    "1711",
+    "1731",
+    "1740",
+    "1750",
+    "1761",
+    "1771",
+    "1799"
+  ],
+  "milestone_excluded_mcc": [
+    "5960",
+    "6300",
+    "6540",
+    "6513",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "5541",
+    "5542",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "5816",
+    "4111",
+    "4112",
+    "4784",
+    "2741",
+    "2791",
+    "2842",
+    "5021",
+    "5039",
+    "5046",
+    "5051",
+    "5065",
+    "5072",
+    "5074",
+    "5085",
+    "5099",
+    "5111",
+    "5131",
+    "5137",
+    "5139",
+    "5169",
+    "5199",
+    "7311",
+    "7361",
+    "7372",
+    "7375",
+    "7379",
+    "7395",
+    "7399",
+    "8734",
+    "0763",
+    "0780",
+    "5261",
+    "1520",
+    "1711",
+    "1731",
+    "1740",
+    "1750",
+    "1761",
+    "1771",
+    "1799"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent payments",
+      "source": {
+        "url": "https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-league-platinum.pdf",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 4000,
+    "source": {
+      "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "point_value_inr": {
+    "vouchers": 0.1,
+    "statement_credit": 0.07
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-league-platinum.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.kotak.bank.in/content/dam/Kotak/gsfcfiles/credit-cards/list-of-mccs-with-respect-to-revised-fees-and-rewards_june_01_2025.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
+      "verified_at": "2026-12-01"
+    }
+  ]
+}

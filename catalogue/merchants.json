@@ -149,6 +149,15 @@
   "category": "electronics"
  },
  {
+  "id": "flipkart-wholesale",
+  "names": [
+   "Flipkart Wholesale"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "grocery"
+ },
+ {
   "id": "google-pay",
   "names": [
    "Google Pay",
@@ -196,6 +205,17 @@
   "category": "travel"
  },
  {
+  "id": "marks-and-spencer",
+  "names": [
+   "Marks & Spencer",
+   "Marks and Spencer",
+   "M&S"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "fashion"
+ },
+ {
   "id": "meesho",
   "names": [
    "Meesho"
@@ -203,6 +223,16 @@
   "upi_handles": [],
   "mcc": null,
   "category": "fashion"
+ },
+ {
+  "id": "metro-cash-carry",
+  "names": [
+   "Metro Cash & Carry",
+   "Metro Cash and Carry"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "grocery"
  },
  {
   "id": "myntra",
@@ -221,6 +251,15 @@
   "upi_handles": [],
   "mcc": null,
   "category": "pharmacy"
+ },
+ {
+  "id": "nykaa",
+  "names": [
+   "Nykaa"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "fashion"
  },
  {
   "id": "ola",
@@ -345,6 +384,15 @@
   "upi_handles": [],
   "mcc": null,
   "category": "travel"
+ },
+ {
+  "id": "walmart",
+  "names": [
+   "Walmart"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "grocery"
  },
  {
   "id": "westside",

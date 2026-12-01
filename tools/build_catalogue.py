@@ -54,11 +54,12 @@ def sanity(cat):
         for x in c.get("caps", []):
             if x.get("limit_inr") is not None and x["limit_inr"] <= 0:
                 errs.append(f"{cid}: cap {x['id']} must be > 0")
-            if x.get("limit_inr") is None and x.get("limit_points") is None:
+            if x.get("limit_inr") is None and x.get("limit_points") is None and x.get("limit_spend_inr") is None:
                 errs.append(f"{cid}: cap {x['id']} has no limit")
         pts = any(r.get("points") is not None for r in c["earn"])
         if pts and not c.get("point_value_inr"):
-            errs.append(f"{cid}: points card without point_value_inr")
+            # Allowed (some banks state no ₹ value): the engine counts its points as ₹0.
+            print(f"WARNING {cid}: points card without point_value_inr; its points count as ₹0")
     for o in cat.get("offers", []):
         if o["valid"]["to"] < o["valid"]["from"]:
             errs.append(f"{o['id']}: valid.to before valid.from")

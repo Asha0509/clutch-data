@@ -1,0 +1,161 @@
+{
+  "id": "axis-my-zone",
+  "bank": "Axis Bank",
+  "name": "MY Zone",
+  "networks": [
+    "visa",
+    "rupay"
+  ],
+  "fee": {
+    "annual_inr": 500,
+    "joining_inr": 500,
+    "source": {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "default": true
+      },
+      "label": "4 EDGE REWARD points per ₹200 spent",
+      "points": 4,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "4814",
+    "4900",
+    "5541",
+    "5542",
+    "5944",
+    "5960",
+    "5983",
+    "6010",
+    "6011",
+    "6051",
+    "6300",
+    "6513",
+    "6540",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402"
+  ],
+  "milestone_excluded_mcc": [
+    "4900",
+    "5541",
+    "5542",
+    "5944",
+    "5960",
+    "5983",
+    "6300",
+    "6513",
+    "6540",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent",
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "mccs": [
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "pct": 1,
+      "label": "1% fee on education paid via third-party apps",
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 4000,
+    "max_per_cycle_inr": 400,
+    "source": {
+      "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+      "verified_at": "2026-12-01"
+    }
+  },
+  "milestones": [
+    {
+      "id": "annual-1000-points",
+      "spend_inr": 150000,
+      "period": "fee_year",
+      "value_inr": null,
+      "label": "1,000 EDGE REWARD points on ₹1.5 lakh spend in a card year",
+      "source": {
+        "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "verified_at": "2026-12-01"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "vouchers": 0.2
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+    "verified_at": "2026-12-01"
+  },
+  "sources": [
+    {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-myzone-credit-card.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://campaign.axis.bank.in/generic/terms-and-conditions-myzone.pdf",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.axis.bank.in/cards/credit-card/rupay-credit-card",
+      "verified_at": "2026-12-01"
+    }
+  ]
+}
