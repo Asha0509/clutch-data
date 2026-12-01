@@ -159,5 +159,54 @@
   "file": "text/www.idfcfirst.bank.in-a1e7831389.txt",
   "last_modified": "Fri, 27 Nov 2026 13:36:41 GMT",
   "sha256": "3ba489e28f37e481215acc5c6784c362bc6fe8aecf7aa17f3d5f1d36a092254e"
+ },
+ "https://www.sbicard.com/en/faq/cashback-sbi-card-faq.page": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-ddc10b054e.txt",
+  "last_modified": null,
+  "sha256": "383bc1e3655744777f8f3992739f2c9dd6e04d42ce1d076a83305a706d6b72ea"
+ },
+ "https://www.sbicard.com/en/most-important-terms-and-conditions.page": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-129abddea6.txt",
+  "last_modified": null,
+  "sha256": "37543a88130c89aa5a5c26139db4e930ac03f4161ebec0f462578111ae398494"
+ },
+ "https://www.sbicard.com/en/personal/credit-cards/rewards/cashback-sbi-card.page": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-fcb24fd5c5.txt",
+  "last_modified": null,
+  "sha256": "47107482b961382c13af9f153cd9a70fa4a0aa81eefb001e0ea031a33e405b1a"
+ },
+ "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simplyclick-sbi-card.json": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-b836dd02ec.txt",
+  "last_modified": "Thu, 08 Oct 2026 10:05:02 GMT",
+  "sha256": "45984df1c8ac15dcc1d75221b54c666bae0c264f3f22fbad604909a598e50968"
+ },
+ "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplyClick-TnC.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-f358ab8bff.txt",
+  "last_modified": "Wed, 29 Jul 2026 04:43:28 GMT",
+  "sha256": "0b0034175ff14f521b13442e5ccc3a899ef7fe41a53e1af4850a2503ad1075a6"
+ },
+ "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-ae5e7e6ead.txt",
+  "last_modified": "Thu, 26 Feb 2026 13:00:00 GMT",
+  "sha256": "a2dd4a247f793c37401d77ab03c5a72456b9ecfaaf7aaf9e54e5340276ca1a72"
+ },
+ "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/cashback-tnc-ekit.pdf": {
+  "checked_at": "2026-12-01",
+  "etag": null,
+  "file": "text/www.sbicard.com-2118dfe9a0.txt",
+  "last_modified": "Tue, 13 Oct 2026 03:09:48 GMT",
+  "sha256": "e16c9fd2b52d4297de992254a6db9b4c2774c450442bfccf75776d4ea86bd35d"
  }
 }

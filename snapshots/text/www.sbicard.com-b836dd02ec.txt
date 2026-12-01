@@ -1,0 +1,577 @@
+https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simplyclick-sbi-card.json
+
+{
+ "locale": "en",
+ "categoryLookup": [
+  {
+   "category": "featured"
+  },
+  {
+   "category": "rewards"
+  },
+  {
+   "category": "shopping"
+  }
+ ],
+ "tagLookup": {
+  "tag": "best-selling"
+ },
+ "filterBenefitsLookup": [
+  {
+   "filterBenefits": "milestone-benefits"
+  },
+  {
+   "filterBenefits": "online-spends"
+  }
+ ],
+ "monthlyIncomeRangeLookup": {
+  "monthlyIncomeRange": "1k-49k"
+ },
+ "isVerticalCardImage": "yes",
+ "isCoreCard": "yes",
+ "cardImage": "/static-resources/img/card-face/front/vertical/simply-click-card-face-min.png",
+ "cardImageAltText": "simply click card front",
+ "cardBackSideImage": "/static-resources/img/card-face/back/Vertical/simmply-click-back.png",
+ "cardBackSideImageAltText": "simply click card backside",
+ "cardKeyPoints": {
+  "keyPointsIconLookup": [
+   {
+    "keyPointsIcon": "1-percent-rewards-on-all-spends",
+    "keyPointsText": "10X Reward Points on Online* Spends"
+   },
+   {
+    "keyPointsIcon": "complimentary-priority-pass-membership",
+    "keyPointsText": "Rs. 2,000 e-Vouchers on Online Spends of Rs.1 Lakh and Rs.2 Lakhs"
+   },
+   {
+    "keyPointsIcon": "fuel-surcharge-waiver",
+    "keyPointsText": "1% Fuel Surcharge Waiver "
+   }
+  ]
+ },
+ "cardKeyHighlights": {
+  "keyHighlightsLookup": [
+   {
+    "keyHighlights": "milestone-benefits"
+   },
+   {
+    "keyHighlights": "e-shopping-rewards"
+   },
+   {
+    "keyHighlights": "spend-based-reversal"
+   }
+  ]
+ },
+ "ctaSection": [
+  {
+   "ctaText": "APPLY NOW",
+   "ctaView": "primary",
+   "ctaTarget": "_blank",
+   "urlType": "external",
+   "internalurl": "",
+   "externalurl": "/sprint/c/simplyClick?CS=sbic&GEMID1=simplyclick_home_product_catalog_eapply&GEMID2=org_rp",
+   "popupid": ""
+  },
+  {
+   "ctaText": "SEE BENEFITS",
+   "ctaView": "secondary",
+   "ctaTarget": "_self",
+   "urlType": "external",
+   "internalurl": "",
+   "externalurl": "/en/personal/credit-cards/simplyclick-sbi-card.html",
+   "popupid": ""
+  }
+ ],
+ "isCompare": "yes",
+ "isOnline": "yes",
+ "isVisibleOnWebsite": "yes",
+ "cardLaunchDate": "2024-09-15 00:00:00",
+ "productType": "SICL",
+ "themeInfoLookup": {
+  "themeInfo": "core-card-simply-click"
+ },
+ "leftBannerSection": {
+  "cardTitle": "SimplyCLICK SBI Card",
+  "cardSubTitle": "Check out with 10x Reward Points",
+  "bestForLabel": "Best For",
+  "bestForLookup": [
+   {
+    "bestFor": "milestone-benefits"
+   },
+   {
+    "bestFor": "e-shopping-rewards"
+   },
+   {
+    "bestFor": "spend-based-reversal"
+   }
+  ],
+  "bestForMoreText": "SimplyCLICK SBI Card makes your shopping more rewarding with e-Vouchers, Reward Points and more.",
+  "labelLookup": [
+   {
+    "label": "best-for-more-label"
+   },
+   {
+    "label": "best-for-less-label"
+   }
+  ],
+  "ctaSection": {
+   "ctaText": "Apply Now",
+   "ctaView": "primary",
+   "ctaTarget": "_blank",
+   "urlType": "external",
+   "internalurl": "",
+   "externalurl": "/sprint/c/simplyClick?CS=sbic&GEMID1=simplyclick_home_product_catalog_eapply&GEMID2=org_rp",
+   "popupid": ""
+  },
+  "isVerticalCardImage": "yes",
+  "cardImage": "/static-resources/img/card/product-detail-assets/core-cards/simply-click/left-banner/simply-click-card-face.png",
+  "cardImageAltText": "simply click card front image",
+  "cardBackSideImage": "/static-resources/img/card/card-face-assets/back-optimized/vertical/simmply-click-back.png",
+  "cardBackSideImageAltText": "simply click card back",
+  "backgroundImage": "/static-resources/img/card/product-detail-assets/core-cards/simply-click/left-banner/desktop-left-banner-simplyclick.jpg",
+  "backgroundImageAltText": "banner image",
+  "isFloralImage": "no",
+  "leftFloralImage": "/static-resources/img/card/product-detail-assets/core-cards/simply-click/left-banner/left-floral-simply-click.png",
+  "leftFloralImageAltText": "simply click left floral",
+  "rightFloralImage": "/static-resources/img/card/product-detail-assets/core-cards/simply-click/left-banner/right-floral-simply-click.png",
+  "rightFloralImageAltText": "right floral"
+ },
+ "subNavigationContainer": {
+  "subNavigationLookup": [
+   {
+    "subNavigation": "benefits"
+   },
+   {
+    "subNavigation": "privileges"
+   },
+   {
+    "subNavigation": "rewards"
+   },
+   {
+    "subNavigation": "fees"
+   },
+   {
+    "subNavigation": "features"
+   }
+  ]
+ },
+ "keyBenefitsContainer": {
+  "title1": "Key",
+  "title2": "BENEFITS",
+  "keyBenefitsLookup": [
+   {
+    "keyBenefits": "rewards-on-all-spends",
+    "benefitsText": "10X Reward Points on online spends"
+   },
+   {
+    "keyBenefits": "complimemtary-priority-pass-membership",
+    "benefitsText": "Rs. 2,000 e-Vouchers on annual Online* Spends of Rs. 1 Lakh and Rs. 2 Lakhs"
+   },
+   {
+    "keyBenefits": "fuel-surcharge-waiver",
+    "benefitsText": "1% Fuel Surcharge Waiver"
+   }
+  ],
+  "cardImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/key-benefits-desktop.jpg",
+  "cardImageAltText": "key benefit"
+ },
+ "exclusivePrivilegesContainer": {
+  "title1": "Exclusive",
+  "title2": "PRIVILEGES",
+  "exclusivePrivilegesLookup": [
+   {
+    "exclusivePrivileges": "welcome-gift",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "Get Amazon.in e-Gift Card worth Rs. 500 on payment of Annual Fee"
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/value-savings/simplyclick/simplyclick-welcome.pdf\">Click here</a> for detailed Terms and Conditions."
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "e-shopping-rewards",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "Earn 10X Reward Points on online spends with exclusive partners: Apollo 24x7, BookMyShow, Cleartrip, Dominos, IGP, Myntra, Netmeds, Swiggy, Yatra, Gyftr, Tata Cliq"
+     },
+     {
+      "list": "Earn 5X Reward Points on all other online spends \n"
+     }
+    ],
+    "backCard": [
+     {
+      "list": "Earn 1 Reward Point per Rs. 100 on all other spends"
+     },
+     {
+      "list": "4 Reward Points = Re 1"
+     },
+     {
+      "list": "Click <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/value-savings/simplyclick/simplyclick-sbi-card-rp-tnc.pdf\">here</a> for detailed Terms and Conditions"
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "milestone-benefits",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "E-Vouchers worth Rs. 2,000 each on reaching annual online spends of 1 Lakh and 2 Lakhs respectively"
+     },
+     {
+      "list": "E-Voucher Brands: Cleartrip, Yatra"
+     }
+    ],
+    "backCard": [
+     {
+      "list": "<a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/value-savings/simplyclick/Cleartrip Gift Card Combine -revised.pdf\">Cleartrip </a> Terms & Conditions"
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/value-savings/simplyclick/Yatra-SBI-Simply-CLICK-T&C.pdf\">Yatra</a> Terms & Conditions"
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "fuel-surcharge-waiver",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 3,000 at all petrol pumps across India."
+     },
+     {
+      "list": "Maximum waiver of Rs. 100 per statement cycle, per credit card account."
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "spend-based-reversal",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Annual Fee reversal on annual spends of 1 Lakh or more"
+    },
+    "compareText": ""
+   }
+  ],
+  "mobileExclusivePrivilegesImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/exclusive-privileges-mobile.jpg",
+  "mobileExclusivePrivilegesImageText": "exclusive privileges mobile image",
+  "mobileSmallImage": "/static-resources/img/exlusive-privilage-small.png",
+  "mobileSmallImageText": "exclusive privileges small",
+  "mobileLargeImage": "/static-resources/img/exlusive-privilage-large.png",
+  "mobileLargeImageText": "exclusive privileges large",
+  "labelLookup": [
+   {
+    "label": "exclusive-privileges-more"
+   },
+   {
+    "label": "exclusive-privileges-less"
+   }
+  ]
+ },
+ "exploreRewardsContainer": {
+  "title1": "Explore",
+  "title2": "REWARDS",
+  "exploreRewardsLookup": [
+   {
+    "exploreRewards": "milestone-benefits",
+    "listType": "bullet",
+    "description": {
+     "list": "E-Vouchers worth Rs. 2000 each on annual online spends of 1 lakh and 2 lakhs"
+    },
+    "bonusRewardsImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/exclusive-milestone.png",
+    "bonusRewardsImageAltText": "explore milestone",
+    "milestoneNumber": [
+     {
+      "rewardTitle": "Rs. 2,000",
+      "rewardSubTitle": "e-Vouchers for Cleartrip / Yatra",
+      "milestoneLabels": "1 Lakhs"
+     },
+     {
+      "rewardTitle": "Rs.2,000",
+      "rewardSubTitle": "e-Vouchers for Cleartrip / Yatra",
+      "milestoneLabels": "2 Lakhs"
+     }
+    ]
+   },
+   {
+    "exploreRewards": "e-shopping-rewards",
+    "listType": "bullet",
+    "description": [
+     {
+      "list": "10X Reward Points on online spends with exclusive partners: Apollo 24*7, BookMyShow, Cleartrip, Dominos, IGP, Myntra, Netmeds, Swiggy, Yatra, Gyftr, Tata Cliq"
+     },
+     {
+      "list": "5X Reward points on other online spends"
+     }
+    ],
+    "bonusRewardsImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/exclusive-rewards.png",
+    "bonusRewardsImageAltText": "explore reward"
+   }
+  ],
+  "tickerContainer": {
+   "ticketText": "Secured card variant 'Advantage' also available",
+   "tickerImage": "/static-resources/img/ticker.svg",
+   "tickerImageAltText": "ticker image"
+  }
+ },
+ "feesAndChargesContainer": {
+  "title1": "Credit Card",
+  "title2": "FEES and CHARGES",
+  "annualFeeLabel": "Annual Fee: Rs.",
+  "annualFeeAmount": "499",
+  "taxesLabel": "taxes",
+  "zeroFeeLabel": "",
+  "renewalFeeLabel": "Renewal Fee(per annum): Rs. ",
+  "renewalFeeAmount": "499",
+  "feesAndChargesSection": [
+   {
+    "tabLabel": "Fees & Charges",
+    "tabIconImage": "/static-resources/img/product/tab-rupee.svg",
+    "tabIconImageAltText": "rupee",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "section image",
+    "descriptionSection": {
+     "title": "Fees & Charges",
+     "listType": "bullet",
+     "description": [
+      {
+       "list": "Annual Fee: Rs. 499 + taxes"
+      },
+      {
+       "list": "Renewal Fee (per annum): Rs. 499 + taxes from second year onwards "
+      },
+      {
+       "list": "Renewal Fee is reversed if annual spends for last year >= Rs. 1,00,000."
+      },
+      {
+       "list": "Add-on Card Fee (per annum): Nil "
+      },
+      {
+       "list": "For information regarding fees and other applicable charges, please refer to the <a href=\"https://www.sbicard.com/en/most-important-terms-and-conditions.page\">Most Important Terms & Conditions</a>"
+      }
+     ]
+    }
+   },
+   {
+    "tabLabel": "FAQs",
+    "tabIconImage": "/static-resources/img/product/tab-faq.svg",
+    "tabIconImageAltText": "faq",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "section-image",
+    "descriptionSection": {
+     "title": "FAQ",
+     "listType": "bullet",
+     "description": [
+      {
+       "list": "<b>What is Annual Fee and Renewal Fee of the card?</b></br>\nThe Annual Fee of the card is Rs. 499 + taxes. The Renewal Fee is Rs. 499 + taxes from second year onwards. Renewal Fee is reversed if annual spends for last year >= Rs. 1,00,000."
+      },
+      {
+       "list": "<b>Can I use my card internationally?</b></br>\nYes, you can use your SimplyCLICK SBI CARD at over 24 million outlets across the globe, including 3,25,000 outlets in India. You can use your card to make payments at any outlet that accepts Visa / Master Card. You can withdraw cash from over 1 million Visa or MasterCard ATMs across the globe."
+      },
+      {
+       "list": "<b>How can I apply for the card?</b></br>\nYou can apply for an SBI Credit Card through our Website <a href=\"https://www.sbicard.com/en/eapply.page\">sbicard.com</a> or via our Chatbot ILA. Alternatively, you can call SBI Card Helpline 39 02 02 02 (prefix your city STD code) or visit the nearest SBI branch."
+      }
+     ]
+    }
+   }
+  ],
+  "labelLookup": [
+   {
+    "label": "fee-more"
+   },
+   {
+    "label": "fee-less"
+   }
+  ]
+ },
+ "termsAndDocumentsContainer": {
+  "title1": "Terms &",
+  "title2": "DOCUMENTS",
+  "ctaSection": [
+   {
+    "ctaText": "Digital Membership Kit ",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://static.sbicard.com/brochures-master/simplyCLICK/brochure/brochure.html#p=1",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Order of Payment Settlement",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/en/order-of-payment-settlement.page",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Most Important Terms & Conditions",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Terms & Conditions",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplyClick-TnC.pdf",
+    "popupid": ""
+   }
+  ]
+ },
+ "otherFeaturesContainer": {
+  "title1": "Other",
+  "title2": "FEATURES",
+  "otherFeaturesImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/other-features.png",
+  "otherFeaturesAltText": "other features image",
+  "otherFeaturesLookup": [
+   {
+    "otherFeatures": "contactless-advantage",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "<b>Tap & Pay with Ease:</b> Make everyday payments effortlessly with SimplyCLICK SBI Card. Simply tap your card on a secure reader for instant transactions.\n "
+     },
+     {
+      "list": "<b>Fast & Convenient:</b> No need to hand over your card or fumble for cash or coins. Tap and go for small, everyday payments in seconds."
+     },
+     {
+      "list": "<b>Secure Transactions:</b> Your card stays in your hand during the transaction, reducing the risk of loss or fraud. Visa PayWave’s unique security key ensures that even if the card is tapped multiple times, only one transaction is processed. "
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-signature-contactless-card/Signature Contactless FAQ.pdf\">Click here</a> for FAQs on contactless credit card."
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/cards/list-of-stores.pdf\">Click here</a> for the list of Merchants enabled for contactless transactions."
+     }
+    ]
+   },
+   {
+    "otherFeatures": "global-acceptance",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Accepted at over 24 million outlets globally, including 3,25,000 in India"
+     },
+     {
+      "list": "Use your card to make payments at any outlet that accepts VISA or Master Card"
+     }
+    ]
+   },
+   {
+    "otherFeatures": "cash-access-across-the-world",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Withdraw cash from over 1 million Visa or MasterCard ATMs across the globe"
+    }
+   },
+   {
+    "otherFeatures": "flexipay-emi",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Convert eligible purchases into easy monthly EMIs"
+     },
+     {
+      "list": "Applicable on transactions of Rs. 2,500 or more"
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/en/personal/benefits/lower-interest-option/flexi-pay.page\">Click here</a> to learn how to apply for Flexipay EMI"
+     }
+    ]
+   },
+   {
+    "otherFeatures": "add-on-cards",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Empower your family with <a href=\"https://www.sbicard.com/en/personal/benefits/add-on-card.page\">add-on cards</a> for your parents, spouse, children or siblings above the age of 18"
+    }
+   },
+   {
+    "otherFeatures": "utility-bill-payment-facility",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Pay your electricity, telephone, mobile and other utility bills using the Easy Bill Pay facility. <a href=\"https://www.sbicard.com/en/personal/benefits.page\">Click here</a> to know more"
+    }
+   },
+   {
+    "otherFeatures": "balance-transfer-on-emi",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Save money on your credit card repayments. "
+     },
+     {
+      "list": "Transfer outstanding balances of other banks’ credit cards to your SimplyCLICK SBI Card at a lower interest rate and repay in easy EMIs. <a href=\"https://www.sbicard.com/en/personal/benefits/lower-interest-option/balance-transfer-on-emi.page\">Click here</a> to know about Balance Transfer on EMI."
+     },
+     {
+      "list": "Login to your account to avail this facility."
+     }
+    ]
+   }
+  ],
+  "labelLookup": [
+   {
+    "label": "other-features-more"
+   },
+   {
+    "label": "other-features-less"
+   }
+  ]
+ },
+ "productVideosContainer": {
+  "title1": "Product",
+  "title2": "VIDEOS",
+  "productVideosSection": [
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simply-click-for-online-shopping-sbi-card-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "Simply CLICK for online shopping | SBI Card",
+    "videoLink": "https://www.youtube.com/watch?v=tvBOlhfBK-4"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simplyclick-thumbnail.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "10X Reward Points with SimplyCLICK SBI Card",
+    "videoLink": "https://www.youtube.com/watch?v=bGOgP94NMvk"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/the-many-rewards-of-the-simplyclick-sbi-card-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "The Many Rewards of the SimplyCLICK SBI Card",
+    "videoLink": "https://www.youtube.com/watch?v=wesp58Mc9YA"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simplyclick-sbi-card-your-perfect-online-shopping-partner-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "SimplyCLICK SBI Card: Your perfect online shopping partner",
+    "videoLink": "https://www.youtube.com/watch?v=BAPzyCp1J4M"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simplyclick-sbi-card-a-credit-card-for-the-generation-that-shops-online-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "SimplyCLICK SBI Card - A Credit Card for the Generation that Shops Online",
+    "videoLink": "https://www.youtube.com/watch?v=496VxdV3mDM"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simplyclick-sbi-card-a-credit-card-for-the-generation-that-shops-online-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "SBI SimplyCLICK Credit Card | Benefits & Rewards | Shopping Card",
+    "videoLink": "https://www.youtube.com/watch?v=J9XLdHfKagE"
+   }
+  ]
+ }
+}
