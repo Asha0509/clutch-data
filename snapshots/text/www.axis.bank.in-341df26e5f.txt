@@ -2563,14 +2563,13 @@ Fees & Charges
 Services
 FAQ's
  Fuel
- UPI card
  Co-branded
  LIC Axis Bank RuPay Credit Card
 2x reward points on LIC premium payments via LIC platforms and on international transactions
 8 complimentary domestic lounge access in a year 
 Seamless payments via UPI using credit card
-Joining Fee: Nil
-Annual Fee: Nil
+Joining Fee: ₹0
+Annual Fee: ₹0
  Know More
  Apply Now
  Lifestyle
@@ -2596,9 +2595,9 @@ Annual Fee: ₹500
 Complimentary Sony LIV Premium subscription for 1 Year worth ₹1499
 Flat ₹120 off* on Swiggy; twice a month 
 Enjoy complimentary airport lounge access* (4 times per year)
-Lifetime free offer valid till 31st December 2026
-Joining Fee: Nil
-Annual Fee: Nil
+Lifetime free offer valid from1st November - 31st December 2026
+Joining Fee: ₹0
+Annual Fee: ₹0
  (This card is currently Lifetime Free on the Visa Network) 
  Know More
  Apply Now
@@ -2611,9 +2610,9 @@ Annual Fee: Nil
 Welcome benefit of up to ₹300* on Utility bill payment
 Monthly 2 times - Flat ₹120* off on Zomato 
 10%* off on Blinkit and BookMyShow
-Lifetime free offer valid till 31st December 2026
-Joining Fee: Nil
-Annual Fee: Nil
+Lifetime free offer valid from1st November - 31st December 2026
+Joining Fee: ₹0
+Annual Fee: ₹0
  Know More
  Apply Now
  Best Seller
@@ -2630,7 +2629,6 @@ Annual Fee: ₹799
  Apply Now
  Best Seller
  Lifestyle
- UPI card
  Co-branded
  Shopping
  Entertainment

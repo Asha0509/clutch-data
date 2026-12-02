@@ -185,6 +185,7 @@ Sitemap 
 Gold Rate 
 Silver Rate 
 UPI Payments 
+Help Center 
 Accounts
 Savings Account 
 Zero Balance Digital Savings Account 
@@ -261,6 +262,7 @@ Sitemap 
 Gold Rate 
 Silver Rate 
 UPI Payments 
+Help Center 
 Kotak Group Companies
 Kotak Mutual Fund 
 Zurich Kotak General Insurance 

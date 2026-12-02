@@ -163,7 +163,7 @@ You can apply for a Dream Different Credit Card with a minimum Fixed Deposit of 
 Is there any joining fee or annual fee? 
 The joining fee for the Dream Different Credit Card w.e.f. 1st Sept 2026 is ₹ 500 (incl. GST). There is no annual fee. 
 How much do I need to spend to earn cashback? 
-Spend ₹15,000 or more in a billing cycle to be eligible for 2% cashback on spends made during that billing cycle. The maximum cashback per billing cycle is ₹500, including a maximum UPI cashback of ₹200 per billing cycle. The maximum cashback per transaction is ₹100.
+Spend ₹10,000 or more in a billing cycle to be eligible for 2% cashback on spends made during that billing cycle. The maximum cashback per billing cycle is ₹500, including a maximum UPI cashback of ₹200 per billing cycle. The maximum cashback per transaction is ₹100.
 How do I claim my cashback?   
 You can claim your cashback by 15th of every month via Kotak811 App for your statement generated in previous month. Unredeemed cashback shall expire if not redeemed within 30 days from the date it is made available for redemption. Eligibility for cashback is subject to the cardholder having paid the minimum amount due.
 Will my FD continue to earn interest?
@@ -267,6 +267,7 @@ Sitemap 
 Gold Rate 
 Silver Rate 
 UPI Payments 
+Help Center 
 Accounts
 Savings Account 
 Zero Balance Digital Savings Account 
@@ -343,6 +344,7 @@ Sitemap 
 Gold Rate 
 Silver Rate 
 UPI Payments 
+Help Center 
 Kotak Group Companies
 Kotak Mutual Fund 
 Zurich Kotak General Insurance 

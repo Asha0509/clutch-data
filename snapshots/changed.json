@@ -1,21 +1,23 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "changed": [
-  "https://campaign.axis.bank.in/generic/terms-and-conditions-neo.pdf",
-  "https://gokiwi.in/cards/yesbank/",
-  "https://gokiwi.in/rewards-policy-v2/",
-  "https://www.americanexpress.com/content/dam/amex/in/benefits/Membership_Rewards_Terms_Others.pdf",
-  "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/taj-terms-and-conditions.pdf",
-  "https://www.americanexpress.com/in/benefits/platinum-travel-credit-card/",
+  "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
   "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+  "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
   "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
-  "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
-  "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-neo-power-of-10.pdf",
-  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/neo-edge-rewards-mcc-exclusions.pdf",
-  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-neo-credit-card.pdf",
-  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Select-Credit-Card-Communication-May-26.pdf",
-  "https://www.idfcfirst.bank.in/credit-card/select",
-  "https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/DreamDifferent.pdf",
+  "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/rupay-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+  "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
+  "https://www.idfcfirst.bank.in/credit-card/classic",
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
   "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd",
   "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd/terms-and-conditions"
  ],
@@ -37,5 +39,5 @@
    "error": "ReadTimeout"
   }
  ],
- "total": 101
+ "total": 89
 }

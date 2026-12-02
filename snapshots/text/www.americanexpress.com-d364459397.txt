@@ -6,8 +6,7 @@ MenuMenu
 My Account
 Top Links
 View My Account Homepage
-Register for Online Services
-Activate My Card
+Activate Card and Create Account
 Ways to Pay with My Card
 Membership Rewards
 My Card
@@ -139,7 +138,7 @@ Corporate Card FAQs
 Merchant FAQs
 Top Actions
 Pay My Card Bill
-Register for Online Services
+Activate Card and Create Account
 Explore Rewards
 Top Questions
 Where can I see my recent transactions?
@@ -157,8 +156,7 @@ Need to Speak To Someone? Contact UsLog InLog OutLog InLog Out
 My Account
 Top Links
 View My Account Homepage
-Register for Online Services
-Activate My Card
+Activate Card and Create Account
 Ways to Pay with My Card
 Membership RewardsMy Card
 View My Card Activity
@@ -261,7 +259,7 @@ Personal Card FAQs
 Corporate Card FAQs
 Merchant FAQsTop Actions
 Pay My Card Bill
-Register for Online Services
+Activate Card and Create Account
 Explore RewardsTop Questions
 Where can I see my recent transactions?
 How should I accurately read my statement?
@@ -277,8 +275,7 @@ IndiaChange Country
 My Account
 Top Links
 View My Account Homepage
-Register for Online Services
-Activate My Card
+Activate Card and Create Account
 Ways to Pay with My Card
 Membership Rewards
 My Card
@@ -400,7 +397,7 @@ Corporate Card FAQs
 Merchant FAQs
 Top Actions
 Pay My Card Bill
-Register for Online Services
+Activate Card and Create Account
 Explore Rewards
 Top Questions
 Where can I see my recent transactions?

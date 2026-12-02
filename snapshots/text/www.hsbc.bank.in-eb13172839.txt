@@ -75,6 +75,7 @@ Credit cards
  Compare cards
  View all cards
 Credit cards features
+ Apple Pay
  Google Pay
  e-Mandate
  Instant EMI
@@ -311,6 +312,7 @@ Credit cards
  Compare cards
  View all cards
 Credit cards features
+ Apple Pay
  Google Pay
  e-Mandate
  Instant EMI
