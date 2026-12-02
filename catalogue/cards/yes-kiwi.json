@@ -1,7 +1,7 @@
 {
   "id": "yes-kiwi",
   "bank": "YES Bank",
-  "name": "Kiwi YES Bank Klick RuPay Credit Card",
+  "name": "Kiwi (Klick RuPay)",
   "networks": [
     "rupay"
   ],

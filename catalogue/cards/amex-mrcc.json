@@ -1,7 +1,7 @@
 {
   "id": "amex-mrcc",
   "bank": "American Express",
-  "name": "Membership Rewards Credit Card",
+  "name": "Membership Rewards",
   "networks": [
     "amex"
   ],

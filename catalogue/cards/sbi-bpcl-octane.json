@@ -1,7 +1,7 @@
 {
   "id": "sbi-bpcl-octane",
   "bank": "SBI Card",
-  "name": "BPCL SBI Card OCTANE",
+  "name": "BPCL Octane",
   "networks": [
     "visa",
     "rupay"

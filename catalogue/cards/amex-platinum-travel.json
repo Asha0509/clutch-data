@@ -1,7 +1,7 @@
 {
   "id": "amex-platinum-travel",
   "bank": "American Express",
-  "name": "Platinum Travel Credit Card",
+  "name": "Platinum Travel",
   "networks": [
     "amex"
   ],

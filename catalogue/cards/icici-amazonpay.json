@@ -1,7 +1,7 @@
 {
   "id": "icici-amazonpay",
   "bank": "ICICI Bank",
-  "name": "Amazon Pay ICICI Bank Credit Card",
+  "name": "Amazon Pay",
   "networks": [
     "visa"
   ],

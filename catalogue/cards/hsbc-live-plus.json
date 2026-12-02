@@ -1,7 +1,7 @@
 {
   "id": "hsbc-live-plus",
   "bank": "HSBC",
-  "name": "Live+ Credit Card",
+  "name": "Live+",
   "networks": [
     "visa"
   ],

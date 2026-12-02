@@ -1,7 +1,7 @@
 {
   "id": "sbi-simplyclick",
   "bank": "SBI Card",
-  "name": "SimplyCLICK SBI Card",
+  "name": "SimplyCLICK",
   "networks": [
     "visa",
     "mastercard"

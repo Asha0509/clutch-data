@@ -1,7 +1,7 @@
 {
   "id": "sbi-cashback",
   "bank": "SBI Card",
-  "name": "CASHBACK SBI Card",
+  "name": "Cashback",
   "networks": [
     "visa"
   ],
