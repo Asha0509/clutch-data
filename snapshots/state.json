@@ -94,6 +94,118 @@
   "length": 19090,
   "sha256": "00f4e5db2aac425a5207046c6550952723a4bcf41b2dca6e7e7eeaf1d10cea6f"
  },
+ "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DEB0ED152280F3\"",
+  "file": "text/www.au.bank.in-b59e0bc07b.txt",
+  "last_modified": "Wed, 13 May 2026 12:42:24 GMT",
+  "length": 1068,
+  "sha256": "4da491617330e90d2a9f9fa9bfbcdb18532bd0cb1e8dc3ab97c5935fd7dbe22d"
+ },
+ "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DF4F896856E059\"",
+  "file": "text/www.au.bank.in-8c87b903d5.txt",
+  "last_modified": "Tue, 01 Dec 2026 08:59:28 GMT",
+  "length": 179697,
+  "sha256": "b957a30675268fc6f9cebf7ccd56f5ac49383542ce7b054f0a281f2fcf53eeb1"
+ },
+ "https://www.au.bank.in/pdf/ca-credit-card/AU-CA-Credit-Card-Reward-Points-Terms-and-Conditions.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DE7B5A7C11B6A1\"",
+  "file": "text/www.au.bank.in-80835eb77d.txt",
+  "last_modified": "Fri, 06 Mar 2026 08:29:29 GMT",
+  "length": 2947,
+  "sha256": "5c63b9772199770f20d755bdba541fd578310a4db08974d25ed069d37362bd45"
+ },
+ "https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DF4798A80E0520\"",
+  "file": "text/www.au.bank.in-e91bda1021.txt",
+  "last_modified": "Sat, 21 Nov 2026 06:28:28 GMT",
+  "length": 3934,
+  "sha256": "5e30a9825b25f57ea5dd5cc4325349ca7a283e40fc57d481007c9f6757d61e5c"
+ },
+ "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DF3974EC09981D\"",
+  "file": "text/www.au.bank.in-9d70c32a57.txt",
+  "last_modified": "Tue, 03 Nov 2026 06:37:24 GMT",
+  "length": 12842,
+  "sha256": "d62d5e5b0e593cf54b39bfb114849116ab701fa2d16d58478537ed6534e47c91"
+ },
+ "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DEB6282A75C07D\"",
+  "file": "text/www.au.bank.in-2f84adbe24.txt",
+  "last_modified": "Wed, 20 May 2026 04:27:56 GMT",
+  "length": 99634,
+  "sha256": "d60459f12054ac8a6b29a784930ce63213a3a60f92532e8e78e25c0a249f60f6"
+ },
+ "https://www.au.bank.in/pdf/credit-card/revision-of-ixigo-au-credit-card-usage-tnc.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DE96D3CEDC4D13\"",
+  "file": "text/www.au.bank.in-06a8f9feac.txt",
+  "last_modified": "Fri, 10 Apr 2026 07:35:58 GMT",
+  "length": 2006,
+  "sha256": "bbed32c49a8bb9d198ff4196cc10a53438aa3abc40d85f8d8b581062aea40782"
+ },
+ "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DF4571FE8D1FDC\"",
+  "file": "text/www.au.bank.in-d9987911cb.txt",
+  "last_modified": "Wed, 18 Nov 2026 12:46:41 GMT",
+  "length": 3688,
+  "sha256": "92f42e0ac9aeb9d6ffcc68ffd1145ef14c997456f05e8097b980de7a10600239"
+ },
+ "https://www.au.bank.in/pdf/zenith-plus-credit-card/AUBank%20Meet%20Assist%20Terms%20and%20Conditions.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DE6572055058C9\"",
+  "file": "text/www.au.bank.in-4e5b067e9a.txt",
+  "last_modified": "Fri, 06 Feb 2026 11:22:32 GMT",
+  "length": 4432,
+  "sha256": "48f0404d9e018e7d4fa019790903248b209af2f2f62e02617f33871eee2bec4b"
+ },
+ "https://www.au.bank.in/pdf/zenith-plus-credit-card/Priority%20Pass%20Lounges.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DF2A74C292012C\"",
+  "file": "text/www.au.bank.in-a2509fd7f8.txt",
+  "last_modified": "Thu, 15 Oct 2026 04:28:27 GMT",
+  "length": 4274,
+  "sha256": "fb882a124aa7ff5cc7b20f1f44f1ec403e674e4f78d650ed1d4ad3b6a93699fb"
+ },
+ "https://www.au.bank.in/pdf/zenith-plus-credit-card/au-zenith-plus-credit-card-golf-booking-terms-and-conditions.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DE6A2CCA5BADD7\"",
+  "file": "text/www.au.bank.in-d633854711.txt",
+  "last_modified": "Thu, 12 Feb 2026 11:49:33 GMT",
+  "length": 10387,
+  "sha256": "aec18cc478958dc59e6521fb9af3374a2133dfdf819bbe717c6f1676dfcbb2aa"
+ },
+ "https://www.au.bank.in/pdfs/press-release/2026/AU-Small-Finance-Bank-unveils-a-curated-Credit-Cards-portfolio-aligned-with-Indias-evolving-aspirations.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DEAB67DCD3312F\"",
+  "file": "text/www.au.bank.in-83e516f6ad.txt",
+  "last_modified": "Wed, 06 May 2026 12:06:10 GMT",
+  "length": 8520,
+  "sha256": "c520ef7c04405ee6f04b796e16e27b3ba06f0660d1cb7d08369961b0a787c046"
+ },
+ "https://www.au.bank.in/pdfs/press-release/2026/Press-Release-CheQ-and-AU-Small-Finance-Bank-launch-Indias-First-Co-branded-LED-Credit-Card.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DE9B783CD462ED\"",
+  "file": "text/www.au.bank.in-449f4c2cce.txt",
+  "last_modified": "Thu, 16 Apr 2026 05:23:05 GMT",
+  "length": 7548,
+  "sha256": "b6bf4ecd714bcaed117150d45a83245b23483f9935ce85ba7b34bf808cdd138f"
+ },
+ "https://www.au.bank.in/pdfs/revision-of-ixigo-au-credit-card-usage-tnc_Lounge.pdf": {
+  "checked_at": "2026-12-03",
+  "etag": "\"0x8DE963D466FB759\"",
+  "file": "text/www.au.bank.in-87098bb75d.txt",
+  "last_modified": "Thu, 09 Apr 2026 13:38:25 GMT",
+  "length": 2217,
+  "sha256": "d8da34d8c2b9c81418ba65530dd459040e493399312ea8bf529f9a14498ae3b1"
+ },
  "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card": {
   "checked_at": "2026-12-02",
   "etag": null,
@@ -283,6 +395,46 @@
   "file": "text/www.axis.bank.in-50b8ccb27c.txt",
   "last_modified": "Wed, 30 Sep 2026 14:59:50 GMT",
   "sha256": "62fe2e14192f1fd294e21690bc33ec530db81e26d6b3f59b6603c676230d8859"
+ },
+ "https://www.getonecard.app/legal/fed_mitc/": {
+  "checked_at": "2026-12-03",
+  "etag": "W/\"2866a46cb68b045d6288b6482f8e18a4\"",
+  "file": "text/www.getonecard.app-039b7bf5f0.txt",
+  "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
+  "length": 48399,
+  "sha256": "186a48bc65c35c530c1a71d3e86fecc80430e07428d3cb436e70d297dcec2e84"
+ },
+ "https://www.getonecard.app/legal/fed_tncs/": {
+  "checked_at": "2026-12-03",
+  "etag": "W/\"f93582f13afd5171b04ce039ec4e0689\"",
+  "file": "text/www.getonecard.app-23b632c510.txt",
+  "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
+  "length": 76906,
+  "sha256": "f6b09e43e1d1a31630d90db76a06e2c5757b9e6783dbdb552b1d343057a4b19d"
+ },
+ "https://www.getonecard.app/legal/kfs_fed/": {
+  "checked_at": "2026-12-03",
+  "etag": "W/\"3bf2a96f30d5a461fb7949493efa2fca\"",
+  "file": "text/www.getonecard.app-97e8915be7.txt",
+  "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
+  "length": 5541,
+  "sha256": "bb701c218d5c78df81e41d018056bf88df1411faf44ed565d21a9a4992192fa9"
+ },
+ "https://www.getonecard.app/metal-credit-card/": {
+  "checked_at": "2026-12-03",
+  "etag": "W/\"4e001dc2f22a83c93ae4e6621aa186d2\"",
+  "file": "text/www.getonecard.app-a36efc3121.txt",
+  "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
+  "length": 3730,
+  "sha256": "6575bf0358e879ed2793a96f9ed000e6fff1da7638941cab8a4c87b0b42e27d6"
+ },
+ "https://www.getonecard.app/metal-credit-card/fees-and-charges/": {
+  "checked_at": "2026-12-03",
+  "etag": "W/\"a628ce3c81f5c1e2cdede76345ba7ce9\"",
+  "file": "text/www.getonecard.app-8ae77084a4.txt",
+  "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
+  "length": 3840,
+  "sha256": "01b112b0c8982f155173defe4532f0b6d2af561582a83da040aff5eee6fb4f3d"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/common/Credit-Cards/Regalia-Gold-Product-feature-change.pdf": {
   "checked_at": "2026-12-02",

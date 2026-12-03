@@ -1,0 +1,138 @@
+{
+  "id": "au-zenith",
+  "bank": "AU Small Finance Bank",
+  "name": "Zenith Credit Card",
+  "networks": [],
+  "fee": {
+    "annual_inr": 7999,
+    "joining_inr": 7999,
+    "waiver_spend_inr": 500000,
+    "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "min_inr": 99,
+      "label": "1% fee on domestic rent payments (min ₹99)",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "4900"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "threshold_period": "calendar_month",
+      "basis": "excess",
+      "label": "1% fee on utility spends above ₹50,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "5172",
+        "5541",
+        "5542",
+        "5552",
+        "5983"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 25000,
+      "threshold_period": "calendar_month",
+      "basis": "all",
+      "label": "1% fee on all fuel spends once they pass ₹25,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "4111",
+        "4112",
+        "4784"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 25000,
+      "threshold_period": "calendar_month",
+      "basis": "all",
+      "label": "1% fee on all transport and toll spends once they pass ₹25,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 100,
+    "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "benefits": [
+    {
+      "id": "domestic-lounge",
+      "kind": "lounge",
+      "title": "2 domestic airport lounge visits a quarter",
+      "detail": "Unlocked by ₹50,000 net retail spend in the previous calendar quarter. Primary cardholder only. ₹2 card check at entry.",
+      "count": 2,
+      "period": "quarter",
+      "unlock_spend_inr": 50000,
+      "source": {
+        "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "international-lounge",
+      "kind": "lounge",
+      "title": "2 international lounge visits a quarter (Priority Pass)",
+      "detail": "Outside India only. Priority Pass visits inside India and extra visits cost USD 35 + taxes each.",
+      "count": 2,
+      "period": "quarter",
+      "source": {
+        "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "forex_markup_pct": 3.49,
+  "source": {
+    "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/pdf/zenith-plus-credit-card/Priority%20Pass%20Lounges.pdf",
+      "verified_at": "2026-12-03"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "au-cheq",
+  "bank": "AU Small Finance Bank",
+  "name": "CheQ AU Credit Card",
+  "networks": [
+    "visa",
+    "rupay"
+  ],
+  "fee": {
+    "annual_inr": 0,
+    "joining_inr": 0,
+    "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "merchants": [
+          "amazon",
+          "flipkart",
+          "zomato",
+          "bigbasket"
+        ]
+      },
+      "label": "12% in CheQ points at partner brands (Visa variant)",
+      "rate_pct": 12,
+      "cap_id": "accelerated",
+      "source": {
+        "url": "https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "5814",
+          "5812",
+          "5262",
+          "5611",
+          "5621",
+          "5651",
+          "5691",
+          "5699",
+          "5732",
+          "5942",
+          "5311",
+          "5631",
+          "5641",
+          "5999",
+          "7296",
+          "5310",
+          "5331",
+          "5399",
+          "5655",
+          "5661",
+          "5681",
+          "5698",
+          "5941",
+          "5945",
+          "5411",
+          "5499",
+          "4112",
+          "4511",
+          "4131",
+          "4722",
+          "4723",
+          "4011",
+          "4121",
+          "7011"
+        ]
+      },
+      "label": "5% in CheQ points on food, shopping, grocery and travel codes (Visa variant)",
+      "rate_pct": 5,
+      "cap_id": "accelerated",
+      "source": {
+        "url": "https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "channels": [
+          "upi"
+        ]
+      },
+      "label": "2.5% in CheQ points on UPI paid through the CheQ app (RuPay variant)",
+      "rate_pct": 2.5,
+      "source": {
+        "url": "https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1% in CheQ points on other spends",
+      "rate_pct": 1,
+      "source": {
+        "url": "https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "accelerated",
+      "period": "statement_cycle",
+      "limit_points": 12000,
+      "over_cap": "base",
+      "source": {
+        "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "min_txn_inr": 200,
+  "reward_excluded_mcc": [
+    "6540",
+    "5944",
+    "5094",
+    "6513",
+    "6300",
+    "6381",
+    "5960",
+    "6012",
+    "6051",
+    "6399",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9400",
+    "9402",
+    "9405",
+    "5983",
+    "5172",
+    "5541",
+    "5542",
+    "5816",
+    "6010",
+    "6011"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "min_inr": 99,
+      "label": "1% fee on domestic rent payments (min ₹99)",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "4900"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "threshold_period": "calendar_month",
+      "basis": "excess",
+      "label": "1% fee on utility spends above ₹50,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "5172",
+        "5541",
+        "5542",
+        "5552",
+        "5983"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 25000,
+      "threshold_period": "calendar_month",
+      "basis": "all",
+      "label": "1% fee on all fuel spends once they pass ₹25,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "4111",
+        "4112",
+        "4784"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 25000,
+      "threshold_period": "calendar_month",
+      "basis": "all",
+      "label": "1% fee on all transport and toll spends once they pass ₹25,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 150,
+    "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "forex_markup_pct": 3.49,
+  "source": {
+    "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/pdfs/press-release/2026/Press-Release-CheQ-and-AU-Small-Finance-Bank-launch-Indias-First-Co-branded-LED-Credit-Card.pdf",
+      "verified_at": "2026-12-03"
+    }
+  ]
+}

@@ -1,12 +1,21 @@
 {
  "date": "2026-12-03",
  "changed": [
-  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/debit-card-approved-t-and-c.pdf",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-reward-points",
-  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card"
+  "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+  "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+  "https://www.au.bank.in/pdf/ca-credit-card/AU-CA-Credit-Card-Reward-Points-Terms-and-Conditions.pdf",
+  "https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf",
+  "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+  "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+  "https://www.au.bank.in/pdf/credit-card/revision-of-ixigo-au-credit-card-usage-tnc.pdf",
+  "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+  "https://www.au.bank.in/pdf/zenith-plus-credit-card/AUBank%20Meet%20Assist%20Terms%20and%20Conditions.pdf",
+  "https://www.au.bank.in/pdf/zenith-plus-credit-card/Priority%20Pass%20Lounges.pdf",
+  "https://www.au.bank.in/pdf/zenith-plus-credit-card/au-zenith-plus-credit-card-golf-booking-terms-and-conditions.pdf",
+  "https://www.au.bank.in/pdfs/press-release/2026/AU-Small-Finance-Bank-unveils-a-curated-Credit-Cards-portfolio-aligned-with-Indias-evolving-aspirations.pdf",
+  "https://www.au.bank.in/pdfs/press-release/2026/Press-Release-CheQ-and-AU-Small-Finance-Bank-launch-Indias-First-Co-branded-LED-Credit-Card.pdf",
+  "https://www.au.bank.in/pdfs/revision-of-ixigo-au-credit-card-usage-tnc_Lounge.pdf"
  ],
  "failed": [],
- "total": 10
+ "total": 14
 }

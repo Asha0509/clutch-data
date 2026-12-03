@@ -1,0 +1,101 @@
+{
+  "id": "au-business-cashback",
+  "bank": "AU Small Finance Bank",
+  "name": "Business Cashback Credit Card",
+  "networks": [],
+  "fee": {
+    "annual_inr": null,
+    "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "min_inr": 99,
+      "label": "1% fee on domestic rent payments (min ₹99)",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "4900"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "threshold_period": "calendar_month",
+      "basis": "excess",
+      "label": "1% fee on utility spends above ₹50,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "5172",
+        "5541",
+        "5542",
+        "5552",
+        "5983"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 25000,
+      "threshold_period": "calendar_month",
+      "basis": "all",
+      "label": "1% fee on all fuel spends once they pass ₹25,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "mccs": [
+        "4111",
+        "4112",
+        "4784"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 25000,
+      "threshold_period": "calendar_month",
+      "basis": "all",
+      "label": "1% fee on all transport and toll spends once they pass ₹25,000 in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 100,
+    "source": {
+      "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "forex_markup_pct": 3.49,
+  "source": {
+    "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+      "verified_at": "2026-12-03"
+    }
+  ]
+}

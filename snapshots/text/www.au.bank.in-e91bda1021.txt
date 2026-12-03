@@ -1,0 +1,108 @@
+https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf
+
+CheQ AU Credit Card Reward Points Usage Terms & Conditions
+Rewards Eligibility:
+Reward points will be calculated only when all the below conditions are met:
+- Minimum transaction amount: ₹200 per transaction (transactions below ₹200 are
+not eligible).
+- Reversals/Refunds: Reward points will be adjusted/reversed if the transaction is
+reversed/refunded.
+Rewards Categories:
+1. 12% Rewards:
+a. CheQ AU Credit Card holders will receive the 12% CheQ points (i.e. 24 CheQ
+points on every INR 200 spend) when they spend on the partnered brands OR
+pay utility bills via CheQ mobile app. The partnered brands are mentioned on
+the AU Small Finance Bank’s website and CheQ mobile app. The
+identification of partnered brands in a transaction happens via the MID
+shared by the network/banking partners.
+b. These rewards are applicable for spends done on Visa variant of CheQ AU
+Card and Rupay variant UPI spends done through CheQ app
+c. POS and Ecom spends done through Rupay Variant of CheQ AU Card will
+offer 12% rewards on spends done on CheQ Travel and Utility bill payments
+through CheQ app. Users will earn a base rate of 1% rewards on POS &
+ECOM transactions done on partner merchants via CheQ RuPay card.
+d. UPI transactions from other TPAP apps done thorough Rupay Variant of the
+Card on partner merchants will yield zero rewards.
+2. 5% rewards:
+a. CheQ AU Credit Card holders will receive the 5% CheQ points (i.e. 10 CheQ
+points on every INR 200 spend) when they spend on the key categories as
+mentioned below
+Merchant Category Code Merchant_Category
+5814 FAST FOOD RESTAURANTS
+EATING PLACES AND
+5812
+RESTAURANTS
+5262 ONLINE MARKETPLACES
+MEN/BOYS CLOTHING/ACC
+5611
+STORES
+WOMENS READY TO WEAR
+5621
+STORES
+5651 FAMILY CLOTHING STORES
+MENS/WOMENS CLOTHING
+5691
+STORES
+5699 MISC APPAREL/ACCESS STORES
+5732 ELECTRONICS STORES
+5942 BOOK STORES
+5311 DEPARTMENT STORES
+5631 WOMENS ACCESS/SPECIALTY
+CHILDREN/INFANTS WEAR
+5641
+STORES
+5999 MISC SPECIALTY RETAIL
+7296 CLOTHING/RENT/COSTUME/UNIFO
+5310 DISCOUNT STORES
+5331 VARIETY STORES
+5399 MISC GENERAL MERCHANDISE
+5655 SPORTS/RIDING APPAREL STORES
+5661 SHOE STORES
+5681 FURRIERS AND FUR SHOPS
+5698 WIG AND TOUPEE STORES
+5941 SPORTING GOODS STORES
+5945 HOBBY, TOY & GAME STORES
+GROCERY
+5411
+STORES/SUPERMARKETS
+5499 MISC FOOD STORES - DEFAULT
+4112 PASSENGER RAILWAYS
+4511 AIRLINES, AIR CARRIERS
+4131 BUS LINES
+4722 TRAVEL AGENCIES
+4723 TUI TRAVEL AGENCY
+4011 RAILROADS
+4121 TAXICABS/LIMOUSINES
+7011 HOTELS/MOTELS/RESORTS
+b. These rewards are applicable for spends done on Visa variant of CheQ AU
+Card and Rupay variant UPI spends done through CheQ app.
+c. Users will earn a base rate of 1% rewards on POS & ECOM transactions done
+on above MCCs using CheQ RuPay variant.
+d. UPI transactions from other TPAP apps done thorough Rupay Variant of the
+Card on these MCCs with yield zero rewards.
+3. 2.5% rewards
+a. CheQ AU Credit Card holder can earn 2.5% CheQ points (i.e. 5 CheQ points
+per INR 200) when they do UPI transaction via CheQ App.
+b. UPI transactions through RuPay Variant of the Card done on any other TPAP is
+not eligible for rewards.
+4. 1% rewards
+a. CheQ AU Credit Card holder can earn 1% CheQ points (i.e. 2 CheQ points
+per INR 200) on POS/ECOM/CTLS transactions when they spend on any other
+category/merchants which is not mentioned above and does not fall under
+the exclusion category.
+5. Exclusion Categories
+a. The below mentioned are the exclusion categories where customer will not
+earn any rewards:
+i. Wallet reloads: 6540
+ii. Jewellery & Gold: 5944, 5094
+iii. Rental payments/ Real estate: 6513
+iv. Insurance: 6300, 6381, 5960, 6012, 6051, 6399
+v. Education: 8211, 8220, 8241, 8244, 8249, 8299
+vi. Govt services: 9211, 9222, 9223, 9311, 9399, 9400, 9402, 9405
+vii. Fuel: 5172, 5541, 5542
+viii. Transactions converted to EMIs
+ix. Digital Gaming: 5816
+x. Cash: 6010, 6011
+For queries, Write to us on:
+- creditcard.support@aubank.in
+- Call us on toll free number 1800 1200 1500

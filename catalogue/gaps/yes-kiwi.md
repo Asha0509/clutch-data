@@ -51,3 +51,4 @@ Sources used:
   (yes.bank.in/.../rupay-credit-card) couldn't be read with curl/WebFetch (timeout / JS shell).
 
 - **2026-12-01:** YES Bank points (non-UPI) now valued at ₹0.10 (statement credit / vouchers, from the redemption rules) with the per-rule `point_value_inr`; Kiwis stay ₹0.25. Redeeming on flights or hotels gets ₹0.25, which Clutch doesn't assume.
+- **2026-12-03:** Re-check not possible. Every yes.bank.in / yesbank.in URL (listing page, MITC, KFS, even robots.txt) got no response from this machine: Akamai accepts the TLS connection, then sends nothing (curl: HTTP/2 INTERNAL_ERROR or 30 s timeout; WebFetch: timeout). Treated as bot protection and not worked around. Record left as verified on 2026-12-01.

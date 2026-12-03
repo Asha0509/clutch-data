@@ -1,0 +1,93 @@
+{
+  "id": "federal-onecard",
+  "bank": "Federal Bank",
+  "name": "OneCard",
+  "networks": [
+    "visa"
+  ],
+  "fee": {
+    "annual_inr": 0,
+    "joining_inr": 0,
+    "source": {
+      "url": "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1 point per ₹50 (fractional points below ₹50; 5X on your top 2 categories each month not modelled)",
+      "points": 1,
+      "per_inr": 50,
+      "source": {
+        "url": "https://www.getonecard.app/legal/fed_tncs/",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent payments",
+      "source": {
+        "url": "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "max_per_cycle_inr": 400,
+    "source": {
+      "url": "https://www.getonecard.app/legal/fed_mitc/",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "benefits": [
+    {
+      "id": "death-dues-waiver",
+      "kind": "insurance",
+      "title": "Dues waived up to ₹50,000 on accidental death",
+      "detail": "Outstanding waived up to ₹50,000 or the credit limit if the primary cardholder dies in an accident; card must have had a transaction in the 90 days before.",
+      "value_inr": 50000,
+      "source": {
+        "url": "https://www.getonecard.app/legal/fed_mitc/",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "forex_markup_pct": 1,
+  "source": {
+    "url": "https://www.getonecard.app/metal-credit-card/",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.getonecard.app/legal/fed_mitc/",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.getonecard.app/legal/fed_tncs/",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.getonecard.app/legal/kfs_fed/",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.getonecard.app/metal-credit-card/fees-and-charges/",
+      "verified_at": "2026-12-03"
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983",
+    "6513"
+  ]
+}
