@@ -1,6 +1,6 @@
 {
- "version": "2026.12.03-8",
- "generated_at": "2026-12-03T11:35:30Z",
+ "version": "2026.12.03-9",
+ "generated_at": "2026-12-03T12:32:55Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -772,6 +772,361 @@
    ]
   },
   {
+   "id": "au-altura-plus",
+   "bank": "AU Small Finance Bank",
+   "name": "Altura Plus Credit Card",
+   "networks": [],
+   "fee": {
+    "annual_inr": 499,
+    "joining_inr": 499,
+    "waiver_spend_inr": 80000,
+    "source": {
+     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "channels": [
+       "in_store"
+      ]
+     },
+     "label": "1.5% cashback on offline (POS) spends; the 1 point per ₹100 also earned there is not modelled",
+     "rate_pct": 1.5,
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "channels": [
+       "online"
+      ]
+     },
+     "label": "2X points online: 2 points per ₹100",
+     "points": 2,
+     "per_inr": 100,
+     "cap_id": "cycle-25000",
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "default": true
+     },
+     "label": "1 point per ₹100 on other (offline) spends",
+     "points": 1,
+     "per_inr": 100,
+     "cap_id": "cycle-25000",
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "surcharges": [
+    {
+     "mccs": [
+      "6513"
+     ],
+     "pct": 1,
+     "min_inr": 99,
+     "label": "1% fee on domestic rent payments (min ₹99)",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "4900"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 50000,
+     "threshold_period": "calendar_month",
+     "basis": "excess",
+     "label": "1% fee on utility spends above ₹50,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "5172",
+      "5541",
+      "5542",
+      "5552",
+      "5983"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 25000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "label": "1% fee on all fuel spends once they pass ₹25,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "4111",
+      "4112",
+      "4784"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 25000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "label": "1% fee on all transport and toll spends once they pass ₹25,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 100,
+    "source": {
+     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "forex_markup_pct": 3.49,
+   "source": {
+    "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+    "verified_at": "2026-12-03"
+   },
+   "sources": [
+    {
+     "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   ],
+   "caps": [
+    {
+     "id": "cycle-25000",
+     "period": "statement_cycle",
+     "limit_points": 25000,
+     "over_cap": "none",
+     "source": {
+      "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "milestones": [
+    {
+     "id": "month-20k",
+     "spend_inr": 20000,
+     "period": "calendar_month",
+     "value_inr": null,
+     "label": "500 bonus points on ₹20,000 retail spend in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "benefits": [
+    {
+     "id": "railway-lounge",
+     "kind": "lounge",
+     "title": "8 IRCTC railway lounge visits",
+     "count": 8,
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "point_value_inr": {
+    "vouchers": 0.2
+   }
+  },
+  {
+   "id": "au-altura",
+   "bank": "AU Small Finance Bank",
+   "name": "Altura Credit Card",
+   "networks": [],
+   "fee": {
+    "annual_inr": 199,
+    "joining_inr": 199,
+    "waiver_spend_inr": 40000,
+    "source": {
+     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "categories": [
+       "grocery",
+       "utilities"
+      ],
+      "mccs": [
+       "5311"
+      ]
+     },
+     "label": "2% cashback on groceries, departmental stores and utility bills",
+     "rate_pct": 2,
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "default": true
+     },
+     "label": "1% cashback on other retail spends",
+     "rate_pct": 1,
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "surcharges": [
+    {
+     "mccs": [
+      "6513"
+     ],
+     "pct": 1,
+     "min_inr": 99,
+     "label": "1% fee on domestic rent payments (min ₹99)",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "4900"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 50000,
+     "threshold_period": "calendar_month",
+     "basis": "excess",
+     "label": "1% fee on utility spends above ₹50,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "5172",
+      "5541",
+      "5542",
+      "5552",
+      "5983"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 25000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "label": "1% fee on all fuel spends once they pass ₹25,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "4111",
+      "4112",
+      "4784"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 25000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "label": "1% fee on all transport and toll spends once they pass ₹25,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 100,
+    "source": {
+     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "forex_markup_pct": 3.49,
+   "source": {
+    "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+    "verified_at": "2026-12-03"
+   },
+   "sources": [
+    {
+     "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   ],
+   "milestones": [
+    {
+     "id": "cycle-10k",
+     "spend_inr": 10000,
+     "period": "statement_cycle",
+     "value_inr": 50,
+     "label": "₹50 extra cashback on ₹10,000 retail spend in a statement cycle",
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "benefits": [
+    {
+     "id": "railway-lounge",
+     "kind": "lounge",
+     "title": "8 railway lounge visits a year",
+     "count": 8,
+     "period": "year",
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
    "id": "au-ca",
    "bank": "AU Small Finance Bank",
    "name": "AU CA Credit Card",
@@ -1136,6 +1491,33 @@
     {
      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
      "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   ],
+   "benefits": [
+    {
+     "id": "domestic-lounge",
+     "kind": "lounge",
+     "title": "2 domestic airport lounge visits a quarter",
+     "count": 2,
+     "period": "quarter",
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "id": "air-accident",
+     "kind": "insurance",
+     "title": "Air accident cover up to ₹50 lakh",
+     "value_inr": 5000000,
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
+      "verified_at": "2026-12-03"
+     }
     }
    ]
   },
@@ -1388,6 +1770,151 @@
    ]
   },
   {
+   "id": "au-instapay",
+   "bank": "AU Small Finance Bank",
+   "name": "InstaPay Credit Card",
+   "networks": [],
+   "fee": {
+    "annual_inr": 0,
+    "joining_inr": 0,
+    "source": {
+     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "categories": [
+       "dining",
+       "grocery"
+      ]
+     },
+     "label": "1% cashback on dining and groceries (max ₹100 a statement cycle)",
+     "rate_pct": 1,
+     "cap_id": "cycle-100",
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "default": true
+     },
+     "label": "No cashback outside the selected categories",
+     "rate_pct": 0,
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "surcharges": [
+    {
+     "mccs": [
+      "6513"
+     ],
+     "pct": 1,
+     "min_inr": 99,
+     "label": "1% fee on domestic rent payments (min ₹99)",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "4900"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 50000,
+     "threshold_period": "calendar_month",
+     "basis": "excess",
+     "label": "1% fee on utility spends above ₹50,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "5172",
+      "5541",
+      "5542",
+      "5552",
+      "5983"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 25000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "label": "1% fee on all fuel spends once they pass ₹25,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "4111",
+      "4112",
+      "4784"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 25000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "label": "1% fee on all transport and toll spends once they pass ₹25,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 100,
+    "source": {
+     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "forex_markup_pct": 3.49,
+   "source": {
+    "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+    "verified_at": "2026-12-03"
+   },
+   "sources": [
+    {
+     "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   ],
+   "caps": [
+    {
+     "id": "cycle-100",
+     "period": "statement_cycle",
+     "limit_inr": 100,
+     "over_cap": "none",
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ]
+  },
+  {
    "id": "au-prathama",
    "bank": "AU Small Finance Bank",
    "name": "Prathama Credit Card",
@@ -1548,6 +2075,147 @@
     },
     {
      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/personal-banking/credit-cards/prathama-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "au-spont",
+   "bank": "AU Small Finance Bank",
+   "name": "SPONT Credit Card",
+   "networks": [],
+   "fee": {
+    "annual_inr": 299,
+    "joining_inr": 299,
+    "source": {
+     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "default": true
+     },
+     "label": "1% cashback on all transactions (UPI coins not modelled)",
+     "rate_pct": 1,
+     "source": {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "surcharges": [
+    {
+     "mccs": [
+      "6513"
+     ],
+     "pct": 1,
+     "min_inr": 99,
+     "label": "1% fee on domestic rent payments (min ₹99)",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "4900"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 50000,
+     "threshold_period": "calendar_month",
+     "basis": "excess",
+     "label": "1% fee on utility spends above ₹50,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "5172",
+      "5541",
+      "5542",
+      "5552",
+      "5983"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 25000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "label": "1% fee on all fuel spends once they pass ₹25,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "mccs": [
+      "4111",
+      "4112",
+      "4784"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 25000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "label": "1% fee on all transport and toll spends once they pass ₹25,000 in a calendar month",
+     "source": {
+      "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 100,
+    "source": {
+     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "benefits": [
+    {
+     "id": "domestic-lounge",
+     "kind": "lounge",
+     "title": "2 domestic airport lounge visits a quarter",
+     "detail": "Unlocked by ₹50,000 net retail spend in the previous calendar quarter. Primary cardholder only. ₹2 card check at entry.",
+     "count": 2,
+     "period": "quarter",
+     "unlock_spend_inr": 50000,
+     "source": {
+      "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "forex_markup_pct": 3.49,
+   "source": {
+    "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+    "verified_at": "2026-12-03"
+   },
+   "sources": [
+    {
+     "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card",
      "verified_at": "2026-12-03"
     }
    ]
