@@ -1,6 +1,6 @@
 {
- "version": "2026.12.03-5",
- "generated_at": "2026-12-03T08:33:19Z",
+ "version": "2026.12.03-6",
+ "generated_at": "2026-12-03T09:11:18Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -3282,6 +3282,66 @@
    ]
   },
   {
+   "id": "hsbc-debit",
+   "kind": "debit",
+   "bank": "HSBC",
+   "name": "Debit Card",
+   "networks": [
+    "visa"
+   ],
+   "fee": {
+    "annual_inr": 300,
+    "source": {
+     "url": "https://www.hsbc.bank.in/accounts/terms/",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [],
+   "surcharges": [
+    {
+     "mccs": [
+      "5541",
+      "5542",
+      "5983"
+     ],
+     "pct": 2.5,
+     "min_inr": 10,
+     "label": "Fuel surcharge 2.5% (at least ₹10)",
+     "source": {
+      "url": "https://www.hsbc.bank.in/accounts/terms/",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "forex_markup_pct": 3.5,
+   "benefits": [
+    {
+     "id": "hsbc-debit-fraud-cover",
+     "kind": "insurance",
+     "title": "Card fraud cover",
+     "detail": "Lost card, skimming and online fraud, up to ₹4,00,000 (HSBC's FAQ says ₹2,00,000)",
+     "source": {
+      "url": "https://www.hsbc.bank.in/accounts/products/debit-card/",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://www.hsbc.bank.in/accounts/products/debit-card/",
+    "verified_at": "2026-12-03"
+   },
+   "sources": [
+    {
+     "url": "https://www.hsbc.bank.in/accounts/terms/",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/accounts/debit-card/guide.pdf",
+     "verified_at": "2026-12-03"
+    }
+   ]
+  },
+  {
    "id": "hsbc-live-plus",
    "bank": "HSBC",
    "name": "Live+",
@@ -4302,6 +4362,90 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
      "verified_at": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "icici-platinum-debit",
+   "kind": "debit",
+   "bank": "ICICI Bank",
+   "name": "Platinum Debit Card",
+   "networks": [
+    "visa"
+   ],
+   "fee": {
+    "annual_inr": 300,
+    "source": {
+     "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "international": true
+     },
+     "label": "2 points per ₹200 abroad",
+     "points": 2,
+     "per_inr": 200,
+     "source": {
+      "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "default": true
+     },
+     "label": "1 point per ₹200",
+     "points": 1,
+     "per_inr": 200,
+     "source": {
+      "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983"
+   ],
+   "forex_markup_pct": 3.5,
+   "benefits": [
+    {
+     "id": "icici-plat-debit-fuel",
+     "kind": "other",
+     "title": "No fuel surcharge on ICICI card machines",
+     "detail": "At HPCL, IOCL and BPCL pumps using ICICI Bank card machines",
+     "source": {
+      "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "id": "icici-plat-debit-lounge-select",
+     "kind": "lounge",
+     "title": "Domestic lounge (Select Banking only)",
+     "detail": "1 visit a quarter for Select Banking accounts, after ₹10,000 card spend in the previous quarter",
+     "source": {
+      "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/debit-card-approved-t-and-c.pdf",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+    "verified_at": "2026-12-03"
+   },
+   "sources": [
+    {
+     "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/debit-card-approved-t-and-c.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-reward-points",
+     "verified_at": "2026-12-03"
     }
    ]
   },
@@ -6887,6 +7031,83 @@
     {
      "url": "https://www.indusind.bank.in/in/en/personal/tnc-rupay-cc-cash-credit.html",
      "verified_at": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "indusind-visa-platinum-debit",
+   "kind": "debit",
+   "bank": "IndusInd Bank",
+   "name": "Visa Platinum Debit Card",
+   "networks": [
+    "visa"
+   ],
+   "earn": [],
+   "forex_markup_pct": 3.5,
+   "benefits": [
+    {
+     "id": "indusind-plat-debit-air-accident",
+     "kind": "insurance",
+     "title": "Air accident cover ₹30,00,000",
+     "detail": "Ticket bought with the card. Needs at least one card payment in the 90 days before the loss.",
+     "source": {
+      "url": "https://www.indusind.bank.in/in/en/personal/cards/debit-card/visa-platinum-debit-card.html",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "id": "indusind-plat-debit-lost-card",
+     "kind": "insurance",
+     "title": "Lost card cover ₹4,00,000",
+     "detail": "Needs at least one card payment in the 90 days before the loss.",
+     "source": {
+      "url": "https://www.indusind.bank.in/in/en/personal/cards/debit-card/visa-platinum-debit-card.html",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "id": "indusind-plat-debit-purchase",
+     "kind": "insurance",
+     "title": "Purchase protection ₹50,000",
+     "detail": "Purchases on the card, for 90 days. Needs at least one card payment in the 90 days before the loss.",
+     "source": {
+      "url": "https://www.indusind.bank.in/in/en/personal/insurance-on-card.html",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "id": "indusind-plat-debit-baggage",
+     "kind": "insurance",
+     "title": "Checked-baggage delay ₹25,000",
+     "detail": "Needs at least one card payment in the 90 days before the loss.",
+     "source": {
+      "url": "https://www.indusind.bank.in/in/en/personal/cards/debit-card/visa-platinum-debit-card.html",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "id": "indusind-plat-debit-fuel",
+     "kind": "other",
+     "title": "Fuel surcharge waiver",
+     "detail": "Up to ₹250 a month (the bank states no other conditions)",
+     "source": {
+      "url": "https://www.indusind.bank.in/in/en/personal/cards/debit-card/visa-platinum-debit-card.html",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://www.indusind.bank.in/in/en/personal/cards/debit-card/visa-platinum-debit-card.html",
+    "verified_at": "2026-12-03"
+   },
+   "sources": [
+    {
+     "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/schedule-of-charges/debit-cards/Schedule-of-Benefits-Charges-Paid-DC.pdf",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "url": "https://www.indusind.bank.in/in/en/personal/insurance-on-card.html",
+     "verified_at": "2026-12-03"
     }
    ]
   },
