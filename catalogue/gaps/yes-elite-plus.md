@@ -20,3 +20,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-individual/cards/credi
 - **Lounge**: title says "Lounge Access" and "International Lounge Access", but no counts on the page.
 - **Networks**: not stated.
 - **Surcharges** (rent, wallet, utilities, education, fuel/transport above thresholds): only in the MITC https://www.yes.bank.in/pdf?name=ybl_mitc_pdf.pdf; not modelled.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

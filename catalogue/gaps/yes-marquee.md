@@ -23,3 +23,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-individual/cards/credi
 ## Left out as one-time or plan-based offers
 - 40,000 points joining benefit (on joining fee payment).
 - ETPrime voucher (₹4,500) is entered as a benefit, but it is a joining perk.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

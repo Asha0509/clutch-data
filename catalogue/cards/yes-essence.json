@@ -178,5 +178,16 @@
   "source": {
     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/essence-credit-card",
     "verified_at": "2026-12-03"
-  }
+  },
+  "point_value_inr": {
+    "statement_credit": 0.1,
+    "vouchers": 0.1,
+    "travel": 0.25
+  },
+  "sources": [
+    {
+      "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT0D7487AE860E45A6A28CEF0199C9AC63/native/redemption_rules.pdf",
+      "verified_at": "2026-12-03"
+    }
+  ]
 }

@@ -20,3 +20,4 @@ Source used: https://www.yes.bank.in/personal-banking/cards/credit-card/reserv-c
 - **International lounge count**: "Access to airport lounges internationally", no number. https://www.yes.bank.in/pdf?name=yes_bank_international_lounge_program.pdf.
 - **BookMyShow 25% discount**: cap not on the page.
 - **Surcharges** (rent, wallet, utilities, education, fuel/transport above thresholds): only in the MITC https://www.yes.bank.in/pdf?name=ybl_mitc_pdf.pdf; not modelled.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

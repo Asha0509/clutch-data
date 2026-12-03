@@ -19,3 +19,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-individual/cards/credi
 - **Forex**: not on the page.
 - Utility/telecom bills and EMI are excluded by name; only 4900 has a code.
 - **Surcharges** (rent, wallet, utilities, education, fuel/transport above thresholds): only in the MITC https://www.yes.bank.in/pdf?name=ybl_fintech_mitc_2024.pdf; not modelled.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

@@ -14,3 +14,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-private-credit-card
 - **Networks**: not named on the page.
 - **Exclusions, caps, lounge, golf, insurance, concierge**: page only has "KNOW MORE" teasers; details in https://www.yes.bank.in/pdf?name=YesPrivateUsageGuide.pdf and MITC https://www.yes.bank.in/pdf?name=ybl_private_most_important_terms_and_conditions.pdf.
 - Fuel waiver mentioned ("refuelling your vehicles") without numbers.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

@@ -19,3 +19,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-individual/cards/credi
 
 ## Left out as one-time or plan-based offers
 - Amazon voucher ₹500 on ₹1,000 spend in the first 30 days; ETPrime membership on 1st anniversary.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

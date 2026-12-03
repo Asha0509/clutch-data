@@ -15,3 +15,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-first/cards/credit-car
 - **point_value_inr**: not on the page (the engine counts these points as ₹0 until filled). Redemption values are in https://www.yes.bank.in/pdf?name=redemption_rules.pdf.
 - **Networks**: page mentions both Mastercard SecureCode and Verified by VISA.
 - **Surcharges** (rent, wallet, utilities, education, fuel/transport above thresholds): only in the MITC https://www.yes.bank.in/pdf?name=ybl_mitc_pdf.pdf; not modelled.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

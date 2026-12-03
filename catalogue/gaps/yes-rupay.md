@@ -19,3 +19,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-individual/cards/credi
 - **Fees**: page says "Zero First Year / Renewal Membership Fee" (lifetime free) but no digit 0, so `fee` is omitted (validator). Add `fee.annual_inr`/`fee.joining_inr` = 0 via catalogue/reviewed_numbers.json if wanted.
 - **Surcharges** (rent, wallet, utilities, education, fuel/transport above thresholds): only in the MITC https://www.yes.bank.in/pdf?name=ybl_mitc_pdf.pdf; not modelled.
 - User guide https://www.yes.bank.in/pdf?name=ybl_rupay_credit_card_usage_guide.pdf not read.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

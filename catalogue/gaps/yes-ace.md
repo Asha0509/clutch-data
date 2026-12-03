@@ -19,3 +19,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-individual/cards/credi
 - **Fuel waiver transaction range**: only the pre-15 June 2026 range is on the page; only the ₹100/cycle cap is modelled.
 - **Networks**: not stated.
 - **Surcharges** (rent, wallet, utilities, education, fuel/transport above thresholds): only in the MITC https://www.yes.bank.in/pdf?name=ybl_mitc_pdf.pdf; not modelled.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.

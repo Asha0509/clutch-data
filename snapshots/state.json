@@ -1473,5 +1473,12 @@
   "length": 1968,
   "manual": "yes.bank.in via browser",
   "sha256": "fae303eb70b0dc2b1c8810f780cd4c8468406791a0bcb71558966f18c79a00d8"
+ },
+ "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT0D7487AE860E45A6A28CEF0199C9AC63/native/redemption_rules.pdf": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.yes.bank.in-6663a4350d.txt",
+  "length": 4485,
+  "manual": "browser (Claude in Chrome, user session) PDF",
+  "sha256": "17c98f1a743a4c450df7d92b6bfe8a06805ae377bfee4224f617bb5cd2cff45c"
  }
 }

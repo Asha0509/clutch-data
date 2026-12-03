@@ -20,3 +20,4 @@ Source used: https://www.yes.bank.in/personal-banking/yes-individual/cards/credi
 
 ## Left out as one-time or plan-based offers
 - Welcome vouchers worth ₹1,000; 5,000 bonus points on ₹50,000 in the first 90 days.
+- 2026-12-03: ₹ per point from redemption_rules.pdf (statement credit used for scoring); published.
