@@ -1,6 +1,6 @@
 {
- "version": "2026.12.03-7",
- "generated_at": "2026-12-03T10:43:04Z",
+ "version": "2026.12.03-8",
+ "generated_at": "2026-12-03T11:35:30Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -2567,6 +2567,23 @@
     }
    },
    "earn": [
+    {
+     "match": {
+      "top_categories": {
+       "count": 2,
+       "period": "calendar_month",
+       "min_categories": 3,
+       "min_per_category_inr": 750
+      }
+     },
+     "label": "5X points on your top 2 categories this month (needs Rs. 750+ in 3 categories)",
+     "points": 5,
+     "per_inr": 50,
+     "source": {
+      "url": "https://www.getonecard.app/legal/fed_mitc/",
+      "verified_at": "2026-12-03"
+     }
+    },
     {
      "match": {
       "default": true
@@ -9448,6 +9465,200 @@
    ]
   },
   {
+   "id": "yes-byoc-cashback",
+   "bank": "YES Bank",
+   "name": "BYOC (Cashback perk)",
+   "networks": [],
+   "earn": [
+    {
+     "match": {
+      "default": true
+     },
+     "label": "1% back on all spends (max ₹1,000 a cycle)",
+     "rate_pct": 1,
+     "cap_id": "cycle",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/byoc-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "caps": [
+    {
+     "id": "cycle",
+     "period": "statement_cycle",
+     "limit_inr": 1000,
+     "over_cap": "none",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/byoc-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311"
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 125,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/byoc-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "benefits": [
+    {
+     "id": "domestic-lounge",
+     "kind": "lounge",
+     "title": "1 domestic lounge visit a quarter",
+     "count": 1,
+     "period": "quarter",
+     "detail": "Primary cardholder.",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/byoc-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/byoc-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "yes-emi",
+   "bank": "YES Bank",
+   "name": "EMI Credit Card",
+   "networks": [],
+   "fee": {
+    "annual_inr": 499,
+    "joining_inr": 499,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "default": true
+     },
+     "label": "1% back on payments not converted to EMI (max ₹500 a month)",
+     "rate_pct": 1,
+     "cap_id": "month",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "caps": [
+    {
+     "id": "month",
+     "period": "calendar_month",
+     "limit_inr": 500,
+     "over_cap": "none",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "forex_markup_pct": 3.5,
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "yes-freo",
+   "bank": "YES Bank",
+   "name": "FREO (closed to new applicants)",
+   "networks": [
+    "mastercard"
+   ],
+   "fee": {
+    "annual_inr": 399,
+    "joining_inr": 399,
+    "waiver_spend_inr": 100000,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "default": true
+     },
+     "label": "1% back on all spends, no cap",
+     "rate_pct": 1,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "6513"
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 125,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "forex_markup_pct": 3.4,
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
    "id": "yes-kiwi",
    "bank": "YES Bank",
    "name": "Kiwi (Klick RuPay)",
@@ -9692,6 +9903,821 @@
      "verified_at": "2026-12-01"
     }
    ]
+  },
+  {
+   "id": "yes-max",
+   "bank": "YES Bank",
+   "name": "Max",
+   "networks": [],
+   "earn": [
+    {
+     "match": {
+      "default": true,
+      "channels": [
+       "in_store",
+       "online"
+      ]
+     },
+     "label": "5% back as cashback points on eligible POS and online payments",
+     "rate_pct": 5,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/max-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "6513",
+    "7349",
+    "6540",
+    "6541",
+    "7800",
+    "7801",
+    "7802",
+    "7995",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "6211",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "4900",
+    "4814",
+    "4816",
+    "4899",
+    "5960",
+    "6300",
+    "6381",
+    "4011",
+    "4111",
+    "4112",
+    "4784",
+    "7311",
+    "6010",
+    "6011",
+    "6012",
+    "6051",
+    "7322",
+    "4829",
+    "0820",
+    "0821",
+    "0822",
+    "0823",
+    "0824",
+    "0825",
+    "0763",
+    "0780",
+    "5261",
+    "1520",
+    "1711",
+    "1731",
+    "1740",
+    "1750",
+    "1761",
+    "1771",
+    "1799",
+    "5541",
+    "5542"
+   ],
+   "forex_markup_pct": 3.5,
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/max-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "yes-paisabazaar-paisasave-rupay",
+   "bank": "YES Bank",
+   "name": "Paisabazaar PaisaSave RuPay (virtual)",
+   "networks": [
+    "rupay"
+   ],
+   "earn": [
+    {
+     "match": {
+      "mccs": [
+       "5812",
+       "5813",
+       "5814",
+       "4511",
+       "4582",
+       "4722",
+       "7011",
+       "3501",
+       "3509",
+       "3513",
+       "3520",
+       "3530",
+       "3543",
+       "3553",
+       "3583",
+       "3637",
+       "3640",
+       "3642",
+       "3649",
+       "3657",
+       "3659",
+       "3690",
+       "3812",
+       "3020"
+      ],
+      "channels": [
+       "in_store",
+       "online"
+      ]
+     },
+     "label": "6% back (12 points per ₹200) on dining and travel, not on UPI (max 3,000 points a cycle)",
+     "points": 12,
+     "per_inr": 200,
+     "cap_id": "accelerated",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-rupay-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "channels": [
+       "upi"
+      ]
+     },
+     "label": "1% back (2 points per ₹200) on UPI payments above ₹2,000",
+     "points": 2,
+     "per_inr": 200,
+     "min_txn_inr": 2000,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-rupay-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "default": true,
+      "channels": [
+       "in_store",
+       "online"
+      ]
+     },
+     "label": "1% back (2 points per ₹200) on other card spends",
+     "points": 2,
+     "per_inr": 200,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-rupay-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "caps": [
+    {
+     "id": "accelerated",
+     "period": "statement_cycle",
+     "limit_points": 3000,
+     "over_cap": "base",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-rupay-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "6513",
+    "4900",
+    "8299",
+    "8211",
+    "8220",
+    "8241",
+    "6300",
+    "5094",
+    "5944",
+    "6538",
+    "9399",
+    "9311",
+    "8062",
+    "5912",
+    "4812",
+    "4784",
+    "4112",
+    "7538",
+    "5511",
+    "5521",
+    "5571",
+    "5533",
+    "5013",
+    "4814",
+    "8249",
+    "8099",
+    "8071",
+    "8050",
+    "5960",
+    "5965",
+    "7299",
+    "7311",
+    "7392",
+    "7399",
+    "8931",
+    "8999",
+    "8011",
+    "5172",
+    "5541",
+    "5542",
+    "5983"
+   ],
+   "point_value_inr": {
+    "statement_credit": 1
+   },
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-rupay-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "yes-paisabazaar-paisasave",
+   "bank": "YES Bank",
+   "name": "Paisabazaar PaisaSave",
+   "networks": [],
+   "fee": {
+    "annual_inr": 499,
+    "waiver_spend_inr": 120000,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "mccs": [
+       "5812",
+       "5813",
+       "5814",
+       "4511",
+       "4582",
+       "4722",
+       "7011",
+       "3501",
+       "3509",
+       "3513",
+       "3520",
+       "3530",
+       "3543",
+       "3553",
+       "3583",
+       "3637",
+       "3640",
+       "3642",
+       "3649",
+       "3657",
+       "3659",
+       "3690",
+       "3812",
+       "3020"
+      ]
+     },
+     "label": "6% back (12 points per ₹200) on dining and travel (max 3,000 points a cycle)",
+     "points": 12,
+     "per_inr": 200,
+     "cap_id": "accelerated",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "default": true
+     },
+     "label": "1% back (2 points per ₹200) on other spends",
+     "points": 2,
+     "per_inr": 200,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "caps": [
+    {
+     "id": "accelerated",
+     "period": "statement_cycle",
+     "limit_points": 3000,
+     "over_cap": "base",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "6513",
+    "4900",
+    "8299",
+    "8211",
+    "8220",
+    "8241",
+    "6300",
+    "5094",
+    "5944",
+    "6538",
+    "9399",
+    "9311",
+    "8062",
+    "5912",
+    "4812",
+    "4784",
+    "4112",
+    "7538",
+    "5511",
+    "5521",
+    "5571",
+    "5533",
+    "5013",
+    "4814",
+    "8249",
+    "8099",
+    "8071",
+    "8050",
+    "5960",
+    "5965",
+    "7299",
+    "7311",
+    "7392",
+    "7399",
+    "8931",
+    "8999",
+    "8011",
+    "5172",
+    "5541",
+    "5542",
+    "5983"
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "point_value_inr": {
+    "statement_credit": 1
+   },
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "yes-prosperity-cashback-plus",
+   "bank": "YES Bank",
+   "name": "Prosperity Cashback Plus (discontinued)",
+   "networks": [],
+   "fee": {
+    "annual_inr": 1499,
+    "joining_inr": 1499,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "mccs": [
+       "5300",
+       "5310",
+       "5311",
+       "5331",
+       "5399",
+       "5411",
+       "5422",
+       "5441",
+       "5451",
+       "5462",
+       "5499",
+       "5815",
+       "7820",
+       "7832",
+       "7841",
+       "7922"
+      ]
+     },
+     "label": "5% back on movies and grocery, on payments over ₹500 (max ₹100 a cycle)",
+     "rate_pct": 5,
+     "cap_id": "movie-grocery",
+     "min_txn_inr": 500,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "mccs": [
+       "4900"
+      ]
+     },
+     "label": "0.75% back on utility bills (max ₹750 a cycle)",
+     "rate_pct": 0.75,
+     "cap_id": "utility",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "default": true
+     },
+     "label": "0.75% back on other spends",
+     "rate_pct": 0.75,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "caps": [
+    {
+     "id": "movie-grocery",
+     "period": "statement_cycle",
+     "limit_inr": 100,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "id": "utility",
+     "period": "statement_cycle",
+     "limit_inr": 750,
+     "over_cap": "none",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311"
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 100,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "forex_markup_pct": 3.5,
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "yes-prosperity-cashback",
+   "bank": "YES Bank",
+   "name": "Prosperity Cashback (discontinued)",
+   "networks": [],
+   "fee": {
+    "annual_inr": 999,
+    "joining_inr": 999,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "mccs": [
+       "5300",
+       "5310",
+       "5311",
+       "5331",
+       "5399",
+       "5411",
+       "5422",
+       "5441",
+       "5451",
+       "5462",
+       "5499",
+       "5815",
+       "7820",
+       "7832",
+       "7841",
+       "7922"
+      ]
+     },
+     "label": "5% back on movies and grocery, on payments over ₹500 (max ₹100 a cycle)",
+     "rate_pct": 5,
+     "cap_id": "movie-grocery",
+     "min_txn_inr": 500,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "mccs": [
+       "4900"
+      ]
+     },
+     "label": "0.5% back on utility bills (max ₹750 a cycle)",
+     "rate_pct": 0.5,
+     "cap_id": "utility",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "match": {
+      "default": true
+     },
+     "label": "0.5% back on other spends",
+     "rate_pct": 0.5,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "caps": [
+    {
+     "id": "movie-grocery",
+     "period": "statement_cycle",
+     "limit_inr": 100,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    },
+    {
+     "id": "utility",
+     "period": "statement_cycle",
+     "limit_inr": 750,
+     "over_cap": "none",
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311"
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 100,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "forex_markup_pct": 3.5,
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "yes-uni-rupay",
+   "bank": "YES Bank",
+   "name": "Uni RuPay (virtual)",
+   "networks": [
+    "rupay"
+   ],
+   "earn": [
+    {
+     "match": {
+      "default": true,
+      "international": false
+     },
+     "label": "1% back as Uni coins on domestic spends",
+     "rate_pct": 1,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-rupay-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "5542",
+    "5983",
+    "5172",
+    "5540",
+    "6540",
+    "6513",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "4900",
+    "4812",
+    "4814",
+    "4815",
+    "4816",
+    "4821",
+    "4829",
+    "4899",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311"
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "max_txn_inr": 7500,
+    "max_per_cycle_inr": 500,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-rupay-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-rupay-credit-card",
+    "verified_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "yes-uni",
+   "bank": "YES Bank",
+   "name": "Uni",
+   "networks": [
+    "mastercard"
+   ],
+   "fee": {
+    "annual_inr": 499,
+    "waiver_spend_inr": 50000,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "earn": [
+    {
+     "match": {
+      "default": true,
+      "international": false
+     },
+     "label": "1% back as Uni coins on domestic spends",
+     "rate_pct": 1,
+     "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-credit-card",
+      "verified_at": "2026-12-03"
+     }
+    }
+   ],
+   "reward_excluded_mcc": [
+    "5542",
+    "5983",
+    "5172",
+    "5540",
+    "6540",
+    "6513",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "4900",
+    "4812",
+    "4814",
+    "4815",
+    "4816",
+    "4821",
+    "4829",
+    "4899",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311"
+   ],
+   "fuel_waiver": {
+    "pct": 1,
+    "max_txn_inr": 7500,
+    "max_per_cycle_inr": 500,
+    "source": {
+     "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-credit-card",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "forex_markup_pct": 0,
+   "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-credit-card",
+    "verified_at": "2026-12-03"
+   }
   }
  ],
  "offers": [
