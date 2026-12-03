@@ -1,0 +1,84 @@
+{
+  "id": "icici-platinum-debit",
+  "kind": "debit",
+  "bank": "ICICI Bank",
+  "name": "Platinum Debit Card",
+  "networks": [
+    "visa"
+  ],
+  "fee": {
+    "annual_inr": 300,
+    "source": {
+      "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "international": true
+      },
+      "label": "2 points per ₹200 abroad",
+      "points": 2,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1 point per ₹200",
+      "points": 1,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983"
+  ],
+  "forex_markup_pct": 3.5,
+  "benefits": [
+    {
+      "id": "icici-plat-debit-fuel",
+      "kind": "other",
+      "title": "No fuel surcharge on ICICI card machines",
+      "detail": "At HPCL, IOCL and BPCL pumps using ICICI Bank card machines",
+      "source": {
+        "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "icici-plat-debit-lounge-select",
+      "kind": "lounge",
+      "title": "Domestic lounge (Select Banking only)",
+      "detail": "1 visit a quarter for Select Banking accounts, after ₹10,000 card spend in the previous quarter",
+      "source": {
+        "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/debit-card-approved-t-and-c.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "source": {
+    "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/debit-card-approved-t-and-c.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-reward-points",
+      "verified_at": "2026-12-03"
+    }
+  ]
+}

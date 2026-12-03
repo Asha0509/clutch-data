@@ -1,10 +1,12 @@
 {
  "date": "2026-12-03",
  "changed": [
-  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
-  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
-  "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/best-credit-cards-india-2025.html"
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/debit-card-approved-t-and-c.pdf",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-reward-points",
+  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card"
  ],
  "failed": [],
- "total": 6
+ "total": 10
 }

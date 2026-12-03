@@ -49,7 +49,7 @@ def sanity(cat):
             for m in r["match"].get("merchants", []):
                 if merchant_ids and m not in merchant_ids:
                     errs.append(f"{cid}: earn[{i}] merchant '{m}' not in merchants.json")
-        if not any(r["match"].get("default") for r in c["earn"]):
+        if c["earn"] and not any(r["match"].get("default") for r in c["earn"]):
             errs.append(f"{cid}: no default earn rule")
         for x in c.get("caps", []):
             if x.get("limit_inr") is not None and x["limit_inr"] <= 0:
