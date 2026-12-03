@@ -29,13 +29,27 @@
       "match": {
         "merchants": [
           "amazon"
-        ]
+        ],
+        "requires": "amazon_prime"
       },
       "label": "5% back on Amazon.in (Prime members)",
       "rate_pct": 5,
       "source": {
         "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/tc-for-amazon-pay-credit-card.pdf",
         "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "match": {
+        "merchants": [
+          "amazon"
+        ]
+      },
+      "label": "3% back on Amazon.in (non-Prime members)",
+      "rate_pct": 3,
+      "source": {
+        "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+        "verified_at": "2026-12-03"
       }
     },
     {
@@ -156,7 +170,8 @@
       "source": {
         "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc-cc-gk-t.pdf",
         "verified_at": "2026-11-30"
-      }
+      },
+      "strictly_above": true
     },
     {
       "mccs": [
@@ -175,7 +190,8 @@
       "source": {
         "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc-cc-gk-t.pdf",
         "verified_at": "2026-11-30"
-      }
+      },
+      "strictly_above": true
     },
     {
       "mccs": [
@@ -235,5 +251,11 @@
     }
   ],
   "reward_rounding": "rupee_down",
-  "benefits": []
+  "benefits": [],
+  "conditions": [
+    {
+      "id": "amazon_prime",
+      "label": "I'm an Amazon Prime member"
+    }
+  ]
 }

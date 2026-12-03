@@ -128,7 +128,8 @@
         "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
         "verified_at": "2026-11-30"
       },
-      "max_inr": 3000
+      "max_inr": 3000,
+      "strictly_above": true
     },
     {
       "mccs": [

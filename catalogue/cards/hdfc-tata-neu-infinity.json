@@ -389,7 +389,8 @@
         "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
         "verified_at": "2026-11-30"
       },
-      "max_inr": 4999
+      "max_inr": 4999,
+      "strictly_above": true
     },
     {
       "mccs": [

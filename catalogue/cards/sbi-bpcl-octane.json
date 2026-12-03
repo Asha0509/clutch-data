@@ -174,7 +174,8 @@
       "source": {
         "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
         "verified_at": "2026-12-01"
-      }
+      },
+      "strictly_above": true
     },
     {
       "mccs": [
@@ -188,7 +189,8 @@
       "source": {
         "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
         "verified_at": "2026-12-01"
-      }
+      },
+      "strictly_above": true
     },
     {
       "mccs": [

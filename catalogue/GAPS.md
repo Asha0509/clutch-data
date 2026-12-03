@@ -18,7 +18,7 @@ Verified on 2026-11-30.
 | hdfc-swiggy | Forex markup is blank in the MITC table | No forex fee counted | Ask HDFC / wait for the MITC update |
 | hdfc-millennia, hdfc-tata-neu-infinity | Forex markup read from a merged MITC table cell | Probably right (3.5% / 2%) | Re-read the next MITC version |
 | amex-mrcc | No statement-credit value per point; only voucher values (≈ ₹0.33) | Points valued at the voucher rate | Amex terms page |
-| icici-amazonpay | Earn rates differ for Prime and non-Prime; Prime rates are entered | Non-Prime users see 5% at Amazon instead of 3% | Needs a "Prime member" toggle (see below) |
+| icici-amazonpay | Earn rates differ for Prime and non-Prime | **Modelled** (2026-12-03): `conditions: amazon_prime` + `match.requires`; non-Prime 3% from ICICI's card page. App 0.1.3 shows the switch | Done |
 | sbi-simplyclick | "10X/5X" written as multiples only; read as 10 and 5 points per ₹100 | Probably right | n/a |
 
 ## Card status
@@ -39,12 +39,12 @@ These are bank rules we know about but can't model. Each is under-counted or ove
 | Flat-rupee fees (₹199 on rent) | sbi-cashback, sbi-simplyclick | **Modelled** (`surcharges[].flat_inr`) | Done |
 | Fee caps (1% up to ₹3,000 / ₹4,999) | hdfc-millennia, hdfc-swiggy, hdfc-tata-neu-infinity | **Modelled** (`surcharges[].max_inr`) | Done |
 | International spends: no rewards (ICICI) / 10X (IDFC) | icici-amazonpay, idfc-first-millennia | **Modelled** (`match.international`) | Done |
-| Bonus for N transactions a month (Amex: 4 × ₹1,500) | amex-mrcc | Not counted | A transaction-count milestone type |
+| Bonus for N transactions a month (Amex: 4 × ₹1,500) | amex-mrcc | Engine supports it (`milestones[].payments`, app 0.1.3) | Enter the MRCC milestone once its value and terms are re-checked on Amex's page |
 | Per-payment tiers (UPI 1X up to ₹2,000, 3X above) | idfc-first-millennia | No UPI rule | `earn[].tiers` |
 | Caps on the cardholder's **statement quarter** | axis-flipkart | Uses the calendar quarter | `period: statement_quarter` |
-| Brand rate limited to one of its MCCs (Uber 5% only on 4121) | hdfc-millennia | 5% on all Uber spends | `match.merchants` + `match.mccs` both required |
+| Brand rate limited to one of its MCCs (Uber 5% only on 4121) | hdfc-millennia | **Modelled** (`match.require_all`) | Done |
 | Context the MCC can't show (education via CRED, SmartBuy, gift cards, EMI, tolls) | most | Ignored | Needs channel/partner data, not MCCs |
-| Thresholds that are strictly "above" (fee only over ₹1,000) | sbi-* | Engine uses ≥, so a payment of exactly ₹1,000 is charged | Off by one payment at one amount; low priority |
+| Thresholds that are strictly "above" (fee only over ₹1,000) | sbi-*, hdfc fuel, icici fuel/utilities | **Modelled** (`surcharges[].strictly_above`) where the bank's text says exceeding/more than (17 surcharges) | Axis "from", HDFC utilities, ICICI transport/wallet and YES Kiwi wording not yet confirmed |
 
 ## Shared tables
 

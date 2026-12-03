@@ -1,6 +1,6 @@
 {
- "version": "2026.12.03-11",
- "generated_at": "2026-12-03T13:30:25Z",
+ "version": "2026.12.03-13",
+ "generated_at": "2026-12-03T21:31:39Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -3526,7 +3526,8 @@
      "source": {
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
       "verified_at": "2026-12-01"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -3815,7 +3816,8 @@
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
       "verified_at": "2026-11-30"
      },
-     "max_inr": 3000
+     "max_inr": 3000,
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -4090,7 +4092,8 @@
      "source": {
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
       "verified_at": "2026-12-01"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -4324,7 +4327,8 @@
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/combined-mitc-02-sept-2026-swiggy.pdf",
       "verified_at": "2026-11-30"
      },
-     "max_inr": 4999
+     "max_inr": 4999,
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -4754,7 +4758,8 @@
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
       "verified_at": "2026-11-30"
      },
-     "max_inr": 4999
+     "max_inr": 4999,
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -5328,13 +5333,27 @@
      "match": {
       "merchants": [
        "amazon"
-      ]
+      ],
+      "requires": "amazon_prime"
      },
      "label": "5% back on Amazon.in (Prime members)",
      "rate_pct": 5,
      "source": {
       "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/tc-for-amazon-pay-credit-card.pdf",
       "verified_at": "2026-11-30"
+     }
+    },
+    {
+     "match": {
+      "merchants": [
+       "amazon"
+      ]
+     },
+     "label": "3% back on Amazon.in (non-Prime members)",
+     "rate_pct": 3,
+     "source": {
+      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+      "verified_at": "2026-12-03"
      }
     },
     {
@@ -5455,7 +5474,8 @@
      "source": {
       "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc-cc-gk-t.pdf",
       "verified_at": "2026-11-30"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -5474,7 +5494,8 @@
      "source": {
       "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc-cc-gk-t.pdf",
       "verified_at": "2026-11-30"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -5534,7 +5555,13 @@
     }
    ],
    "reward_rounding": "rupee_down",
-   "benefits": []
+   "benefits": [],
+   "conditions": [
+    {
+     "id": "amazon_prime",
+     "label": "I'm an Amazon Prime member"
+    }
+   ]
   },
   {
    "id": "icici-coral",
@@ -5741,7 +5768,8 @@
      "source": {
       "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
       "verified_at": "2026-12-01"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -5757,7 +5785,8 @@
      "source": {
       "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
       "verified_at": "2026-12-01"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -9283,7 +9312,8 @@
      "source": {
       "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
       "verified_at": "2026-12-01"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -9297,7 +9327,8 @@
      "source": {
       "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
       "verified_at": "2026-12-01"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -9502,7 +9533,8 @@
      "source": {
       "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
       "verified_at": "2026-11-30"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -9516,7 +9548,8 @@
      "source": {
       "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
       "verified_at": "2026-11-30"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -9656,7 +9689,8 @@
      "source": {
       "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
       "verified_at": "2026-12-01"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -9670,7 +9704,8 @@
      "source": {
       "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
       "verified_at": "2026-12-01"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -9897,7 +9932,8 @@
      "source": {
       "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
       "verified_at": "2026-11-30"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [
@@ -9911,7 +9947,8 @@
      "source": {
       "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
       "verified_at": "2026-11-30"
-     }
+     },
+     "strictly_above": true
     },
     {
      "mccs": [

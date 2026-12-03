@@ -195,7 +195,8 @@
       "source": {
         "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
         "verified_at": "2026-12-01"
-      }
+      },
+      "strictly_above": true
     },
     {
       "mccs": [

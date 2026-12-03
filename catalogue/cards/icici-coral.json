@@ -203,7 +203,8 @@
       "source": {
         "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
         "verified_at": "2026-12-01"
-      }
+      },
+      "strictly_above": true
     },
     {
       "mccs": [
@@ -219,7 +220,8 @@
       "source": {
         "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
         "verified_at": "2026-12-01"
-      }
+      },
+      "strictly_above": true
     },
     {
       "mccs": [
