@@ -1,0 +1,158 @@
+{
+  "id": "sc-rewards",
+  "bank": "Standard Chartered",
+  "name": "Rewards Credit Card",
+  "networks": [
+    "visa",
+    "mastercard"
+  ],
+  "fee": {
+    "annual_inr": 1000,
+    "joining_inr": 0,
+    "waiver_spend_inr": 150000,
+    "source": {
+      "url": "https://av.sc.bank.in/content/docs/in-rewards-most-important-terms-and-conditions.pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "9211",
+          "9222",
+          "9311",
+          "9399",
+          "9402",
+          "6300",
+          "5960"
+        ]
+      },
+      "label": "1 point per ₹150 on government and insurance payments",
+      "points": 1,
+      "per_inr": 150,
+      "source": {
+        "url": "https://av.sc.bank.in/content/docs/in-rewardscard-product-terms-and-conditions.pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "4 points per ₹150 on other spends",
+      "points": 4,
+      "per_inr": 150,
+      "source": {
+        "url": "https://av.sc.bank.in/content/docs/in-rewardscard-product-terms-and-conditions.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983",
+    "6010",
+    "6011",
+    "6012",
+    "6051"
+  ],
+  "milestone_excluded_mcc": [
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402",
+    "6300",
+    "5960",
+    "5541",
+    "5542",
+    "5983"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent payments",
+      "source": {
+        "url": "https://av.sc.bank.in/content/docs/in-rewards-most-important-terms-and-conditions.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 2000,
+    "max_per_cycle_inr": 400,
+    "source": {
+      "url": "https://av.sc.bank.in/content/docs/in-rewardscard-product-terms-and-conditions.pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "milestones": [
+    {
+      "id": "bonus-20k",
+      "spend_inr": 20000,
+      "period": "statement_cycle",
+      "value_inr": null,
+      "label": "Spend over ₹20,000 in a cycle: extra 4 points per ₹150 above it (max 2,000 points)",
+      "source": {
+        "url": "https://av.sc.bank.in/content/docs/in-rewardscard-product-terms-and-conditions.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "id": "domestic-lounge",
+      "kind": "lounge",
+      "title": "1 domestic airport lounge visit a quarter",
+      "detail": "Per calendar quarter; primary and add-on cardholders each get it. Card swipe of ₹2 (Visa) or ₹25 hold (Mastercard) at entry.",
+      "count": 1,
+      "period": "quarter",
+      "source": {
+        "url": "https://av.sc.bank.in/content/docs/in-rewardscard-product-terms-and-conditions.pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "renewal-fee-points",
+      "kind": "other",
+      "title": "4,000 points when you pay the renewal fee",
+      "detail": "Only if the fee was not reversed for ₹1,50,000 spend; credited within 60 days of the fee.",
+      "count": 1,
+      "period": "fee_year",
+      "source": {
+        "url": "https://av.sc.bank.in/content/docs/in-rewards-most-important-terms-and-conditions.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "catalogue": 0.25,
+    "statement_credit": 0.2
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.sc.bank.in/credit-cards/rewards-credit-card/",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://av.sc.bank.in/content/docs/in-rewardscard-product-terms-and-conditions.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://av.sc.bank.in/content/docs/in-rewards-most-important-terms-and-conditions.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.sc.bank.in/credit-cards/tariffs-and-charges/",
+      "verified_at": "2026-12-03"
+    }
+  ]
+}

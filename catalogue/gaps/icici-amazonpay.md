@@ -41,3 +41,9 @@ Sources used (all ICICI official; icicibank.com now 301-redirects to icici.bank.
 - Forex: the MITC shows a 1.99% mark-up as the current charge (w.e.f. Oct 1, 2025; earlier 3.5%). The product page also says 1.99%.
 - Network: Visa, from the MITC ("rates provided by VISA") and the product-page card image.
 - Merchant category labels (amazon → electronics, amazon-pay → other) are our labels, not bank facts.
+
+## Re-check and benefits, 2026-12-03
+- **Re-checked against today's official pages; nothing changed.** These still match: T&C XXIV (5% Prime / 3% non-Prime / 2% / 1%, and the Oct 11, 2025 exclusions), MITC "last updated July 10, 2026" (nil fees, 1.99% forex, the surcharges, the MCC table, the 1% fuel waiver), and the product page. Existing `verified_at` dates are unchanged.
+- **Benefits: none found, so `benefits: []`.** The product page, T&C and MITC mention no lounge, movie, dining or golf benefit. T&C §IX and the MITC say only that ICICI "may offer various insurance benefits from time to time" or "free insurance cover on certain Cards". Neither names a cover or amount for this card, so no insurance benefit is listed.
+- **Not added:** ICICI's Culinary Treats dining programme isn't mentioned on any page for this card, and it's a programme offer rather than a card benefit. The "₹200 cashback on joining" appears only in a customer review on the product page, not in the terms.
+- **Not modelled:** a 1% dynamic currency conversion fee (MITC, w.e.f. Jan 15, 2026) on INR transactions with merchants registered abroad. The schema has no field for it.

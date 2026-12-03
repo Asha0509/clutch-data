@@ -1,0 +1,283 @@
+{
+  "id": "indusind-legend",
+  "bank": "IndusInd Bank",
+  "name": "Legend",
+  "networks": [
+    "visa"
+  ],
+  "fee": {
+    "joining_inr": 5000,
+    "annual_inr": 0,
+    "source": {
+      "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "4900",
+          "6300",
+          "5960",
+          "9211",
+          "9222",
+          "9311",
+          "9399",
+          "9402",
+          "8211",
+          "8220",
+          "8241",
+          "8244",
+          "8249",
+          "8299",
+          "6513"
+        ]
+      },
+      "label": "0.7 points per ₹100 on utilities, insurance, government, education and rent",
+      "points": 0.7,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "4814"
+        ]
+      },
+      "label": "1 point per ₹100 on telecom, any day",
+      "points": 1,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "days_of_week": [
+          6,
+          7
+        ]
+      },
+      "label": "2 points per ₹100 on Saturday and Sunday",
+      "points": 2,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1 point per ₹100 on weekdays",
+      "points": 1,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983"
+  ],
+  "milestone_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983",
+    "4900",
+    "6300",
+    "5960",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "4814",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent paid through apps",
+      "source": {
+        "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "source": {
+      "url": "https://www.indusind.bank.in/in/en/personal/tnc-petrol-surcharge-waiver.html",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "milestones": [
+    {
+      "id": "year-5l",
+      "spend_inr": 500000,
+      "period": "fee_year",
+      "value_inr": null,
+      "label": "3,000 bonus points on ₹5 lakh spend in a card year",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/tnc-signature-legend-bonus-rewards-on-spends.html",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "id": "bms-bogo",
+      "kind": "movies",
+      "title": "1 free movie ticket a month on BookMyShow",
+      "detail": "Buy one get one; free ticket capped at ₹200. Book 2+ tickets.",
+      "count": 1,
+      "period": "calendar_month",
+      "value_inr": 200,
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "lost-baggage",
+      "kind": "insurance",
+      "title": "Lost baggage cover up to ₹1 lakh",
+      "value_inr": 100000,
+      "detail": "Overseas travel only; tickets must be booked on the card and the bank told 48 hours before travel.",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "delayed-baggage",
+      "kind": "insurance",
+      "title": "Delayed baggage cover up to ₹25,000",
+      "value_inr": 25000,
+      "detail": "Overseas travel only; tickets must be booked on the card and the bank told 48 hours before travel.",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "lost-passport",
+      "kind": "insurance",
+      "title": "Lost passport cover up to ₹50,000",
+      "value_inr": 50000,
+      "detail": "Overseas travel only; tickets must be booked on the card and the bank told 48 hours before travel.",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "lost-ticket",
+      "kind": "insurance",
+      "title": "Lost ticket cover up to ₹25,000",
+      "value_inr": 25000,
+      "detail": "Overseas travel only; tickets must be booked on the card and the bank told 48 hours before travel.",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "missed-connection",
+      "kind": "insurance",
+      "title": "Missed connection cover up to ₹25,000",
+      "value_inr": 25000,
+      "detail": "Overseas travel only; tickets must be booked on the card and the bank told 48 hours before travel.",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "total-protect",
+      "kind": "insurance",
+      "title": "Lost card and counterfeit fraud cover up to your credit limit",
+      "detail": "Covers misuse up to 48 hours before you report the loss.",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "concierge",
+      "kind": "other",
+      "title": "24x7 concierge",
+      "detail": "Travel, hotel and gift bookings.",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "auto-assist",
+      "kind": "other",
+      "title": "Roadside Auto Assist",
+      "detail": "Towing and emergency fuel (up to 5 litres) in Mumbai, Delhi, Bangalore, Pune, Chennai and Kolkata.",
+      "source": {
+        "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "statement_credit": 0.5
+  },
+  "forex_markup_pct": 1.8,
+  "source": {
+    "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/tnc-signature-legend-bonus-rewards-on-spends.html",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/tnc-petrol-surcharge-waiver.html",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/cash-credit-legend.html",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/tnc-signatureLegend-BMS.html",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.indusind.bank.in/in/en/personal/tnc-travelinsurance.html",
+      "verified_at": "2026-12-03"
+    }
+  ]
+}

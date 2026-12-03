@@ -1,0 +1,148 @@
+{
+  "id": "hsbc-visa-platinum",
+  "bank": "HSBC",
+  "name": "Visa Platinum",
+  "networks": [
+    "visa"
+  ],
+  "fee": {
+    "annual_inr": 0,
+    "joining_inr": 0,
+    "source": {
+      "url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "default": true
+      },
+      "label": "2 points per ₹150 spent",
+      "points": 2,
+      "per_inr": 150,
+      "source": {
+        "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum-ser-guide.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "4900",
+    "9311",
+    "6513",
+    "6051",
+    "4829",
+    "5944",
+    "5094",
+    "6300",
+    "5960",
+    "5541",
+    "5983",
+    "5172",
+    "5542",
+    "5552",
+    "6011",
+    "6012",
+    "6010",
+    "6540",
+    "9223",
+    "9399",
+    "8299",
+    "8220",
+    "8211",
+    "8241",
+    "8244",
+    "8249",
+    "9222",
+    "9402",
+    "9211"
+  ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent",
+      "source": {
+        "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 4000,
+    "max_per_cycle_inr": 250,
+    "source": {
+      "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum-ser-guide.pdf",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "benefits": [
+    {
+      "id": "lost-card-cover",
+      "kind": "insurance",
+      "title": "Lost card cover up to ₹3,00,000",
+      "detail": "Covers misuse from 24 hours before to 7 days after you report the card lost. Insurer: ICICI Lombard. Primary cardholder only.",
+      "value_inr": 300000,
+      "source": {
+        "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum-ser-guide.pdf",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "times-prime",
+      "kind": "other",
+      "title": "Free 12-month Times Prime membership",
+      "detail": "Visa Signature perk; Visa may change it.",
+      "source": {
+        "url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "mmt-seat-selection",
+      "kind": "other",
+      "title": "Free seat selection twice a year on MakeMyTrip domestic flights",
+      "detail": "Visa Signature perk; Visa may change it.",
+      "count": 2,
+      "period": "year",
+      "source": {
+        "url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "mmt-hotel-cashback",
+      "kind": "other",
+      "title": "15% MakeMyTrip wallet cashback on India hotels",
+      "detail": "Book with promo code VISASIGNATURE; credited to MakeMyTrip 'My Cash'. Visa Signature perk; Visa may change it.",
+      "source": {
+        "url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum-ser-guide.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+      "verified_at": "2026-12-03"
+    }
+  ]
+}

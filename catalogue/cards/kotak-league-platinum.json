@@ -2,7 +2,9 @@
   "id": "kotak-league-platinum",
   "bank": "Kotak Mahindra Bank",
   "name": "League Platinum",
-  "networks": [],
+  "networks": [
+    "rupay"
+  ],
   "fee": {
     "annual_inr": 499,
     "joining_inr": 499,
@@ -243,6 +245,46 @@
     {
       "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
       "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/best-credit-cards-india-2025.html",
+      "verified_at": "2026-12-03"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "pvr-tickets",
+      "kind": "movies",
+      "title": "Up to 8 free PVR tickets a year",
+      "detail": "Spend ₹1,25,000 every 6 months and get 4 free PVR tickets or 10,000 reward points. Not available in cities without a PVR.",
+      "count": 8,
+      "period": "year",
+      "source": {
+        "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "fraud-cover",
+      "kind": "insurance",
+      "title": "Lost or stolen card fraud cover",
+      "detail": "The bank doesn't state the cover amount.",
+      "source": {
+        "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "railway-surcharge-waiver",
+      "kind": "other",
+      "title": "Railway surcharge waiver up to ₹500 a year",
+      "detail": "1.8% waiver on irctc.co.in and 2.5% at Indian Railways booking counters, up to ₹500 per card anniversary year.",
+      "value_inr": 500,
+      "period": "fee_year",
+      "source": {
+        "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
+        "verified_at": "2026-12-03"
+      }
     }
   ]
 }

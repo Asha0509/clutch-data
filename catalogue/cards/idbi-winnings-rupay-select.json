@@ -1,0 +1,204 @@
+{
+  "id": "idbi-winnings-rupay-select",
+  "bank": "IDBI Bank",
+  "name": "Winnings RuPay Select",
+  "networks": [
+    "rupay"
+  ],
+  "fee": {
+    "annual_inr": 899,
+    "joining_inr": 0,
+    "waiver_spend_inr": 90000,
+    "source": {
+      "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "4814",
+          "4816",
+          "4899",
+          "4900"
+        ]
+      },
+      "label": "10% cashback on utility bills, up to ₹100 a month",
+      "rate_pct": 10,
+      "cap_id": "utility",
+      "source": {
+        "url": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "5812",
+          "5814"
+        ]
+      },
+      "label": "5% cashback on dining, up to ₹50 a month",
+      "rate_pct": 5,
+      "cap_id": "dining",
+      "source": {
+        "url": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "2 Delight Points per ₹100 on other spends",
+      "points": 2,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "utility",
+      "period": "calendar_month",
+      "limit_inr": 100,
+      "source": {
+        "url": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "dining",
+      "period": "calendar_month",
+      "limit_inr": 50,
+      "source": {
+        "url": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6010",
+    "6011",
+    "6211",
+    "6300",
+    "6381",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9405",
+    "4112",
+    "5960",
+    "5541",
+    "5542",
+    "5172",
+    "5983"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 4000,
+    "max_per_cycle_inr": 400,
+    "source": {
+      "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "milestones": [
+    {
+      "id": "annual-1l",
+      "spend_inr": 100000,
+      "period": "year",
+      "label": "1,000 bonus Delight Points on ₹1 lakh net annual spend",
+      "source": {
+        "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "annual-2l",
+      "spend_inr": 200000,
+      "period": "year",
+      "label": "1,500 bonus Delight Points on ₹2 lakh net annual spend",
+      "source": {
+        "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "id": "lounge-domestic",
+      "kind": "lounge",
+      "title": "2 domestic airport lounge visits a quarter",
+      "detail": "Via RuPay at participating lounges in India. Quarters run 15 Jan–15 Apr, 15 Apr–15 Jul, 15 Jul–15 Oct, 15 Oct–15 Jan.",
+      "count": 2,
+      "period": "quarter",
+      "source": {
+        "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "lounge-international",
+      "kind": "lounge",
+      "title": "2 international airport lounge visits every half year",
+      "detail": "Via RuPay at participating lounges outside India, 2 per calendar half year.",
+      "source": {
+        "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "pa-death",
+      "kind": "insurance",
+      "title": "₹10 lakh accidental death cover",
+      "detail": "Age 18–70; card must have one successful transaction in the 90 days before the incident.",
+      "value_inr": 1000000,
+      "source": {
+        "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "pa-disability",
+      "kind": "insurance",
+      "title": "₹10 lakh permanent disability cover",
+      "detail": "Accident only. Age 18–70; card must have one successful transaction in the 90 days before the incident.",
+      "value_inr": 1000000,
+      "source": {
+        "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "lost-card",
+      "kind": "insurance",
+      "title": "Zero lost card liability",
+      "detail": "Fraudulent transactions after you report the card lost are covered by the bank.",
+      "source": {
+        "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.idbi.bank.in/winnings-credit-card.aspx",
+    "verified_at": "2026-12-03"
+  },
+  "sources": [
+    {
+      "url": "https://www.idbi.bank.in/pdf/MITC-CC.PDF",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.idbi.bank.in/credit-card-faq.aspx",
+      "verified_at": "2026-12-03"
+    }
+  ]
+}
