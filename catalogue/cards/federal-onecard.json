@@ -16,6 +16,23 @@
   "earn": [
     {
       "match": {
+        "top_categories": {
+          "count": 2,
+          "period": "calendar_month",
+          "min_categories": 3,
+          "min_per_category_inr": 750
+        }
+      },
+      "label": "5X points on your top 2 categories this month (needs Rs. 750+ in 3 categories)",
+      "points": 5,
+      "per_inr": 50,
+      "source": {
+        "url": "https://www.getonecard.app/legal/fed_mitc/",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
         "default": true
       },
       "label": "1 point per ₹50 (fractional points below ₹50; 5X on your top 2 categories each month not modelled)",

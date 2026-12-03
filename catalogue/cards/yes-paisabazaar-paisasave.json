@@ -1,0 +1,135 @@
+{
+  "id": "yes-paisabazaar-paisasave",
+  "bank": "YES Bank",
+  "name": "Paisabazaar PaisaSave",
+  "networks": [],
+  "fee": {
+    "annual_inr": 499,
+    "waiver_spend_inr": 120000,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "5812",
+          "5813",
+          "5814",
+          "4511",
+          "4582",
+          "4722",
+          "7011",
+          "3501",
+          "3509",
+          "3513",
+          "3520",
+          "3530",
+          "3543",
+          "3553",
+          "3583",
+          "3637",
+          "3640",
+          "3642",
+          "3649",
+          "3657",
+          "3659",
+          "3690",
+          "3812",
+          "3020"
+        ]
+      },
+      "label": "6% back (12 points per ₹200) on dining and travel (max 3,000 points a cycle)",
+      "points": 12,
+      "per_inr": 200,
+      "cap_id": "accelerated",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1% back (2 points per ₹200) on other spends",
+      "points": 2,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "accelerated",
+      "period": "statement_cycle",
+      "limit_points": 3000,
+      "over_cap": "base",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "4900",
+    "8299",
+    "8211",
+    "8220",
+    "8241",
+    "6300",
+    "5094",
+    "5944",
+    "6538",
+    "9399",
+    "9311",
+    "8062",
+    "5912",
+    "4812",
+    "4784",
+    "4112",
+    "7538",
+    "5511",
+    "5521",
+    "5571",
+    "5533",
+    "5013",
+    "4814",
+    "8249",
+    "8099",
+    "8071",
+    "8050",
+    "5960",
+    "5965",
+    "7299",
+    "7311",
+    "7392",
+    "7399",
+    "8931",
+    "8999",
+    "8011",
+    "5172",
+    "5541",
+    "5542",
+    "5983"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "point_value_inr": {
+    "statement_credit": 1
+  },
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

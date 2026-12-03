@@ -1,0 +1,48 @@
+{
+  "id": "yes-freo",
+  "bank": "YES Bank",
+  "name": "FREO (closed to new applicants)",
+  "networks": [
+    "mastercard"
+  ],
+  "fee": {
+    "annual_inr": 399,
+    "joining_inr": 399,
+    "waiver_spend_inr": 100000,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1% back on all spends, no cap",
+      "rate_pct": 1,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 400,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 125,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "forex_markup_pct": 3.4,
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "yes-rupay",
+  "bank": "YES Bank",
+  "name": "RuPay Credit Card (virtual)",
+  "networks": [
+    "rupay"
+  ],
+  "earn": [
+    {
+      "match": {
+        "channels": [
+          "upi"
+        ]
+      },
+      "label": "4 points per ₹200 on UPI payments above ₹2,000 (max 5,000 points a month)",
+      "points": 4,
+      "per_inr": 200,
+      "cap_id": "upi",
+      "min_txn_inr": 2000,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/rupay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true,
+        "channels": [
+          "online"
+        ]
+      },
+      "label": "2 points per ₹200 on online spends",
+      "points": 2,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/rupay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "upi",
+      "period": "calendar_month",
+      "limit_points": 5000,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/rupay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311",
+    "6513",
+    "6540",
+    "5542",
+    "5983",
+    "5172",
+    "5541",
+    "6011",
+    "6300",
+    "6381",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "7911",
+    "4112",
+    "4011",
+    "4784",
+    "4111",
+    "5094",
+    "5944"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 125,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/rupay-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/rupay-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

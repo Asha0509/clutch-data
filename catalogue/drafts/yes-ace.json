@@ -1,0 +1,165 @@
+{
+  "id": "yes-ace",
+  "bank": "YES Bank",
+  "name": "ACE",
+  "networks": [],
+  "fee": {
+    "annual_inr": 499,
+    "joining_inr": 499,
+    "waiver_spend_inr": 50000,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "4900"
+        ]
+      },
+      "label": "2 points per ₹200 on utilities (Select category, max 150 points a cycle)",
+      "points": 2,
+      "per_inr": 200,
+      "cap_id": "utility",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "4899"
+        ]
+      },
+      "label": "2 points per ₹200 on cable, satellite and streaming (Select category)",
+      "points": 2,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "channels": [
+          "online"
+        ]
+      },
+      "label": "8 points per ₹200 online (max 5,000 points a cycle)",
+      "points": 8,
+      "per_inr": 200,
+      "cap_id": "online",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "4 points per ₹200 offline",
+      "points": 4,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "utility",
+      "period": "statement_cycle",
+      "limit_points": 150,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "online",
+      "period": "statement_cycle",
+      "limit_points": 5000,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311",
+    "6300",
+    "6381",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "7911",
+    "4112",
+    "4011",
+    "4784",
+    "4111",
+    "5094",
+    "5944"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "max_per_cycle_inr": 100,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "benefits": [
+    {
+      "id": "coffee-bogo",
+      "kind": "dining",
+      "title": "Buy 1 Get 1 on coffee at mall outlets",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

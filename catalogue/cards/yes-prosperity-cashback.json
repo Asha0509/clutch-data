@@ -1,0 +1,139 @@
+{
+  "id": "yes-prosperity-cashback",
+  "bank": "YES Bank",
+  "name": "Prosperity Cashback (discontinued)",
+  "networks": [],
+  "fee": {
+    "annual_inr": 999,
+    "joining_inr": 999,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "5300",
+          "5310",
+          "5311",
+          "5331",
+          "5399",
+          "5411",
+          "5422",
+          "5441",
+          "5451",
+          "5462",
+          "5499",
+          "5815",
+          "7820",
+          "7832",
+          "7841",
+          "7922"
+        ]
+      },
+      "label": "5% back on movies and grocery, on payments over ₹500 (max ₹100 a cycle)",
+      "rate_pct": 5,
+      "cap_id": "movie-grocery",
+      "min_txn_inr": 500,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "4900"
+        ]
+      },
+      "label": "0.5% back on utility bills (max ₹750 a cycle)",
+      "rate_pct": 0.5,
+      "cap_id": "utility",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "0.5% back on other spends",
+      "rate_pct": 0.5,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "movie-grocery",
+      "period": "statement_cycle",
+      "limit_inr": 100,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "utility",
+      "period": "statement_cycle",
+      "limit_inr": 750,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 100,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

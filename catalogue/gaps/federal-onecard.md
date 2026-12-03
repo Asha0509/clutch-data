@@ -55,3 +55,6 @@ the 3-categories-≥₹750 gate, and OneCard's category map.
 - reward_excluded_mcc holds fuel (5541, 5542, 5983: Clutch's engine-wide fuel codes) and rent (6513), mapped
   from the category exclusions above. Money transfers, cash withdrawals and wallet loads stay unmapped until
   OneCard publishes codes.
+- 2026-12-03: 5X on the top 2 categories is now modelled (`top_categories`, engine ranks month-to-date spend per
+  Clutch's categories). Still open: OneCard's own MCC → category list (unpublished), and the 25,000-point limit on
+  bonus points in Education, Bills & Utilities and Insurance.

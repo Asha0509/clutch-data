@@ -1,0 +1,237 @@
+{
+  "id": "yes-select",
+  "bank": "YES Bank",
+  "name": "SELECT",
+  "networks": [],
+  "fee": {
+    "annual_inr": 599,
+    "joining_inr": 599,
+    "waiver_spend_inr": 100000,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "4900"
+        ]
+      },
+      "label": "2 points per ₹200 on utilities (Select category, max 150 points a cycle)",
+      "points": 2,
+      "per_inr": 200,
+      "cap_id": "utility",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "4899"
+        ]
+      },
+      "label": "2 points per ₹200 on cable, satellite and streaming (Select category)",
+      "points": 2,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "channels": [
+          "online"
+        ]
+      },
+      "label": "8 points per ₹200 online (max 5,000 points a cycle)",
+      "points": 8,
+      "per_inr": 200,
+      "cap_id": "online",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "4 points per ₹200 offline",
+      "points": 4,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "utility",
+      "period": "statement_cycle",
+      "limit_points": 150,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "online",
+      "period": "statement_cycle",
+      "limit_points": 5000,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311",
+    "6300",
+    "6381",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "7911",
+    "4112",
+    "4011",
+    "4784",
+    "4111",
+    "5094",
+    "5944"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 125,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "benefits": [
+    {
+      "id": "domestic-lounge",
+      "kind": "lounge",
+      "title": "1 domestic lounge visit a quarter",
+      "count": 1,
+      "period": "quarter",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "international-lounge-delay",
+      "kind": "lounge",
+      "title": "1 international lounge visit a quarter if your flight is delayed",
+      "count": 1,
+      "period": "quarter",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "golf-green-fee",
+      "kind": "golf",
+      "title": "4 golf green fee waivers a year",
+      "count": 4,
+      "period": "year",
+      "detail": "Per calendar year. Not on SELECT cards issued against FD.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "golf-lesson",
+      "kind": "golf",
+      "title": "1 golf lesson every calendar month",
+      "count": 1,
+      "period": "calendar_month",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "district-bogo",
+      "kind": "movies",
+      "title": "Buy 1 Get 1 on District movie tickets",
+      "count": 1,
+      "period": "calendar_month",
+      "value_inr": 150,
+      "detail": "Up to ₹150 off the second ticket, once a calendar month.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "purchase-protection",
+      "kind": "insurance",
+      "title": "Purchase protection up to ₹50,000",
+      "value_inr": 50000,
+      "detail": "Accidental damage cover for 6 months on mobiles and electronics bought online.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "coffee-bogo",
+      "kind": "dining",
+      "title": "Buy 1 Get 1 on coffee at mall outlets",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "yes-finbooster",
+  "bank": "YES Bank",
+  "name": "FinBooster (BankBazaar)",
+  "networks": [],
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "5262",
+          "5499",
+          "5814"
+        ],
+        "channels": [
+          "online"
+        ]
+      },
+      "label": "10 points per ₹200 on online dining",
+      "points": 10,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/finbooster-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "5411",
+          "5812",
+          "5699",
+          "5964"
+        ],
+        "channels": [
+          "online"
+        ]
+      },
+      "label": "6 points per ₹200 on online grocery and apparel",
+      "points": 6,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/finbooster-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "2 points per ₹200 on other spends",
+      "points": 2,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/finbooster-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311",
+    "4900",
+    "6300",
+    "6381",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "7911",
+    "4112",
+    "4011",
+    "4784",
+    "4111",
+    "5094",
+    "5944"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 100,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/finbooster-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/finbooster-card",
+    "verified_at": "2026-12-03"
+  }
+}

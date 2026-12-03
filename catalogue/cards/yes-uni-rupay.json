@@ -1,0 +1,80 @@
+{
+  "id": "yes-uni-rupay",
+  "bank": "YES Bank",
+  "name": "Uni RuPay (virtual)",
+  "networks": [
+    "rupay"
+  ],
+  "earn": [
+    {
+      "match": {
+        "default": true,
+        "international": false
+      },
+      "label": "1% back as Uni coins on domestic spends",
+      "rate_pct": 1,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-rupay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "5542",
+    "5983",
+    "5172",
+    "5540",
+    "6540",
+    "6513",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "4900",
+    "4812",
+    "4814",
+    "4815",
+    "4816",
+    "4821",
+    "4829",
+    "4899",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "max_txn_inr": 7500,
+    "max_per_cycle_inr": 500,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-rupay-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-rupay-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

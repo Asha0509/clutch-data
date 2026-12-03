@@ -1,0 +1,54 @@
+{
+  "id": "yes-emi",
+  "bank": "YES Bank",
+  "name": "EMI Credit Card",
+  "networks": [],
+  "fee": {
+    "annual_inr": 499,
+    "joining_inr": 499,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1% back on payments not converted to EMI (max ₹500 a month)",
+      "rate_pct": 1,
+      "cap_id": "month",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "month",
+      "period": "calendar_month",
+      "limit_inr": 500,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

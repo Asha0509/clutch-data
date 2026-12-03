@@ -1,0 +1,127 @@
+{
+  "id": "yes-novio-rupay",
+  "bank": "YES Bank",
+  "name": "novio RuPay (virtual)",
+  "networks": [
+    "rupay"
+  ],
+  "earn": [
+    {
+      "match": {
+        "channels": [
+          "upi"
+        ]
+      },
+      "label": "5 novio coins per ₹100 on UPI above ₹2,000 in other UPI apps (10 in the novio app)",
+      "points": 5,
+      "per_inr": 100,
+      "min_txn_inr": 2000,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/novio-rupay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true,
+        "channels": [
+          "in_store",
+          "online"
+        ]
+      },
+      "label": "5 novio coins per ₹100 on card (POS/online) spends",
+      "points": 5,
+      "per_inr": 100,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/novio-rupay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "7349",
+    "6540",
+    "6541",
+    "7800",
+    "7801",
+    "7995",
+    "8651",
+    "6211",
+    "5111",
+    "5192",
+    "5942",
+    "5943",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "8351",
+    "4900",
+    "4814",
+    "4816",
+    "4899",
+    "9399",
+    "5960",
+    "6300",
+    "6381",
+    "5947",
+    "4011",
+    "4112",
+    "4111",
+    "6011",
+    "6012",
+    "6051",
+    "4784",
+    "9311",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311",
+    "6010"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 125,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/novio-rupay-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "milestones": [
+    {
+      "id": "year-1-5l",
+      "spend_inr": 150000,
+      "period": "year",
+      "value_inr": null,
+      "label": "5,000 coins on ₹1.5L spend in a year",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/novio-rupay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "year-4l",
+      "spend_inr": 400000,
+      "period": "year",
+      "value_inr": null,
+      "label": "Additional 15,000 coins on ₹4L spend in a year",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/novio-rupay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/novio-rupay-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

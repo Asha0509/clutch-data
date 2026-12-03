@@ -1,0 +1,168 @@
+{
+  "id": "yes-wellness-plus",
+  "bank": "YES Bank",
+  "name": "Wellness Plus",
+  "networks": [],
+  "fee": {
+    "annual_inr": 1499,
+    "joining_inr": 1499,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "mccs": [
+          "5912"
+        ]
+      },
+      "label": "30 points per ₹200 at chemists and pharmacies",
+      "points": 30,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "mccs": [
+          "4900"
+        ]
+      },
+      "label": "6 points per ₹200 on utilities (max 300 points a cycle)",
+      "points": 6,
+      "per_inr": 200,
+      "cap_id": "utility",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "6 points per ₹200 on other spends",
+      "points": 6,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "utility",
+      "period": "statement_cycle",
+      "limit_points": 300,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311",
+    "6300",
+    "6381",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "7911",
+    "4112",
+    "4011",
+    "4784",
+    "4111",
+    "5094",
+    "5944"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 3000,
+    "max_per_cycle_inr": 250,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "benefits": [
+    {
+      "id": "health-checkup",
+      "kind": "other",
+      "title": "Annual preventive health check-up",
+      "count": 1,
+      "period": "year",
+      "detail": "31 parameters, plus annual eye and dental check-up, via the Activ Health app.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "domestic-lounge",
+      "kind": "lounge",
+      "title": "2 domestic lounge visits a quarter",
+      "count": 2,
+      "period": "quarter",
+      "detail": "Primary cardholder.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "fitness",
+      "kind": "other",
+      "title": "12 fitness sessions a month",
+      "count": 12,
+      "period": "calendar_month",
+      "detail": "Gym, yoga, Zumba etc. via the Activ Health app.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
+    "verified_at": "2026-12-03"
+  }
+}

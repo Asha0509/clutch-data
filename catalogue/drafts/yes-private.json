@@ -1,0 +1,58 @@
+{
+  "id": "yes-private",
+  "bank": "YES Bank",
+  "name": "YES Private",
+  "networks": [],
+  "fee": {
+    "annual_inr": 10000,
+    "joining_inr": 50000,
+    "waiver_spend_inr": 2500000,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-private-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "international": true
+      },
+      "label": "40 points per ₹200 on international spends",
+      "points": 40,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-private-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "20 points per ₹200 on domestic spends",
+      "points": 20,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-private-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "id": "oberoi-vouchers",
+      "kind": "other",
+      "title": "Oberoi e-gift vouchers worth ₹9,000",
+      "value_inr": 9000,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-private-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "forex_markup_pct": 0.5,
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-private-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

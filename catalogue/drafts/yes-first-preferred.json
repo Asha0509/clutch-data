@@ -1,0 +1,190 @@
+{
+  "id": "yes-first-preferred",
+  "bank": "YES Bank",
+  "name": "YES FIRST Preferred",
+  "networks": [],
+  "fee": {
+    "annual_inr": 999,
+    "joining_inr": 999,
+    "waiver_spend_inr": 250000,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "earn": [
+    {
+      "match": {
+        "channels": [
+          "online"
+        ]
+      },
+      "label": "40 points per ₹200 online (max 1 lakh points a cycle)",
+      "points": 40,
+      "per_inr": 200,
+      "cap_id": "online",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "16 points per ₹200 on other spends",
+      "points": 16,
+      "per_inr": 200,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "caps": [
+    {
+      "id": "online",
+      "period": "statement_cycle",
+      "limit_points": 100000,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "6540",
+    "5172",
+    "5541",
+    "5542",
+    "5983",
+    "9752",
+    "9034",
+    "9211",
+    "9222",
+    "9223",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "9700",
+    "9701",
+    "9702",
+    "9751",
+    "9754",
+    "9950",
+    "5960",
+    "5962",
+    "5964",
+    "5965",
+    "5966",
+    "5967",
+    "5968",
+    "5969",
+    "7311",
+    "6300",
+    "6381",
+    "8211",
+    "8220",
+    "8249",
+    "8299",
+    "8241",
+    "8244",
+    "7911",
+    "4112",
+    "4011",
+    "4784",
+    "4111",
+    "5094",
+    "5944",
+    "4900",
+    "4814",
+    "0825",
+    "1520",
+    "4899",
+    "1799",
+    "1731",
+    "5261",
+    "7349",
+    "0822",
+    "0820",
+    "1761",
+    "1771",
+    "1740",
+    "1750",
+    "0821",
+    "0824",
+    "0780",
+    "1711",
+    "7211",
+    "8999",
+    "4816"
+  ],
+  "fuel_waiver": {
+    "pct": 1,
+    "min_txn_inr": 500,
+    "max_txn_inr": 5000,
+    "max_per_cycle_inr": 750,
+    "source": {
+      "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  },
+  "benefits": [
+    {
+      "id": "international-lounge",
+      "kind": "lounge",
+      "title": "4 international lounge visits a year",
+      "count": 4,
+      "period": "year",
+      "detail": "Per calendar year (Priority Pass).",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "domestic-lounge",
+      "kind": "lounge",
+      "title": "Unlimited domestic lounge visits",
+      "unlock_spend_inr": 100000,
+      "detail": "Primary and add-on; plus 2 guest visits per calendar quarter. Needs ₹1 lakh spend in the previous calendar quarter.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "golf-lesson",
+      "kind": "golf",
+      "title": "1 golf lesson every calendar month",
+      "count": 1,
+      "period": "calendar_month",
+      "detail": "Plus 4 additional sessions with green fee waiver, at select courses in India.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "district-bogo",
+      "kind": "movies",
+      "title": "Buy 1 Get 1 on District movie tickets, twice a month",
+      "count": 2,
+      "period": "calendar_month",
+      "value_inr": 500,
+      "detail": "Up to ₹500.",
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "forex_markup_pct": 1,
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}

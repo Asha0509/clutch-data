@@ -65,9 +65,17 @@ def sanity(cat):
             errs.append(f"{o['id']}: valid.to before valid.from")
         if merchant_ids and o["merchant"] not in merchant_ids:
             errs.append(f"{o['id']}: merchant '{o['merchant']}' not in merchants.json")
-    ids = [c["id"] for c in cat["cards"]]
-    if len(ids) != len(set(ids)):
-        errs.append("duplicate card ids")
+    # A card id may repeat only as dated versions whose ranges don't overlap.
+    by_id = {}
+    for c in cat["cards"]:
+        by_id.setdefault(c["id"], []).append(
+            (c.get("effective_from") or "0000-00-00", c.get("effective_to") or "9999-99-99")
+        )
+    for cid, ranges in by_id.items():
+        ranges.sort()
+        for (_, end), (start, _) in zip(ranges, ranges[1:]):
+            if start <= end:
+                errs.append(f"{cid}: versions overlap (one ends {end}, the next starts {start})")
     return errs
 
 

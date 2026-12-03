@@ -1,0 +1,21 @@
+# Gaps: yes-ace (YES BANK ACE (formerly YES Prosperity Rewards Plus))
+
+Verified 2026-12-03 from page text a person captured in their browser (manual/yes/pages.json); yes.bank.in blocks
+automated clients, so nothing was fetched. None of the page's PDFs were captured.
+
+Source used: https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card
+
+## Interpretations
+- Rules shown are the ones **effective 15 June 2026** (the page also lists the earlier version).
+- "Online" / "Offline" are the bank's words; mapped to channel `online` and the default rule. UPI spends on the RuPay variant fall to the default rule.
+- "Select categories" (effective 15 June 2026) = MCC 4899 and 4900 only (insurance and education moved to the exclusion list); 4900 carries the per-cycle utility points cap.
+- The per-cycle points cap is footnoted on the Online rate only, so it is attached to the online rule only.
+- Joining fee waived on ₹5,000 spend within one month (not modelled).
+- Page also says no points on UPI transactions; on the RuPay variant those fall to the default rule (not modelled).
+
+## Not verified / left out
+- **point_value_inr**: not on the page (the engine counts these points as ₹0 until filled). Redemption values are in https://www.yes.bank.in/pdf?name=redemption_rules.pdf and the value chart https://www.yes.bank.in/pdf?name=yesbank_credit_card_ace_value_chart_nov23.pdf.
+- **Forex markup**: page only gives the pre-15 June 2026 rate (2.75%). MITC https://www.yes.bank.in/pdf?name=ybl_mitc_pdf.pdf.
+- **Fuel waiver transaction range**: only the pre-15 June 2026 range is on the page; only the ₹100/cycle cap is modelled.
+- **Networks**: not stated.
+- **Surcharges** (rent, wallet, utilities, education, fuel/transport above thresholds): only in the MITC https://www.yes.bank.in/pdf?name=ybl_mitc_pdf.pdf; not modelled.

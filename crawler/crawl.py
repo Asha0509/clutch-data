@@ -48,7 +48,12 @@ LOCAL_ONLY = {
 # Hosts that refuse crawlers: check by hand (NPCI list: monthly, per the plan).
 MANUAL = {
     "www.npci.org.in": "403 for bots; check the UPI circular by hand monthly",
+    "www.yes.bank.in": "no response to automated clients (Akamai); read in a browser, import with tools/import_manual.py",
+    "www.au.bank.in": "HTML pages behind a Cloudflare challenge; PDFs crawl fine. Pages: tools/import_manual.py",
 }
+
+# MANUAL hosts whose PDFs still crawl fine.
+PDFS_CRAWLABLE = {"www.au.bank.in"}
 
 
 def sources():
@@ -227,10 +232,15 @@ def main():
         keep = set(a.hosts.split(","))
         urls = [u for u in urls if urlsplit(u).hostname in keep]
     else:
-        skipped = {urlsplit(u).hostname for u in urls} & (LOCAL_ONLY.keys() | MANUAL.keys())
-        for h in sorted(skipped):
+        def skip(u):
+            h = urlsplit(u).hostname
+            if h in PDFS_CRAWLABLE and ".pdf" in u.lower():
+                return False
+            return h in LOCAL_ONLY or h in MANUAL
+
+        for h in sorted({urlsplit(u).hostname for u in urls if skip(u)}):
             print(f"SKIP {h}: {LOCAL_ONLY.get(h) or MANUAL[h]}")
-        urls = [u for u in urls if urlsplit(u).hostname not in skipped]
+        urls = [u for u in urls if not skip(u)]
     state_path = SNAP / "state.json"
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     limits = httpx.Limits(max_connections=MAX_IN_FLIGHT)

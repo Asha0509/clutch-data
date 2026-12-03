@@ -1,0 +1,88 @@
+{
+  "id": "yes-max",
+  "bank": "YES Bank",
+  "name": "Max",
+  "networks": [],
+  "earn": [
+    {
+      "match": {
+        "default": true,
+        "channels": [
+          "in_store",
+          "online"
+        ]
+      },
+      "label": "5% back as cashback points on eligible POS and online payments",
+      "rate_pct": 5,
+      "source": {
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/max-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "reward_excluded_mcc": [
+    "6513",
+    "7349",
+    "6540",
+    "6541",
+    "7800",
+    "7801",
+    "7802",
+    "7995",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402",
+    "9405",
+    "6211",
+    "8211",
+    "8220",
+    "8241",
+    "8244",
+    "8249",
+    "8299",
+    "4900",
+    "4814",
+    "4816",
+    "4899",
+    "5960",
+    "6300",
+    "6381",
+    "4011",
+    "4111",
+    "4112",
+    "4784",
+    "7311",
+    "6010",
+    "6011",
+    "6012",
+    "6051",
+    "7322",
+    "4829",
+    "0820",
+    "0821",
+    "0822",
+    "0823",
+    "0824",
+    "0825",
+    "0763",
+    "0780",
+    "5261",
+    "1520",
+    "1711",
+    "1731",
+    "1740",
+    "1750",
+    "1761",
+    "1771",
+    "1799",
+    "5541",
+    "5542"
+  ],
+  "forex_markup_pct": 3.5,
+  "source": {
+    "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/max-credit-card",
+    "verified_at": "2026-12-03"
+  }
+}
