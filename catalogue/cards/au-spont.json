@@ -1,18 +1,29 @@
 {
-  "id": "au-altura",
+  "id": "au-spont",
   "bank": "AU Small Finance Bank",
-  "name": "Altura Credit Card",
+  "name": "SPONT Credit Card",
   "networks": [],
   "fee": {
-    "annual_inr": 199,
-    "joining_inr": 199,
-    "waiver_spend_inr": 40000,
+    "annual_inr": 299,
+    "joining_inr": 299,
     "source": {
       "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
       "verified_at": "2026-12-03"
     }
   },
-  "earn": [],
+  "earn": [
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1% cashback on all transactions (UPI coins not modelled)",
+      "rate_pct": 1,
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
   "surcharges": [
     {
       "mccs": [
@@ -85,6 +96,21 @@
       "verified_at": "2026-12-03"
     }
   },
+  "benefits": [
+    {
+      "id": "domestic-lounge",
+      "kind": "lounge",
+      "title": "2 domestic airport lounge visits a quarter",
+      "detail": "Unlocked by ₹50,000 net retail spend in the previous calendar quarter. Primary cardholder only. ₹2 card check at entry.",
+      "count": 2,
+      "period": "quarter",
+      "unlock_spend_inr": 50000,
+      "source": {
+        "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
   "forex_markup_pct": 3.49,
   "source": {
     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
@@ -97,6 +123,14 @@
     },
     {
       "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card",
       "verified_at": "2026-12-03"
     }
   ]

@@ -11,7 +11,34 @@
       "verified_at": "2026-12-03"
     }
   },
-  "earn": [],
+  "earn": [
+    {
+      "match": {
+        "categories": [
+          "dining",
+          "grocery"
+        ]
+      },
+      "label": "1% cashback on dining and groceries (max ₹100 a statement cycle)",
+      "rate_pct": 1,
+      "cap_id": "cycle-100",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "No cashback outside the selected categories",
+      "rate_pct": 0,
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
   "surcharges": [
     {
       "mccs": [
@@ -97,6 +124,22 @@
     {
       "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  ],
+  "caps": [
+    {
+      "id": "cycle-100",
+      "period": "statement_cycle",
+      "limit_inr": 100,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card",
+        "verified_at": "2026-12-03"
+      }
     }
   ]
 }

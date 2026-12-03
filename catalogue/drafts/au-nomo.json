@@ -97,6 +97,17 @@
         "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
         "verified_at": "2026-12-03"
       }
+    },
+    {
+      "id": "railway-lounge",
+      "kind": "lounge",
+      "title": "2 railway lounge visits a quarter",
+      "count": 2,
+      "period": "quarter",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card",
+        "verified_at": "2026-12-03"
+      }
     }
   ],
   "forex_markup_pct": 0.99,
@@ -116,6 +127,41 @@
     {
       "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card",
+      "verified_at": "2026-12-03"
     }
-  ]
+  ],
+  "milestones": [
+    {
+      "id": "q-25k",
+      "spend_inr": 25000,
+      "period": "quarter",
+      "value_inr": null,
+      "label": "500 bonus points on ₹25,000 retail spend in a quarter (fuel and cash excluded)",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "q-50k",
+      "spend_inr": 50000,
+      "period": "quarter",
+      "value_inr": null,
+      "label": "Bonus points doubled on ₹50,000 retail spend in a quarter",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "vouchers": 0.2
+  }
 }

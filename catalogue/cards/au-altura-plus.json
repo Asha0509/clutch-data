@@ -1,17 +1,60 @@
 {
-  "id": "au-spont",
+  "id": "au-altura-plus",
   "bank": "AU Small Finance Bank",
-  "name": "SPONT Credit Card",
+  "name": "Altura Plus Credit Card",
   "networks": [],
   "fee": {
-    "annual_inr": 299,
-    "joining_inr": 299,
+    "annual_inr": 499,
+    "joining_inr": 499,
+    "waiver_spend_inr": 80000,
     "source": {
       "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
       "verified_at": "2026-12-03"
     }
   },
-  "earn": [],
+  "earn": [
+    {
+      "match": {
+        "channels": [
+          "in_store"
+        ]
+      },
+      "label": "1.5% cashback on offline (POS) spends; the 1 point per ₹100 also earned there is not modelled",
+      "rate_pct": 1.5,
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "channels": [
+          "online"
+        ]
+      },
+      "label": "2X points online: 2 points per ₹100",
+      "points": 2,
+      "per_inr": 100,
+      "cap_id": "cycle-25000",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1 point per ₹100 on other (offline) spends",
+      "points": 1,
+      "per_inr": 100,
+      "cap_id": "cycle-25000",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
   "surcharges": [
     {
       "mccs": [
@@ -84,21 +127,6 @@
       "verified_at": "2026-12-03"
     }
   },
-  "benefits": [
-    {
-      "id": "domestic-lounge",
-      "kind": "lounge",
-      "title": "2 domestic airport lounge visits a quarter",
-      "detail": "Unlocked by ₹50,000 net retail spend in the previous calendar quarter. Primary cardholder only. ₹2 card check at entry.",
-      "count": 2,
-      "period": "quarter",
-      "unlock_spend_inr": 50000,
-      "source": {
-        "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
-        "verified_at": "2026-12-03"
-      }
-    }
-  ],
   "forex_markup_pct": 3.49,
   "source": {
     "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
@@ -114,8 +142,52 @@
       "verified_at": "2026-12-03"
     },
     {
-      "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
       "verified_at": "2026-12-03"
     }
-  ]
+  ],
+  "caps": [
+    {
+      "id": "cycle-25000",
+      "period": "statement_cycle",
+      "limit_points": 25000,
+      "over_cap": "none",
+      "source": {
+        "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "id": "month-20k",
+      "spend_inr": 20000,
+      "period": "calendar_month",
+      "value_inr": null,
+      "label": "500 bonus points on ₹20,000 retail spend in a calendar month",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "id": "railway-lounge",
+      "kind": "lounge",
+      "title": "8 IRCTC railway lounge visits",
+      "count": 8,
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "vouchers": 0.2
+  }
 }

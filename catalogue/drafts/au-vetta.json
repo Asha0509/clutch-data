@@ -110,6 +110,16 @@
         "url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
         "verified_at": "2026-12-03"
       }
+    },
+    {
+      "id": "air-accident",
+      "kind": "insurance",
+      "title": "Air accident cover up to ₹50 lakh",
+      "value_inr": 5000000,
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+        "verified_at": "2026-12-03"
+      }
     }
   ],
   "forex_markup_pct": 3.49,
@@ -133,6 +143,17 @@
     {
       "url": "https://www.au.bank.in/pdf/zenith-plus-credit-card/Priority%20Pass%20Lounges.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+      "verified_at": "2026-12-03"
     }
-  ]
+  ],
+  "point_value_inr": {
+    "vouchers": 0.2
+  }
 }

@@ -97,6 +97,14 @@
     {
       "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/paytm-au-credit-card",
+      "verified_at": "2026-12-03"
     }
-  ]
+  ],
+  "point_value_inr": {
+    "paytm_gold": 1,
+    "other": 0.5
+  }
 }

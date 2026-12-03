@@ -137,6 +137,30 @@
     {
       "url": "https://www.au.bank.in/pdf/zenith-plus-credit-card/Priority%20Pass%20Lounges.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+      "verified_at": "2026-12-03"
     }
-  ]
+  ],
+  "milestones": [
+    {
+      "id": "q-75k",
+      "spend_inr": 75000,
+      "period": "quarter",
+      "value_inr": null,
+      "label": "5,000 bonus points on ₹75,000 spend in a calendar quarter",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "vouchers": 0.2
+  }
 }

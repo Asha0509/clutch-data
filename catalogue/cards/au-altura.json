@@ -1,18 +1,47 @@
 {
-  "id": "au-altura-plus",
+  "id": "au-altura",
   "bank": "AU Small Finance Bank",
-  "name": "Altura Plus Credit Card",
+  "name": "Altura Credit Card",
   "networks": [],
   "fee": {
-    "annual_inr": 499,
-    "joining_inr": 499,
-    "waiver_spend_inr": 80000,
+    "annual_inr": 199,
+    "joining_inr": 199,
+    "waiver_spend_inr": 40000,
     "source": {
       "url": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
       "verified_at": "2026-12-03"
     }
   },
-  "earn": [],
+  "earn": [
+    {
+      "match": {
+        "categories": [
+          "grocery",
+          "utilities"
+        ],
+        "mccs": [
+          "5311"
+        ]
+      },
+      "label": "2% cashback on groceries, departmental stores and utility bills",
+      "rate_pct": 2,
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "match": {
+        "default": true
+      },
+      "label": "1% cashback on other retail spends",
+      "rate_pct": 1,
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
   "surcharges": [
     {
       "mccs": [
@@ -98,6 +127,36 @@
     {
       "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "cycle-10k",
+      "spend_inr": 10000,
+      "period": "statement_cycle",
+      "value_inr": 50,
+      "label": "₹50 extra cashback on ₹10,000 retail spend in a statement cycle",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "id": "railway-lounge",
+      "kind": "lounge",
+      "title": "8 railway lounge visits a year",
+      "count": 8,
+      "period": "year",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
+        "verified_at": "2026-12-03"
+      }
     }
   ]
 }

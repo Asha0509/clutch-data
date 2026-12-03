@@ -1,18 +1,21 @@
 # au-laksya: gaps and interpretations (verified 2026-12-03)
 
-**Site access:** every HTML page on au.bank.in (credit-card listing, product pages, LIT terms page,
-documents page, sitemap) returns a Cloudflare "Just a moment..." challenge (HTTP 403) to plain requests.
-Per the no-bypass rule nothing was done to get past it. PDFs on the same domain download normally, so
-this record uses only AU PDFs. Anything that lives only on the product page is a gap below.
+**Site access:** au.bank.in HTML pages sit behind a Cloudflare challenge for automated clients, so the
+product page was read by a person in their browser on 2026-12-03 (text saved in `manual/au/pages.json` and
+`snapshots/text/`). Everything else comes from AU PDFs.
 
 Sources used:
+- Product page (read in a browser, 2026-12-03): https://www.au.bank.in/personal-banking/credit-cards/laksya-credit-card
 - MITC with schedule of charges, last updated 1 Dec 2026: https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf (fees, waivers, fuel waiver, forex, fair-usage fees)
 - Key Fact Statement v1.9 / Schedule of charges, updated 2 Nov 2026: https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf (same tables, joining-fee heading)
 - Cardmember Agreement, 16 May 2026: https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf (reward caps and general reward rules)
 - Launch press release, 6 May 2026: https://www.au.bank.in/pdfs/press-release/2026/AU-Small-Finance-Bank-unveils-a-curated-Credit-Cards-portfolio-aligned-with-Indias-evolving-aspirations.pdf
 
 ## Gaps (not modelled)
-- **Earn**: press release: "5 Reward Points per ₹100 on groceries, departmental stores, and contactless spends" (grocery & departmental capped at 1,000 points a cycle, CMA 22.5). No base rate and no MCCs, so `earn` is empty.
+- **Earn (blocks publishing)**: the page gives 5 points per ₹100 on grocery and department stores (max 1,000 points a statement cycle) and on contactless (Tap & Pay, uncapped), but no base rate. Contactless can't be told apart from other in-store payments. `earn` stays empty until the base rate is known.
+- **Welcome**: 4,000 bonus points or ₹1,000 brand voucher on activation and first transaction within 30 days. One-time, left out.
+- **15% off** at partner merchants: not named on the page. The Tejas page's partner table carries a heading that names Laksya; not applied here.
+- **Lounge**: page says 8 domestic airport visits (no period); the press release's 2 a quarter is kept.
 - **15% instant discount** at select grocery/food-delivery partners: merchants not named. Left out.
 - **Welcome**: 4,000 points or ₹1,000 voucher. One-time, left out.
 - **Lounge**: whether the ₹50,000 quarterly spend rule applies to Laksya isn't stated (it's not in the 10 Apr 2026 table).

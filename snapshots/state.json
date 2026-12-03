@@ -206,6 +206,153 @@
   "length": 2217,
   "sha256": "d8da34d8c2b9c81418ba65530dd459040e493399312ea8bf529f9a14498ae3b1"
  },
+ "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-9447e60d97.txt",
+  "length": 4574,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "5f7ac235bd4aaecffbc8a8c63fdb943649a53ac0e460e4ee9e3efea6728cb077"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-22841188f6.txt",
+  "length": 4754,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "3728458aaf30cecba1aa89c1a03125d4e7e2b021bfdfbb63fd7b6a4ab2873204"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/ananta-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-f2fc227471.txt",
+  "length": 5193,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "240574a2fc2d69810d895c766177c007d661d037a7397cf20d2b2fa5f0deb1ea"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/au-cs-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-37c7ccd5c7.txt",
+  "length": 3327,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "0e936c1d3decf3f2bfda257090ef75065b87e7534811df289c634fdf4d882a78"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-dc64826dfa.txt",
+  "length": 4094,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "a8acc1474bd64045bc65f7bdcdb2edca6f16c7ad5c3307fa4a12fae6655f7407"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/au-zaggle-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-c8eff967b1.txt",
+  "length": 3025,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "f96208b99380bb4d1b4e4949d85337720c383a69e98d12dda201115b8e8aa46f"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-cf564cb613.txt",
+  "length": 2376,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "4ffa1a67554f69ea4b48deb631d8a819aae1aea960e6d06c83b9a642ef248de9"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/cheq-au-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-7e63d87a25.txt",
+  "length": 5100,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "989535ea20e6821177610dcd9cc144bc78e1372f94222884e83a3cd027d8d31d"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/instapay-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-45bf70a5c4.txt",
+  "length": 3705,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "7374b6ba00e9285547cb9e184e3ee5ace69444cddf53d4809fabdbcd93c3ee99"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-bd3e17ed76.txt",
+  "length": 4907,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "28015913365f14fa33dc9dd31edb20725a6151c724d2aa81a20871641eeaf0d9"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/kosmo-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-fc14b4a5f2.txt",
+  "length": 4749,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "fb2e68cf5f1f5990009ce12ae67db0b20fd6b09cc6d8a33360b074c9fc6c11c5"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/laksya-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-c2f985c325.txt",
+  "length": 5049,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "04c825f880e8bb57408b8dd90d2a878153a3fd92f33b0571e0a24a471c82d027"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/lit-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-0b7e37ffc3.txt",
+  "length": 5658,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "e29fbad23230e2b169fe9a1e5a7b995c196534beca44c574725af498e6f54dd5"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-81138d18e2.txt",
+  "length": 5170,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "65bb087ff0dbd146437c4313873ba7c211ac6a161090e86a457205289a32df1f"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/paytm-au-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-2767ebf429.txt",
+  "length": 3349,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "f450b98da5d2c26f43348bfa97bb0a6e8b5ceb0865d0069561904217bfbc2a65"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/prathama-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-7badda9640.txt",
+  "length": 4378,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "dd31842b5e912fb95c7b3f4ab44747f328e6307de606207d1735fb71d91e5292"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/tejas-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-2079c01533.txt",
+  "length": 4745,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "2aea800fd083dda25d344d7d3374c3c41195e1f2890e9ff7f3f4f4edbf707566"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-b004a949c7.txt",
+  "length": 5129,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "92e769cb60bb6939d91c03d384f55d0b5426a15890db43cdc343bfd380276b52"
+ },
+ "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-7d433e8f52.txt",
+  "length": 4310,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "3a156eecae1d8354ce96fbe612aac6193902f9330840bef696e4697373eefe76"
+ },
+ "https://www.au.bank.in/premium-banking/credit-cards/traverse-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-8a98843158.txt",
+  "length": 3878,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "de5cfb267c2990bad30a3648586c296bf0fce09cda51973a0d842cc77f846cd6"
+ },
+ "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card": {
+  "checked_at": "2026-12-03",
+  "file": "text/www.au.bank.in-de2705a863.txt",
+  "length": 4234,
+  "manual": "browser (Claude in Chrome, user session)",
+  "sha256": "791c7457e20356c40b19fc4e19457aee27acbcc3caa065f88309638cd675a68f"
+ },
  "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card": {
   "checked_at": "2026-12-02",
   "etag": null,

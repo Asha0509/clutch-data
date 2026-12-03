@@ -98,6 +98,17 @@
     {
       "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/tejas-credit-card",
+      "verified_at": "2026-12-03"
     }
-  ]
+  ],
+  "point_value_inr": {
+    "vouchers": 0.2
+  }
 }

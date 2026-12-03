@@ -97,6 +97,30 @@
     {
       "url": "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/au-cs-credit-card",
+      "verified_at": "2026-12-03"
     }
-  ]
+  ],
+  "benefits": [
+    {
+      "id": "domestic-lounge",
+      "kind": "lounge",
+      "title": "2 domestic airport lounge visits a quarter",
+      "count": 2,
+      "period": "quarter",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/au-cs-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    }
+  ],
+  "point_value_inr": {
+    "vouchers": 0.2
+  }
 }

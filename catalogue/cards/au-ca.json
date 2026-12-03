@@ -363,6 +363,33 @@
     {
       "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
+      "verified_at": "2026-12-03"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "domestic-lounge",
+      "kind": "lounge",
+      "title": "2 domestic airport lounge visits a quarter",
+      "count": 2,
+      "period": "quarter",
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "air-accident",
+      "kind": "insurance",
+      "title": "Air accident cover up to ₹50 lakh",
+      "value_inr": 5000000,
+      "source": {
+        "url": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
+        "verified_at": "2026-12-03"
+      }
     }
   ]
 }

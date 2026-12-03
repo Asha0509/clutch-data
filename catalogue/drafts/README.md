@@ -12,3 +12,11 @@ are filled from the bank's own pages (each card's gaps file says what's missing)
 Earn rules are verified from the card pages, but the ₹ value per point isn't on them (it's in
 `https://www.yes.bank.in/pdf?name=redemption_rules.pdf` and the per-card value charts). Published, they
 would score as earning ₹0. Move each back to `catalogue/cards/` once `point_value_inr` is filled from that PDF.
+
+## AU Bank (updated 2026-12-03)
+
+Card pages were saved from a browser (`manual/au/pages.json`). Published: Altura, Altura+, SPONT, InstaPay (plus CA,
+CheQ, Prathama). The rest stay here because their pages give only bonus or "up to" rates with no base rate
+(Ananta, Laksya, CS, Tejas, Vetta, Zenith, Zenith+, Traverse, NOMO), partner currencies without a ₹ value (Kosmo,
+Zaggle, ixigo, Paytm), app-bought features (LIT), or no saved page (Xcite, Xcite Ace, Xcite Ultra, Business
+Cashback). Each card's gaps file lists exactly what's missing.

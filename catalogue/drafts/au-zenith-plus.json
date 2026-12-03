@@ -121,6 +121,17 @@
         "url": "https://www.au.bank.in/pdf/zenith-plus-credit-card/AUBank%20Meet%20Assist%20Terms%20and%20Conditions.pdf",
         "verified_at": "2026-12-03"
       }
+    },
+    {
+      "id": "bookmyshow",
+      "kind": "movies",
+      "title": "24 BookMyShow tickets a year",
+      "count": 24,
+      "period": "year",
+      "source": {
+        "url": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "verified_at": "2026-12-03"
+      }
     }
   ],
   "forex_markup_pct": 0,
@@ -152,6 +163,17 @@
     {
       "url": "https://www.au.bank.in/pdf/zenith-plus-credit-card/AUBank%20Meet%20Assist%20Terms%20and%20Conditions.pdf",
       "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf",
+      "verified_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+      "verified_at": "2026-12-03"
     }
-  ]
+  ],
+  "point_value_inr": {
+    "vouchers": 0.2
+  }
 }
