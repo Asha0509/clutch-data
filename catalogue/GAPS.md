@@ -108,7 +108,8 @@ sources by `validate_numbers.py` and reviewed in a PR.
 | American Express | Expired before capture: BigBasket, Croma, Digi1, Tata CLiQ Fashion/Luxury | — |
 | HDFC | None | SmartBuy lists offers only after mobile + OTP sign-in, and most apply only when buying through SmartBuy. Needs the user to sign in, or skip |
 | IDFC FIRST | None | Credit-card offers are on idfcfirstrewards.poshvine.com, which does not load in the user's Chrome. Debit offers page (idfcfirst.bank.in/offers/debit-offers) is public, not yet read |
-| YES, AU | Not started | Next |
+| YES | None | Offer T&Cs are PDFs (Chrome can't read their text; saving them needs a download). Most were November-only (`*_november_26.pdf`), so likely ended. Goibibo (Thursdays to 31 Dec) varies by booking type (12% domestic flights, 10% international, 15% hotels…), which one offer record can't express |
+| AU | Not started | — |
 | YES Kiwi (card) | **Validator: no snapshot** for its 3 PDFs (key fact statement, MITC, Klick user guide) | YES blocks the crawler and the manual capture didn't include these PDFs. Capture them in the user's browser |
 
 Also fixed: `validate_numbers.py` with no arguments checked nothing and printed OK; it now checks every record. CI runs it on pushes to main as well as PRs.
