@@ -417,7 +417,7 @@ Credit Card Activation
  GIGA Auto Loan
  Marriage Loan
  Personal Loan Top Up
- Pre-Owned Car Loan
+ Used Car Loan
  Salary Plus Overdraft
  GIGA Two Wheeler Loan
  Need Help?
@@ -429,7 +429,7 @@ Manage Your Loan Account
  New Car Loan
  EV Bike Loan
  EV Car Loan
- Pre-Owned Car Loan
+ Used Car Loan
  Two Wheeler Loan
  Super Bike Loan
  Need Help?
@@ -2001,7 +2001,8 @@ Frequently Asked Questions
  Better Money Choices
  Auction Notices
  Forms Centre
- FX Services (New)
+ FX Services
+ Empanelled AMCs for Alternate Products
  Contact Us & Need Help
  Lodge a Complaint/Query/Request
  FAQs
@@ -2013,105 +2014,14 @@ Frequently Asked Questions
  WhatsApp Banking
  Others
  Citizen's Charter
+ Customer Rights Policy
+ Customer Protection Policy
  Wolfsberg AML Questionnaire
  Grievance Redressal Digital
  Grievance Redressal Officer
  Use Of Unparliamentary Language By Customers
  Digital Lending-Important Links
  Equal Opportunity Policy
- Core Products 
- Personal Loan
- Car Loan
- Business Loan
- Two Wheeler Loan
- Gold Loan
- Home Loan
- Pre-verified Properties
- Savings Account
- Salary Account
- Current Account
- Demat Account
- Credit Card
- Debit Card
- Forex Card
- PayZapp
- FASTag
- Fixed Deposit
- MSME Loan
- Finance Calculators 
- EMI Calculator
- Personal Loan EMI Calculator
- Car Loan EMI Calculator
- Two Wheeler EMI Calculator
- Business Loan Calculator
- Gold Loan EMI Calculator
- Home Loan Calculator
- Loan Against Property Calculator
- AMB Calculator
- Credit Card EMI Calculator
- SSY Calculator
- PPF Calculator
- SIP Calculator
- Fixed Deposit Calculator
- Recurring Deposit Calculator
- Car Loan BT-Top-Up Calculator
- NPS Calculator
- NPS Vatsalya Calculator
- Online applications 
- Credit Card Application
- Regalia Gold HDFC Bank Credit Card
- Tata Neu HDFC Bank Credit Card
- Marriott HDFC Bank Credit Card
- HDFC Bank Rupay Credit Card
- IRCTC HDFC Bank Credit Card
- Swiggy HDFC Bank Credit Card
- Shoppers Stop HDFC Bank Credit Card
- Pre-approved Personal Loan
- Personal Loan Top-up
- Personal Loan (Only Asset Holders)
- XPRESS Business Loan
- Pre-approved Business Loan
- XPRESS Personal Loan
- IndianOil HDFC Bank Credit Card
- Services 
- Credit Card Services
- Credit Card Reward Points
- Insta Services
- Form Centre
- Loan Account
- Debit-Card-Instant-Pin-Re-Generation
- Email Statements
- Airport Lounge Access On Debit Cards
- Forgot Credit Card Pin
- Secure Login
- EVA
- Re KYC Update
- Credit Card Customer Care
- Recent Launches 
- Giga
- Vigil Aunty
- SmartWealth
- HDFC SKY
- XpressWay
- Other Segments 
- HNI Banking
- MSME Banking
- NRI Banking
- Agri Banking
- Wholesale Banking
- Offers 
- Offers
- Electronics
- Travel
- Apparel and Accessories
- Retail Stores
- Entertainment
- Dining
- Jewellery
- Home and Decor
- Personal Service Providers
- Miscellaneous Stores
- View More
  HDFC Group Websites
  HDFC Securities
  HDFC Mutual Fund
