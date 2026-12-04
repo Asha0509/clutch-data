@@ -487,5 +487,55 @@
   "upi_handles": [],
   "mcc": null,
   "category": "dining"
+ },
+ {
+  "id": "interflora",
+  "names": [
+   "Interflora"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "other"
+ },
+ {
+  "id": "benetton",
+  "names": [
+   "United Colors of Benetton",
+   "Benetton",
+   "UCB"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "fashion"
+ },
+ {
+  "id": "william-penn",
+  "names": [
+   "William Penn"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "other"
+ },
+ {
+  "id": "shop-express",
+  "names": [
+   "Shop Express",
+   "Shop Express 24*7",
+   "Shop Express 24 7"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "grocery"
+ },
+ {
+  "id": "delhi-hyderabad-duty-free",
+  "names": [
+   "Delhi Duty Free",
+   "Hyderabad Duty Free"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "other"
  }
 ]

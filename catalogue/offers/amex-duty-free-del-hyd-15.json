@@ -1,0 +1,36 @@
+{
+  "id": "amex-duty-free-del-hyd-15",
+  "bank": "American Express",
+  "title": "15% off at Delhi & Hyderabad airport Duty Free on ₹15,000+ (Amex cards, once per card)",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [],
+    "networks": [
+      "amex"
+    ]
+  },
+  "merchant": "delhi-hyderabad-duty-free",
+  "channels": [
+    "in_store"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 15,
+    "max_inr": 15000
+  },
+  "min_txn_inr": 15000,
+  "limit": {
+    "per": "card",
+    "count": 1,
+    "period": "offer"
+  },
+  "valid": {
+    "from": "2026-12-01",
+    "to": "2027-01-05"
+  },
+  "promo_code": null,
+  "source": {
+    "url": "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.delhi-and-hyderabad-duty-free.html",
+    "verified_at": "2026-12-04"
+  }
+}

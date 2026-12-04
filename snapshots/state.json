@@ -1481,5 +1481,53 @@
   "length": 4485,
   "manual": "browser (Claude in Chrome, user session) PDF",
   "sha256": "17c98f1a743a4c450df7d92b6bfe8a06805ae377bfee4224f617bb5cd2cff45c"
+ },
+ "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.delhi-and-hyderabad-duty-free.html": {
+  "checked_at": "2026-12-04",
+  "etag": null,
+  "file": "text/www.americanexpress.com-95fec4d94f.txt",
+  "last_modified": null,
+  "length": 15285,
+  "sha256": "1f02e7f182e5464aa489fe153ec85ae5e8cd16135a5079563105db0bd62fb6ea"
+ },
+ "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.igp.html": {
+  "checked_at": "2026-12-04",
+  "etag": null,
+  "file": "text/www.americanexpress.com-01b89574f9.txt",
+  "last_modified": null,
+  "length": 13966,
+  "sha256": "151a582330ab8836e983f7778b4cf63aea34beb8623986d821adaea87b88e854"
+ },
+ "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.interflora.html": {
+  "checked_at": "2026-12-04",
+  "etag": null,
+  "file": "text/www.americanexpress.com-e931f57ff4.txt",
+  "last_modified": null,
+  "length": 20440,
+  "sha256": "53942a2fe63c9929195c354c7770fae509ff07c920c2e929156d0baf1780099e"
+ },
+ "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.shopexpress.html": {
+  "checked_at": "2026-12-04",
+  "etag": null,
+  "file": "text/www.americanexpress.com-5d55aa8bd8.txt",
+  "last_modified": null,
+  "length": 14749,
+  "sha256": "624afb13c74277731a8d645a4680027a8af72ccd8e4fb7df3ef6c1e65e8d91d7"
+ },
+ "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.united-colors-of-benetton.html": {
+  "checked_at": "2026-12-04",
+  "etag": null,
+  "file": "text/www.americanexpress.com-a8cb25b673.txt",
+  "last_modified": null,
+  "length": 14857,
+  "sha256": "5e091d68aaa8ad0b2339e36f7cc6e1e1a64e001e592acacb5ec0b0558f317ed5"
+ },
+ "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.william-penn.html": {
+  "checked_at": "2026-12-04",
+  "etag": null,
+  "file": "text/www.americanexpress.com-0e6629e023.txt",
+  "last_modified": null,
+  "length": 14231,
+  "sha256": "4c39d5a1e04220767c6b68686c58861e7a7c80f63c0321325e99eb4611b0a999"
  }
 }

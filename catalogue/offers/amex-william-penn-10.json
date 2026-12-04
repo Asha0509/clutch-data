@@ -1,0 +1,31 @@
+{
+  "id": "amex-william-penn-10",
+  "bank": "American Express",
+  "title": "10% off at William Penn stores on ₹12,500+ (Amex cards)",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [],
+    "networks": [
+      "amex"
+    ]
+  },
+  "merchant": "william-penn",
+  "channels": [
+    "in_store"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 10
+  },
+  "min_txn_inr": 12500,
+  "limit": null,
+  "valid": {
+    "from": "2026-06-01",
+    "to": "2026-12-31"
+  },
+  "promo_code": null,
+  "source": {
+    "url": "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.william-penn.html",
+    "verified_at": "2026-12-04"
+  }
+}

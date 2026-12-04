@@ -1,0 +1,32 @@
+{
+  "id": "amex-interflora-20",
+  "bank": "American Express",
+  "title": "20% off at Interflora, up to ₹1,000 (Amex cards, code AMEX20)",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [
+      "amex-mrcc",
+      "amex-platinum-travel"
+    ]
+  },
+  "merchant": "interflora",
+  "channels": [
+    "online"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 20,
+    "max_inr": 1000
+  },
+  "min_txn_inr": 2200,
+  "limit": null,
+  "valid": {
+    "from": "2026-06-01",
+    "to": "2027-03-31"
+  },
+  "promo_code": "AMEX20",
+  "source": {
+    "url": "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.interflora.html",
+    "verified_at": "2026-12-04"
+  }
+}

@@ -97,3 +97,18 @@ sources by `validate_numbers.py` and reviewed in a PR.
   verified the offer (2026-12-01).
 - **Product-limited offers** (a single phone model) are skipped. A `products` field would let them
   be listed as display-only.
+
+## Offers round 2 (2026-12-04, via the user's Chrome)
+
+| Bank | Result | Why / next step |
+|---|---|---|
+| American Express | **6 added** (IGP, Interflora, Benetton, William Penn, Shop Express, Delhi & Hyderabad Duty Free) | Source: Amex Offers Hub pages for the MRCC; crawlable, so the daily crawl keeps them fresh |
+| American Express | Skipped: Apple, CKC | Discount depends on the product/bill tier ("up to ₹15,000" on eligible products; CKC tiers by jewellery type). One offer record can't express it without guessing |
+| American Express | Skipped: dining | Per-restaurant, per-city offers; the merchant table can't match them |
+| American Express | Expired before capture: BigBasket, Croma, Digi1, Tata CLiQ Fashion/Luxury | — |
+| HDFC | None | SmartBuy lists offers only after mobile + OTP sign-in, and most apply only when buying through SmartBuy. Needs the user to sign in, or skip |
+| IDFC FIRST | None | Credit-card offers are on idfcfirstrewards.poshvine.com, which does not load in the user's Chrome. Debit offers page (idfcfirst.bank.in/offers/debit-offers) is public, not yet read |
+| YES, AU | Not started | Next |
+| YES Kiwi (card) | **Validator: no snapshot** for its 3 PDFs (key fact statement, MITC, Klick user guide) | YES blocks the crawler and the manual capture didn't include these PDFs. Capture them in the user's browser |
+
+Also fixed: `validate_numbers.py` with no arguments checked nothing and printed OK; it now checks every record. CI runs it on pushes to main as well as PRs.

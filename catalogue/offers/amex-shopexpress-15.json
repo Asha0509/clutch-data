@@ -1,0 +1,32 @@
+{
+  "id": "amex-shopexpress-15",
+  "bank": "American Express",
+  "title": "15% off at Shop Express 24*7, up to ₹500 (Amex cards)",
+  "eligible": {
+    "instrument": "credit",
+    "card_ids": [],
+    "networks": [
+      "amex"
+    ]
+  },
+  "merchant": "shop-express",
+  "channels": [
+    "in_store"
+  ],
+  "benefit": {
+    "type": "instant_pct",
+    "value_pct": 15,
+    "max_inr": 500
+  },
+  "min_txn_inr": 1999,
+  "limit": null,
+  "valid": {
+    "from": "2026-01-23",
+    "to": "2026-12-31"
+  },
+  "promo_code": null,
+  "source": {
+    "url": "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.shopexpress.html",
+    "verified_at": "2026-12-04"
+  }
+}

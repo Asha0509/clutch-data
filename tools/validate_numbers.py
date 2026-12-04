@@ -121,4 +121,8 @@ def main(paths):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    # No files given = every record. Never print a bare "OK" for checking nothing.
+    args = sys.argv[1:] or sorted(
+        str(p) for d in ("cards", "offers") for p in (ROOT / "catalogue" / d).glob("*.json")
+    )
+    sys.exit(main(args))
