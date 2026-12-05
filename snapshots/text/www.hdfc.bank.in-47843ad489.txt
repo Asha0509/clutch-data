@@ -1,7 +1,6 @@
 https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card/fees-and-charges
 
-Diners Club Black Metal Edition Fees & Charges | HDFC Bank
- Skip To Main Content
+Skip To Main Content
  You are in 
  Personal Banking
 Personal
@@ -11,18 +10,43 @@ Wholesale
 Agri
 MSME
 Government Schemes
+ About Us
+Overview
+Board of Directors
+Senior Management Team
+Investor Relations
+Careers
+Newsroom
+ESG
+CSR
+Branch Locator
+ English
+ English
+ हिंदी
+ മലയാളം
+ ಕನ್ನಡ
+ தமிழ்
+ తెలుగు
+Home Loan Vs Land Loan: Understanding Similarities And Differences
+ Read Now
+Stay Safe with HDFC Bank’s Official 1600 & 140 Numbers
+ Read Now
+UPI remains free for consumers, while a future merchant framework may introduce nominal MDR on select transactions. 
+ Read Now
+Exclusive deals with your card on electronics, travel and shopping!
+ Explore Offers
  Discover Products 
  Accounts
  Savings Account
  Choose
  from
  categoriesKnow more about Savings Account
- Popular7
+ Popular8
  Premium8
  Senior Citizen3
  Women3
- Kids5
- Others12
+ Kids2
+ Others13
 Speciale Platinum
 For those who are at the paradigm of success
 Speciale Gold
@@ -37,6 +61,8 @@ Savings Max Senior Citizen Account
 Banking comfort for every golden moment
 Savings Max Women's Savings Account
 Premium banking benefits designed for women
+Capital Gains Accounts Scheme (CGAS)
+Reinvest gains without losing tax exemption
 Speciale Platinum
 For those who are at the paradigm of success
 Speciale Senior Citizen
@@ -69,12 +95,6 @@ Speciale Kids account - Super Kids
 Premium Kids Account
 Kids Advantage
 Kids Savings Account
-Garv Pension Savings Account
-Garv Pension Savings Account for the holder.
-Savings Max Senior Citizen Account
-Banking comfort for every golden moment
-Savings Max Women's Savings Account
-Premium banking benefits designed for women
 Savings Max
 Your Trusted Savings Partner
 Speciale Activ
@@ -95,6 +115,8 @@ Pragati Savings Account
 An account for emerging Bharat
 Institutional Savings Account
 Kisan Club Savings Account
+Capital Gains Accounts Scheme (CGAS)
+Reinvest gains without losing tax exemption
  Need Help?
 Add/Modify Nominee
 Change Mobile Number
@@ -363,7 +385,6 @@ Manage Your Debit Card
  View All
  Regalia ForexPlus Card
  Multicurrency Platinum ForexPlus Chip Card
- HDFC Bank ISIC Student ForexPlus Card
  Need Help?
 Forex Card Services
  View More
@@ -412,19 +433,17 @@ Credit Card Activation
  New Car Loan
  Loan Against Securities
  Home Loans
- GIGA Auto Loan
+ GIGA Gold Loan
  Gold Loan
  Education Loan
  Two Wheeler Loan
  Digital Loan Against Mutual Funds
- Two Wheeler Loan A2A Top Up
- GIGA Two Wheeler Loan
+ GIGA Auto Loan
  Marriage Loan
  Personal Loan Top Up
- Pre-Owned Car Loan
+ Used Car Loan
  Salary Plus Overdraft
- Two Wheeler Loan Top Up
- GIGA Gold Loan
+ GIGA Two Wheeler Loan
  Need Help?
 Track Loan Application
 Manage Your Loan Account
@@ -434,7 +453,7 @@ Manage Your Loan Account
  New Car Loan
  EV Bike Loan
  EV Car Loan
- Pre-Owned Car Loan
+ Used Car Loan
  Two Wheeler Loan
  Super Bike Loan
  Need Help?
@@ -468,17 +487,15 @@ Home Loan Portal
  Business Loan
  Gold Loan
  Loan Against Securities
- Two Wheeler Loan A2A Top Up
- GIGA Two Wheeler Loan
+ GIGA Auto Loan
  Doctor Loan
  New Car Loan
  Digital Loan Against Mutual Funds
- Two Wheeler Loan Top Up
- GIGA Gold Loan
+ GIGA Two Wheeler Loan
  Loan On Credit Card
  Loan Against Property
  Two Wheeler Loan
- GIGA Auto Loan
+ GIGA Gold Loan
  Need Help?
 Track Loan Application
 Manage Your Loan Account
@@ -526,17 +543,17 @@ Loan Restructuring FAQs
  Aditya Birla Activ Health Platinum Enhanced Plan
  Mediclaim
  Super Top-Up (Health)
- Bajaj Allianz Health Guard - Family Floater
+ Bajaj General Health Guard - Family Floater
  Critical Illness
  HDFC ERGO My Optima Secure
- Bajaj Allianz Health Guard - Individual
+ Bajaj General Health Guard - Individual
  Personal Accident
  Vehicle Insurance
  View All
  HDFC Ergo Private Car Insurance
- Bajaj Allianz Two-Wheeler Insurance
- Bajaj Allianz Private Car Insurance Policy
- Bajaj Allianz Long Term Two Wheeler Insurance
+ Bajaj General Two-Wheeler Insurance
+ Bajaj General Private Car Insurance Policy
+ Bajaj General Long Term Two Wheeler Insurance
  Travel Insurance
  Home Insurance
  Social Security Schemes
@@ -599,21 +616,20 @@ Important Notices For Demat
  View All
  Home Loan EMI Calculator
  Home Loan Eligibility Calculator
- Loan Refinance Calculator
- Home Loan Affordability Calculator
- Loan Against Property Calculator
- Education Loan EMI Calculator
- Two Wheeler Loan Calculator
- Super Bike Loan Calculator
  Car Loan EMI - New Calculator
  Car Loan EMI - Preowned Calculator
  Loan Against Car Calculator
  Business Loan EMI Calculator
- Tractor Loan EML (Regular + Advance) Calculator
- Electric vs Conventional Vehicle Cost Comparison Calculator
+ Two Wheeler Loan Calculator
+ Super Bike Loan Calculator
  Personal Loan Calculator
  Gold Loan Eligibility Calculator
  Gold Loan EMI Calculator
+ Tractor Loan EML (Regular + Advance) Calculator
+ Loan Refinance Calculator
+ Home Loan Affordability Calculator
+ Loan Against Property Calculator
+ Education Loan EMI Calculator
  Most Popular Calculators
 Personal Loan Calculator
 Fixed Deposit (FD) Calculator
@@ -896,6 +912,7 @@ Add/Change Nominee
  Payment Services
  View All
  Unified Payment Interface For NRI
+ PayZapp for NRIs
  Invest
  Portfolio Investment Scheme
  View All
@@ -1118,14 +1135,6 @@ Download Interest Certificate
  PM FME Scheme
  Farmer Producer Organization (FPO)
  Agriculture Infrastructure Fund (AIF)
- Kisan Dhan Vikas
- Kisan dhan vikas e-Kendra
- View All
- Mandi Prices
- Call an Expert
- Weather Today
- M-Kisan
- Access Exclusive Value Added Agriculture Service
  Services
  Account/Deposit Services
  Loan Services
@@ -1288,7 +1297,7 @@ Update KYC
  Letter Of Credit (LC) Services
  Financing Options
  Remittances
- Export & Import Documents
+ Framework For Cross Border Transactions
  Services
  Account/Deposit Services
  Loan Services
@@ -1321,31 +1330,6 @@ Update KYC
  Verified by Visa/ MasterCard SecureCode/ Netsafe/ RuPay PaySecure
  Register
  Know more
- About Us
-Overview
-Board of Directors
-Senior Management Team
-Investor Relations
-Careers
-Newsroom
-ESG
-CSR
-Branch Locator
- English
- English
- हिंदी
- മലയാളം
- ಕನ್ನಡ
- தமிழ்
- తెలుగు
-Home Loan Vs Land Loan: Understanding Similarities And Differences
- Read Now
-UPI remains free for consumers, while a future merchant framework may introduce nominal MDR on select transactions. 
- Read Now
-Stay Safe with HDFC Bank’s Official 1600 & 140 Numbers
- Read Now
-Exclusive deals with your card on electronics, travel and shopping!
- Explore Offers
  Login
  NetBanking
  Prepaid/Forex Card
@@ -1373,9 +1357,9 @@ MSME
 Government Schemes
 Home Loan Vs Land Loan: Understanding Similarities And Differences
  Read Now
-UPI remains free for consumers, while a future merchant framework may introduce nominal MDR on select transactions. 
- Read Now
 Stay Safe with HDFC Bank’s Official 1600 & 140 Numbers
+ Read Now
+UPI remains free for consumers, while a future merchant framework may introduce nominal MDR on select transactions. 
  Read Now
 Exclusive deals with your card on electronics, travel and shopping!
  Explore Offers
@@ -1627,8 +1611,6 @@ Exclusive deals with your card on electronics, travel and shopping!
  Rural Loans
  Govt. Schemes
  Govt. Schemes
- Kisan Dhan Vikas
- Kisan dhan vikas e-Kendra
  Account/Deposit Services
  Loan Services
  Smartbuy
@@ -1784,6 +1766,8 @@ The reissue charge for a lost or damaged card is ₹100.
  Better Money Choices
  Auction Notices
  Forms Centre
+ FX Services
+ Empanelled AMCs for Alternate Products
  Contact Us & Need Help
  Lodge a Complaint/Query/Request
  FAQs
@@ -1795,6 +1779,8 @@ The reissue charge for a lost or damaged card is ₹100.
  WhatsApp Banking
  Others
  Citizen's Charter
+ Customer Rights Policy
+ Customer Protection Policy
  Wolfsberg AML Questionnaire
  Grievance Redressal Digital
  Grievance Redressal Officer
@@ -1868,6 +1854,7 @@ The reissue charge for a lost or damaged card is ₹100.
  Secure Login
  EVA
  Re KYC Update
+ Credit Card Customer Care
  Recent Launches 
  Giga
  Vigil Aunty
@@ -1880,6 +1867,18 @@ The reissue charge for a lost or damaged card is ₹100.
  NRI Banking
  Agri Banking
  Wholesale Banking
+ Offers 
+ Offers
+ Electronics
+ Travel
+ Apparel and Accessories
+ Retail Stores
+ Entertainment
+ Dining
+ Jewellery
+ Home and Decor
+ Personal Service Providers
+ Miscellaneous Stores
  View More
  HDFC Group Websites
  HDFC Securities
@@ -1906,4 +1905,5 @@ Terms & Conditions
 Privacy
 Consent Connect Portal
 Website Usage Terms
+SiteMap
 Glossary

@@ -1,7 +1,6 @@
 https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card
 
-Apply for MoneyBack Plus Credit Card Online | HDFC Bank
- Skip To Main Content
+Skip To Main Content
  You are in 
  Personal Banking
 Personal
@@ -11,6 +10,31 @@ Wholesale
 Agri
 MSME
 Government Schemes
+ About Us
+Overview
+Board of Directors
+Senior Management Team
+Investor Relations
+Careers
+Newsroom
+ESG
+CSR
+Branch Locator
+ English
+ English
+ हिंदी
+ മലയാളം
+ ಕನ್ನಡ
+ தமிழ்
+ తెలుగు
+Home Loan Vs Land Loan: Understanding Similarities And Differences
+ Read Now
+Stay Safe with HDFC Bank’s Official 1600 & 140 Numbers
+ Read Now
+UPI remains free for consumers, while a future merchant framework may introduce nominal MDR on select transactions. 
+ Read Now
+Exclusive deals with your card on electronics, travel and shopping!
+ Explore Offers
  Discover Products 
  Accounts
  Savings Account
@@ -417,7 +441,7 @@ Credit Card Activation
  GIGA Auto Loan
  Marriage Loan
  Personal Loan Top Up
- Pre-Owned Car Loan
+ Used Car Loan
  Salary Plus Overdraft
  GIGA Two Wheeler Loan
  Need Help?
@@ -429,7 +453,7 @@ Manage Your Loan Account
  New Car Loan
  EV Bike Loan
  EV Car Loan
- Pre-Owned Car Loan
+ Used Car Loan
  Two Wheeler Loan
  Super Bike Loan
  Need Help?
@@ -1306,31 +1330,6 @@ Update KYC
  Verified by Visa/ MasterCard SecureCode/ Netsafe/ RuPay PaySecure
  Register
  Know more
- About Us
-Overview
-Board of Directors
-Senior Management Team
-Investor Relations
-Careers
-Newsroom
-ESG
-CSR
-Branch Locator
- English
- English
- हिंदी
- മലയാളം
- ಕನ್ನಡ
- தமிழ்
- తెలుగు
-Home Loan Vs Land Loan: Understanding Similarities And Differences
- Read Now
-Stay Safe with HDFC Bank’s Official 1600 & 140 Numbers
- Read Now
-UPI remains free for consumers, while a future merchant framework may introduce nominal MDR on select transactions. 
- Read Now
-Exclusive deals with your card on electronics, travel and shopping!
- Explore Offers
  Login
  NetBanking
  Prepaid/Forex Card
@@ -1939,7 +1938,8 @@ Annual fee waiver
  Better Money Choices
  Auction Notices
  Forms Centre
- FX Services (New)
+ FX Services
+ Empanelled AMCs for Alternate Products
  Contact Us & Need Help
  Lodge a Complaint/Query/Request
  FAQs
@@ -1951,6 +1951,8 @@ Annual fee waiver
  WhatsApp Banking
  Others
  Citizen's Charter
+ Customer Rights Policy
+ Customer Protection Policy
  Wolfsberg AML Questionnaire
  Grievance Redressal Digital
  Grievance Redressal Officer
