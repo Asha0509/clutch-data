@@ -21,6 +21,24 @@ Verified on 2026-11-30.
 | icici-amazonpay | Earn rates differ for Prime and non-Prime | **Modelled** (2026-12-03): `conditions: amazon_prime` + `match.requires`; non-Prime 3% from ICICI's card page. App 0.1.3 shows the switch | Done |
 | sbi-simplyclick | "10X/5X" written as multiples only; read as 10 and 5 points per ₹100 | Probably right | n/a |
 
+## Milestones without a rupee value (2026-12-08)
+
+Value = bonus points × the point value already sourced for that card, at the rate the engine uses
+(statement credit first). `tests/test_milestone_values.py` keeps the two in step. These 14 have no
+value, so they show progress but don't affect suggestions:
+
+| Card | Milestones | Why |
+|---|---|---|
+| icici-coral | 9 | ICICI's Coral, rewards and MITC pages give no rupee value per point |
+| idbi-winnings-rupay-select | 2 | IDBI's FAQ says "1 Delight Point = 0.25 paisa"; a 2015 PDF for another card says ₹0.25. Ask IDBI |
+| indusind-legend | 1 | T&C: "within one year from the date of credit card issue", so maybe first year only. Ask IndusInd |
+| hdfc-tata-neu-infinity | 1 | Lounge vouchers: no price stated by the bank |
+| sc-rewards | 1 | Not a lump sum: extra points on spend above ₹20,000. Needs an earn tier, not a milestone |
+
+Counted, with a caveat: **amex-mrcc** needs a one-time enrolment in the Amex app; **hdfc-diners-black-metal** uses
+₹1 per point, HDFC's "up to" rate on SmartBuy travel; **au-altura-plus** doesn't define "eligible spends"; **sbi-elite**,
+**yes-essence** list no milestone exclusions.
+
 ## Card status
 
 - **hdfc-swiggy**: HDFC is moving holders to Swiggy Ornge / BLCK and says this card will be discontinued.

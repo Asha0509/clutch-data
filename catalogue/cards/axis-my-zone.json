@@ -64,6 +64,7 @@
     "6300",
     "6513",
     "6540",
+    "7832",
     "8211",
     "8220",
     "8241",
@@ -120,7 +121,7 @@
       "id": "annual-1000-points",
       "spend_inr": 150000,
       "period": "fee_year",
-      "value_inr": null,
+      "value_inr": 200,
       "label": "1,000 EDGE REWARD points on ₹1.5 lakh spend in a card year",
       "source": {
         "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",

@@ -167,7 +167,7 @@
       "id": "month-20k",
       "spend_inr": 20000,
       "period": "calendar_month",
-      "value_inr": null,
+      "value_inr": 100,
       "label": "500 bonus points on ₹20,000 retail spend in a calendar month",
       "source": {
         "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
