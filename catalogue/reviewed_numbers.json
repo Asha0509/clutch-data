@@ -1,6 +1,7 @@
 {
   "amex-mrcc": [
-    "point_value_inr.vouchers"
+    "point_value_inr.vouchers",
+    "milestones[0].value_inr"
   ],
   "icici-coral": [
     "milestones[3].spend_inr",
@@ -9,6 +10,25 @@
     "milestones[7].spend_inr"
   ],
   "amex-platinum-travel": [
-    "point_value_inr.travel"
+    "point_value_inr.travel",
+    "milestones[0].value_inr"
+  ],
+  "au-altura-plus": [
+    "milestones[0].value_inr"
+  ],
+  "axis-my-zone": [
+    "milestones[0].value_inr"
+  ],
+  "hdfc-diners-black-metal": [
+    "milestones[0].value_inr"
+  ],
+  "sbi-elite": [
+    "milestones[0].value_inr",
+    "milestones[1].value_inr",
+    "milestones[2].value_inr",
+    "milestones[3].value_inr"
+  ],
+  "yes-essence": [
+    "milestones[0].value_inr"
   ]
 }

@@ -135,7 +135,7 @@
       "spend_inr": 500000,
       "period": "fee_year",
       "value_inr": null,
-      "label": "3,000 bonus points on ₹5 lakh spend in a card year",
+      "label": "3,000 bonus points on ₹5 lakh spend within one year of card issue",
       "source": {
         "url": "https://www.indusind.bank.in/in/en/personal/tnc-signature-legend-bonus-rewards-on-spends.html",
         "verified_at": "2026-12-03"
