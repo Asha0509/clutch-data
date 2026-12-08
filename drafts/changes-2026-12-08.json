@@ -1,10 +1,17 @@
 {
- "about": "Drafts for a person to check. Not published: tools/build_catalogue.py reads only catalogue/. Compared: HDFC and ICICI terms documents, snapshots 467215c (2026-12-07) vs 4a4823d (2026-12-08).",
+ "about": "Quotes from PDF tables are joined from the lines of one cell. Drafts for a person to check. Not published: tools/build_catalogue.py reads only catalogue/. Compared: HDFC and ICICI terms documents, snapshots 467215c (2026-12-07) vs 4a4823d (2026-12-08).",
  "confirmed": [
   {
    "id": "hdfc-reissue-fee-virtual-cards",
    "bank": "HDFC Bank",
-   "cards": ["hdfc-freedom", "hdfc-millennia", "hdfc-moneyback-plus", "hdfc-regalia-gold", "hdfc-swiggy", "hdfc-tata-neu-infinity"],
+   "cards": [
+    "hdfc-freedom",
+    "hdfc-millennia",
+    "hdfc-moneyback-plus",
+    "hdfc-regalia-gold",
+    "hdfc-swiggy",
+    "hdfc-tata-neu-infinity"
+   ],
    "cards_note": "The document says 'non-metal cards' without naming them. Ids are our HDFC credit cards except the two whose catalogue name says Metal (hdfc-infinia, hdfc-diners-black-metal).",
    "before": "Reissue charges (lost, stolen, damaged card, or network change): ₹199 for non-metal cards; ₹3,500 for metal cards.",
    "after": "Same amounts, but the ₹199 line now reads 'non-metal cards (including virtual cards)'.",
@@ -14,14 +21,17 @@
    "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
    "date_read": "2026-12-08",
    "quote": "₹199 for non-metal cards (including virtual cards)",
-   "check_before_publishing": "The new file ('Updated on 07th December’26') was read by the daily crawl. On the same day the bank's server still gave the 26 November file to a laptop, twice. Open the link and confirm the December file is the one served. It may be a clarification: the old text does not say whether virtual cards were charged.",
+   "check_before_publishing": "The new file ('Updated on 07th December’26') was read by the daily crawl. On the same day the bank's server still gave the 26 November file to a laptop, twice. Open the link and confirm the December file is the one served. It may be a clarification: the old text does not say whether virtual cards were charged. The quote is joined from two lines of one column; the crawler's text has the next column in between.",
    "schema_change": null,
    "schema_why_not": "Cards have no reissue-charge field, `effective` is required and the bank gives no date."
   },
   {
    "id": "icici-card-loan-penal-charge",
    "bank": "ICICI Bank",
-   "cards": ["icici-amazonpay", "icici-coral"],
+   "cards": [
+    "icici-amazonpay",
+    "icici-coral"
+   ],
    "cards_note": "Applies to a loan type ('OTL') under Personal Loan on Credit Cards, not to ordinary card spending. The section names no cards, so ids are our ICICI credit cards.",
    "before": "'Other penal charges' for Personal Loan on Credit Cards listed two: auto-debit return charges and the over-limit fee.",
    "after": "A third was added for OTL loans: if loan dues from previous months are unpaid, 5% of the cumulative previous month outstanding (principal and interest), plus GST.",
@@ -38,7 +48,10 @@
   {
    "id": "icici-card-emi-foreclosed-180-days",
    "bank": "ICICI Bank",
-   "cards": ["icici-amazonpay", "icici-coral"],
+   "cards": [
+    "icici-amazonpay",
+    "icici-coral"
+   ],
    "cards_note": "Same section (Personal Loan on Credit Cards). No cards are named.",
    "before": "Not stated.",
    "after": "The EMI is foreclosed if nothing is repaid on the card for more than 180 days.",
@@ -53,21 +66,60 @@
    "schema_why_not": "Card loans are not in the schema, `effective` is required and the bank gives no date."
   }
  ],
- "already_in_the_older_version": [
+ "announced_not_started": [
+  {
+   "id": "icici-coral-inox-ends",
+   "bank": "ICICI Bank",
+   "cards": [
+    "icici-coral"
+   ],
+   "cards_note": "Also Rubyx, Expressions, Chennai Super Kings, MakeMyTrip Platinum, MakeMyTrip Signature, MakeMyTrip, HPCL Super Saver and Emirates Rubyx, which we don't have.",
+   "before": "25% off up to ₹100 on INOX tickets, twice a month (as the bank's Coral page still says)",
+   "after": "Discontinued",
+   "effective": "2026-12-15",
+   "topic": "offers",
+   "summary": "ICICI Bank Coral loses its INOX movie ticket discount from 15 December 2026.",
+   "source_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf",
+   "date_read": "2026-12-08",
+   "quote": "The complimentary INOX benefit linked to your Credit Card will be discontinued",
+   "check_before_publishing": "The 'before' text is from https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card, snapshot of 2026-12-08.",
+   "schema_change": null,
+   "schema_why_not": "Our icici-coral record has no INOX benefit, so there is no field to point to."
+  },
+  {
+   "id": "icici-card-replacement-fee",
+   "bank": "ICICI Bank",
+   "cards": [
+    "icici-amazonpay",
+    "icici-coral"
+   ],
+   "cards_note": "All ICICI credit cards except Emeralde Private Metal, 1838 Reserve and Times Black.",
+   "before": "₹200 + GST",
+   "after": "₹300 + GST",
+   "effective": "2026-12-11",
+   "topic": "fees",
+   "summary": "From 11 December 2026 ICICI Bank charges ₹300 plus GST, up from ₹200, to replace most of its credit cards.",
+   "source_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf",
+   "date_read": "2026-12-08",
+   "quote": "Replacement Fee of ₹300 + GST will be applicable for every Credit Card replacement",
+   "check_before_publishing": "Not new this week: the terms document of 19 November 2026 has it too.",
+   "schema_change": null,
+   "schema_why_not": "Cards have no replacement-fee field."
+  },
   {
    "id": "icici-priority-pass-replacement-fee",
    "bank": "ICICI Bank",
    "cards": [],
    "cards_note": "None of our catalogue cards. The document lists: Emeralde Private Metal, Emeralde Private, Emeralde, Sapphiro, Times Black, MakeMyTrip Signature, MakeMyTrip, Emirates Skywards Emeralde, Emirates Skywards Sapphiro, Adani One Signature, Parakram Select, Diamant World Mastercard.",
    "before": "Priority Pass replacement: nil",
-   "after": "₹300",
+   "after": "₹300 + GST",
    "effective": "2026-12-11",
    "topic": "lounge",
-   "summary": "From 11 December 2026 ICICI Bank charges ₹300 to replace a Priority Pass on 12 of its cards.",
-   "source_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+   "summary": "From 11 December 2026 ICICI Bank charges ₹300 plus GST to replace a Priority Pass on 12 of its cards.",
+   "source_url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf",
    "date_read": "2026-12-08",
-   "quote": "NIL ₹300 for all applicable card variants",
-   "check_before_publishing": "Not new this week: the version of 19 November 2026 has it too. Listed because it has not started yet.",
+   "quote": "applicable for every Priority Pass replacement",
+   "check_before_publishing": "Not new this week: the terms document of 19 November 2026 has it too.",
    "schema_change": null,
    "schema_why_not": "No catalogue card is affected and cards have no such field."
   }
@@ -76,7 +128,9 @@
   {
    "id": "kotak-811-cashback-minimum-spend",
    "bank": "Kotak Mahindra Bank",
-   "cards": ["kotak-811"],
+   "cards": [
+    "kotak-811"
+   ],
    "before": "₹15,000 a billing cycle",
    "after": "₹10,000 a billing cycle",
    "effective": "2026-12-01",
@@ -100,5 +154,9 @@
     }
    }
   }
+ ],
+ "gaps": [
+  "ICICI's notice board announces debit card fee and benefit changes from 15 December 2026, but the PDF it links to was still the June 2026 one when read, so what changes for icici-platinum-debit is unknown.",
+  "AU's credit card member agreement PDF also changed in the 2026-12-06 crawl. Not reviewed."
  ]
 }
