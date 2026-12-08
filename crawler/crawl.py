@@ -10,7 +10,8 @@ Polite by construction:
 - a User-Agent that names Clutch and links to this repo for contact
 
 Writes snapshots/text/<slug>.txt for changed pages, snapshots/state.json, and
-snapshots/changed.json (what changed today, what failed).
+snapshots/changed.json (what changed today, what failed, and under "noise" the
+pages whose text differs only in layout, menus or counters).
 
     uv run python crawler/crawl.py
     uv run python crawler/crawl.py --hosts www.sbicard.com,www.npci.org.in
@@ -122,6 +123,94 @@ def to_text(body: bytes, content_type: str) -> str:
     return re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n", text)).strip()
 
 
+# Numbers that are never card terms. The whole line must match.
+_COUNTERS = re.compile(
+    r"[\d,]+ people are interested|(\d+ )?mins? read \|?|(popular|kids|others) ?\d+|.*million and counting\.?",
+    re.I,
+)
+# A short line with one of these can be a whole rule ("Nil", "Not on gift cards"): always kept.
+_STATUS = re.compile(
+    r"\b(nil|none|no|not|yes|n/?a|free|unlimited|waive\w*|exclu\w*|includ\w*|eligib\w*|ineligib\w*|"
+    r"discontinu\w*|withdrawn?|suspend\w*|expir\w*|cap|capped|limit\w*|minimum|maximum|only|except)\b",
+    re.I,
+)
+# So can these ("Rent payments" in a list of exclusions), unless the line is plainly a menu link.
+_TOPIC = re.compile(
+    r"\b(fees?|charges?|surcharge|interest|lounges?|rewards?|cash ?back|points?|fuel|petrol|rent|rental|wallets?|"
+    r"jewell?ery|gold|gaming|education|utility|utilities|insurance|government|tax|tolls?|emi|railways?|grocer\w*|"
+    r"dining|travel|entertainment|monthly|quarterly|yearly|annual\w*|daily|weekly)\b",
+    re.I,
+)
+_MENU = re.compile(
+    r"(categories ?)?view (all|more)\b.*|.*\b(loans?|calculators?|accounts?|cards?|deposits?|policy|services)"
+    r"|(bajaj|hdfc|icici|tata)\b.*\binsurance( policy)?",
+    re.I,
+)
+CHROME_PAGES = 3  # a short line on this many pages of one site is menu or footer
+
+
+def _lines(text):
+    return [t for t in (" ".join(x.split()) for x in text.splitlines()[1:]) if t]
+
+
+def _short(line):
+    return len(line.split()) <= 8
+
+
+def short_lines(text):
+    """Short lines without a digit: what menus and footers are made of."""
+    return {t for t in _lines(text) if _short(t) and not re.search(r"\d", t)}
+
+
+def meaning(text, chrome):
+    """What is left of a snapshot once layout, menus and counters are gone.
+
+    Anything not known to be noise stays: a false alarm costs a look, a miss
+    costs money. Short lines keep their order, so two rates swapping places is
+    still a change; a long line says what it is about, so a banner that only
+    moves is not.
+    """
+    url, _, body = text.partition("\n")
+    if ".pdf" in url.lower():
+        return "".join(body.split())  # PDFs: ignore whitespace and line breaks only
+    lines = [t for t in _lines(text) if not _COUNTERS.fullmatch(t)]
+    value = [bool(_short(t) and re.search(r"\d", t) and re.search(r"₹|%|\brs\b|\dx\b", t, re.I)) for t in lines]
+
+    def keep(i, t):
+        if re.search(r"\d", t):
+            return True
+        if re.search(r"\| ?[\w ]*bank$", t, re.I):  # <title>, served on some days only
+            return False
+        # Next to a rate or an amount it may be its label ("Amazon" / "5%").
+        beside = any(value[max(0, i - 1) : i + 2])
+        return bool(
+            t not in chrome or beside or _STATUS.search(t) or (_TOPIC.search(t) and not _MENU.fullmatch(t))
+        )
+
+    kept = [t for i, t in enumerate(lines) if keep(i, t)]
+    squash = lambda ts: "".join("".join(ts).split())  # noqa: E731
+    return squash(t for t in kept if _short(t)), sorted(squash(t) for t in kept if not _short(t))
+
+
+def real_changes(old, new, snapshots):
+    """URLs in [new] that changed in meaning. All arguments are {url: snapshot text};
+    [snapshots] is every page we hold, used to tell a site's menu from its content."""
+    seen = {}
+    for url, text in snapshots.items():
+        host = urlsplit(url).hostname
+        # Menus differ between old and new, and pages switch on different days: count both.
+        for t in short_lines(text) | short_lines(old.get(url, "")):
+            n = seen.setdefault(host, {})
+            n[t] = n.get(t, 0) + 1
+    out = []
+    for url, text in new.items():
+        counts = seen.get(urlsplit(url).hostname, {})
+        chrome = {t for t, n in counts.items() if n >= CHROME_PAGES}
+        if not old.get(url) or meaning(old[url], chrome) != meaning(text, chrome):
+            out.append(url)
+    return out
+
+
 class Polite:
     """One request at a time per host, with a random gap; robots.txt per host."""
 
@@ -167,7 +256,7 @@ class Polite:
 
 async def crawl(urls, state, client):
     polite = Polite(client)
-    changed, failed = [], []
+    old, new, failed = {}, {}, []
     today = dt.date.today().isoformat()
 
     async def one(url):
@@ -206,8 +295,11 @@ async def crawl(urls, state, client):
             return
         if digest != st.get("sha256"):
             (SNAP / "text").mkdir(parents=True, exist_ok=True)
-            (SNAP / "text" / f"{slug(url)}.txt").write_text(f"{url}\n\n{text}\n", encoding="utf-8")
-            changed.append(url)
+            path = SNAP / "text" / f"{slug(url)}.txt"
+            if path.exists():
+                old[url] = path.read_text(encoding="utf-8")
+            new[url] = f"{url}\n\n{text}\n"
+            path.write_text(new[url], encoding="utf-8")
         state[url] = {
             "etag": r.headers.get("etag"),
             "last_modified": r.headers.get("last-modified"),
@@ -218,7 +310,14 @@ async def crawl(urls, state, client):
         }
 
     await asyncio.gather(*(one(u) for u in urls))
-    return changed, failed
+    # The raw text is always saved above; only pages that changed in meaning are flagged.
+    snapshots = {
+        u: p.read_text(encoding="utf-8")
+        for u, st in state.items()
+        if new and st.get("file") and (p := SNAP / st["file"]).exists()
+    }
+    changed = real_changes(old, new, snapshots)
+    return changed, failed, sorted(new.keys() - set(changed))
 
 
 def main():
@@ -250,13 +349,13 @@ def main():
         ) as client:
             return await crawl(urls, state, client)
 
-    changed, failed = asyncio.run(run())
+    changed, failed, noise = asyncio.run(run())
     SNAP.mkdir(exist_ok=True)
     state_path.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
     (SNAP / "changed.json").write_text(
         json.dumps({"date": dt.date.today().isoformat(), "changed": sorted(changed),
-                    "failed": failed, "total": len(urls)}, indent=1) + "\n")
-    print(f"{len(urls)} sources: {len(changed)} changed, {len(failed)} failed")
+                    "noise": noise, "failed": failed, "total": len(urls)}, indent=1) + "\n")
+    print(f"{len(urls)} sources: {len(changed)} changed, {len(noise)} only in layout, {len(failed)} failed")
     for f in failed:
         print("FAILED", f["url"], f["error"])
     # Every source failing means the crawl itself is broken: fail the job.
