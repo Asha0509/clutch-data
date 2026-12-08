@@ -10,7 +10,8 @@ Inputs (all hand-entered or extracted, every fact with a source):
     catalogue/merchants.json        [{id, names, upi_handles, mcc, category}]
     catalogue/mcc_categories.json   {"5411": "grocery", ...}
     catalogue/upi_credit_blocked.json  {"mccs": [...], "source": {...}}
-    catalogue/changes.json          [announced changes]
+    catalogue/changes.json          [announced changes the engine can price]
+    catalogue/updates.json          [bank, RBI and UPI news for the feed, each approved by a person]
 """
 
 import argparse
@@ -65,6 +66,15 @@ def sanity(cat):
             errs.append(f"{o['id']}: valid.to before valid.from")
         if merchant_ids and o["merchant"] not in merchant_ids:
             errs.append(f"{o['id']}: merchant '{o['merchant']}' not in merchants.json")
+    card_ids, change_ids = {c["id"] for c in cat["cards"]}, {c["id"] for c in cat.get("changes", [])}
+    seen = set()
+    for u in cat.get("updates", []):
+        if u["id"] in seen:
+            errs.append(f"{u['id']}: update id used twice")
+        seen.add(u["id"])
+        errs += [f"{u['id']}: unknown card '{x}'" for x in u.get("card_ids", []) if x not in card_ids]
+        if u.get("change_id") and u["change_id"] not in change_ids:
+            errs.append(f"{u['id']}: unknown change '{u['change_id']}'")
     # A card id may repeat only as dated versions whose ranges don't overlap.
     by_id = {}
     for c in cat["cards"]:
@@ -101,6 +111,7 @@ def build():
         "cards": [load(p) for p in sorted(glob.glob(str(SRC / "cards/*.json")))],
         "offers": [load(p) for p in sorted(glob.glob(str(SRC / "offers/*.json")))],
         "changes": load(SRC / "changes.json", []),
+        "updates": load(SRC / "updates.json", []),
     }
 
 
