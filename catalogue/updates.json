@@ -1,0 +1,85 @@
+[
+  {
+    "id": "icici-coral-inox-ends-2026-12",
+    "bank": "ICICI Bank",
+    "title": "ICICI Coral: INOX movie benefit ends",
+    "summary": "From 15 December 2026 the free INOX benefit on Coral, Rubyx, Expressions and some co-branded ICICI cards is discontinued.",
+    "topic": "offers",
+    "card_ids": [
+      "icici-coral"
+    ],
+    "published": "2026-12-08",
+    "effective": "2026-12-15",
+    "source": {
+      "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf",
+      "verified_at": "2026-12-08"
+    }
+  },
+  {
+    "id": "icici-replacement-fee-2026-12",
+    "bank": "ICICI Bank",
+    "title": "ICICI: replacing a lost card costs more",
+    "summary": "From 11 December 2026 a replacement credit card costs ₹300 plus GST on most ICICI cards.",
+    "topic": "fees",
+    "card_ids": [
+      "icici-amazonpay",
+      "icici-coral"
+    ],
+    "published": "2026-12-08",
+    "effective": "2026-12-11",
+    "before": "₹200 + GST",
+    "after": "₹300 + GST",
+    "source": {
+      "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf",
+      "verified_at": "2026-12-08"
+    }
+  },
+  {
+    "id": "icici-insurance-ends-2026-12",
+    "bank": "ICICI Bank",
+    "title": "ICICI: free air accident cover ends on some cards",
+    "summary": "From 15 December 2026 it is discontinued on Emeralde, Emeralde Private, Times Black, Diamant, Sapphiro and Rubyx. Parakram cards lose personal and air accident cover.",
+    "topic": "other",
+    "card_ids": [],
+    "published": "2026-12-08",
+    "effective": "2026-12-15",
+    "source": {
+      "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf",
+      "verified_at": "2026-12-08"
+    }
+  },
+  {
+    "id": "icici-priority-pass-fee-2026-12",
+    "bank": "ICICI Bank",
+    "title": "ICICI: replacing a Priority Pass is no longer free",
+    "summary": "From 11 December 2026 it costs ₹300 plus GST on 12 ICICI cards, including Sapphiro and Emeralde.",
+    "topic": "lounge",
+    "card_ids": [],
+    "published": "2026-12-08",
+    "effective": "2026-12-11",
+    "before": "Free",
+    "after": "₹300 + GST",
+    "source": {
+      "url": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf",
+      "verified_at": "2026-12-08"
+    }
+  },
+  {
+    "id": "kotak-811-min-spend-2026-12",
+    "bank": "Kotak Mahindra Bank",
+    "title": "Kotak 811: cashback is easier to get",
+    "summary": "You now need to spend ₹10,000 in a billing cycle to earn cashback on the 811 #DreamDifferent card.",
+    "topic": "rewards",
+    "card_ids": [
+      "kotak-811"
+    ],
+    "published": "2026-12-08",
+    "effective": "2026-12-01",
+    "before": "₹15,000 a cycle",
+    "after": "₹10,000 a cycle",
+    "source": {
+      "url": "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd/terms-and-conditions",
+      "verified_at": "2026-12-08"
+    }
+  }
+]
