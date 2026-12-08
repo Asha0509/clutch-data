@@ -924,7 +924,6 @@ Trade & Forex
  BXP - Online Trade Portal
 Loans & Finance 
  View all Business Loans
- Professional Loan
  Loan Against Property
  Business Loan for Women
  Working Capital Loan
@@ -935,6 +934,8 @@ Loans & Finance
  Tractor Loan
  Agri Infra Funds Scheme
  ECLGS
+ ECLGS
+ Professional Loan
  Startups
  Liquidity Management
  Startup Working Capital
@@ -1908,7 +1909,6 @@ Donate to PMNRF
 Cyber Security Awareness
 UPI-Help
 Emerging Bankers Program
-FIRST LEAP Program
 Elevate Program
 RBI Retail Direct - Investment in Government Securities
  Follow Us

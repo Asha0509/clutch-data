@@ -1,6 +1,6 @@
 https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf
 
-Updated on 26th November’26
+Updated on 07th December’26
 PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT
 CARDS
 Table of Contents
@@ -37,7 +37,7 @@ E) Termination / Revocation of Card Membership .................................
 i. Procedure for surrender / closure of card by cardholder: ............................................................................... 16
 ii. Link provided exclusively for the above on the website .................................................................................. 16
 iii. Contact details for the cardholder to initiate closure / hotlisting – email-id, dedicated telephone number for
-SMS, IVRS .......................................................................................................................................................... 16
+SMS, IVRS .......................................................................................................................................................... 17
 iv. Procedure for closure of card account if the card has not been used for more than one year ...................... 18
 v. Procedure for surrender / closure of card by bank basis Relationship value and spends ............................... 16
 F) Loss/ Theft/ Misuse of Card ............................................................................................................... 18
@@ -55,7 +55,7 @@ dated July 6, 2017 on ‘Customer Protection – Limiting Liability of Customers
 Banking Transactions’ as updated from time to time: ..................................................................................... 19 d e
 ta
 G) Grievance Redressal and Compensation Framework ..................................................................... 20 D
-i. Grievance redressal and escalation process: ................................................................................................... 20 0 2
+i. Grievance redressal and escalation process: ................................................................................................... 20 2 1
 .4
 ii. Timeline for redressal of grievances: ............................................................................................................... 20
 n
@@ -70,7 +70,7 @@ H) Disclosure ..................................................................
 I) Reward Points and Cashpoints ......................................................................................................... 21
 J) Other Important Information .............................................................................................................. 26
 Page 1 of 50 Back to Table of Content
-Updated on 26th November’26
+Updated on 07th December’26
 K) Lounge Access ................................................................................................................................... 26
 Complimentary Lounge Access Within India for BizBlack Metal Card and BizPower: ........................ 27
 L) Goods and Services Tax (GST) ......................................................................................................... 28
@@ -125,7 +125,7 @@ d
 HDFC Bank waiver on minimum e
 ta
 transaction of ₹400 & D
-0
+1
 maximum transaction .4 2
 of ₹5000. Maximum n
 o
@@ -138,7 +138,7 @@ statement cycle
 6E Rewards Indigo ₹ 1,500 NA Fuel Surcharge waiver 2.50%
 XL (****) Not Applicable
 Page 2 of 50 Back to Table of Content
-Updated on 26th November’26
+Updated on 07th December’26
 Regalia First, ₹ 1,000 ₹1 Lakh / Annum 1% fuel surcharge 3.50%
 Business Regalia waiver on minimum
 First ## transaction of ₹400 &
@@ -192,7 +192,7 @@ d
 of ₹5000. Maximum e
 ta
 waiver of ₹500 per D
-0
+1
 statement cycle 2
 .4
 1% fuel surcharge n
@@ -206,7 +206,7 @@ of ₹5000. Maximum
 waiver of ₹250 per
 statement cycle
 Page 3 of 50 Back to Table of Content
-Updated on 26th November’26
+Updated on 07th December’26
 Millennia ₹1 Lakh / Annum 1% fuel surcharge
 waiver on minimum
 transaction of ₹400 &
@@ -269,7 +269,7 @@ d
 Paytm HDFC Bank ₹60,000 within 1% fuel surcharge e
 ta
 Select Business 90 days for 1st waiver on minimum D
-0
+1
 year transaction of ₹400 & .4 2
 membership fee maximum transaction n
 o
@@ -281,7 +281,7 @@ Annum for waiver of ₹250 per
 annual fee statement cycle
 Best Price Save Max ₹75,000 / Annum
 Page 4 of 50 Back to Table of Content
-Updated on 26th November’26
+Updated on 07th December’26
 Pine Labs HDFC ₹75,000 within
 Bank Pro 90 days for 1st 1% fuel surcharge
 year waiver on minimum
@@ -340,7 +340,7 @@ renewal fee o N
 Pine Labs HDFC ₹ 499 ₹45,000 within d e
 ta
 Bank 90 days for 1st D
-0
+1
 year 2
 .4
 membership fee n
@@ -353,7 +353,7 @@ renewal fee
 Retailio HDFC Bank ₹50,000 / Annum
 Flipkart Wholesale ₹3 lakh / Annum
 Page 5 of 50 Back to Table of Content
-Updated on 26th November’26
+Updated on 07th December’26
 Tata Neu Plus HDFC ₹1 lakh / Annum
 Bank
 Shoppers Stop ₹ 299
@@ -416,7 +416,7 @@ d
 waiver of e
 waiver on minimum ta
 renewal fee D
-PhonePe HDFC ₹ 499 + transaction of ₹400 & 0
+PhonePe HDFC ₹ 499 + transaction of ₹400 & 1
 (spends 2
 Bank Uno Credit Applicable maximum transaction 3.5% .4
 exclusions given n
@@ -429,7 +429,7 @@ No waiver on
 Joining Fee.
 #FCC charges on Times Titanium to change from 2% to 3.5% (w.e.f 10th Feb’2024)
 Page 6 of 50 Back to Table of Content
-Updated on 26th November’26
+Updated on 07th December’26
 ## FCC charges changing to 3.5% w.e.f 1st August’24
 * Exclude transactions - Cash on Call, Balance Transfer, Cash Withdrawal
 ** Fuel Surcharge waiver: Fuel Surcharge Waiver will be capped at 1% of the eligible fuel
@@ -484,7 +484,7 @@ d
 carry a finance charge equal to charges on any new charges or fees, as it may deem e ta
 D
 revolving credit (Refer schedule of charges) from
-appropriate, with due intimation to the customer. 0
+appropriate, with due intimation to the customer. 1
 2
 the date of withdrawal until the date of full
 For interest rates, pre-closure, and cancellation
@@ -563,7 +563,7 @@ d
 ₹101 to ₹500 ₹100/- i. Duplicate physical statement charges: ₹10 e ta
 per duplicate physical statement D
 ₹501 to ₹1,000 ₹500/-
-0
+1
 ₹1,001 to ₹5,000 ₹600/- j. Insta Loan, Jumbo Loan, and Smart EMI: .4 2
 n
 ₹5,001 to ₹10,000 ₹750/- • Jumbo Loan Processing Fee: o
@@ -581,153 +581,157 @@ GST for all loan amount) depending on
 branches or ATMs)
 customer's eligibility/offer details.
 Page 8 of 50 Back to Table of Content
-• Smart EMI Processing Fee: Processing p. Dynamic currency conversion currency
-fees levied is upto Rs 849, (Exclusive of conversion Markup Fee: With effect from 15th
-GST for all loan amounts) depending on May 2026, a Markup fee of 1.75% will be levied
-the customer’s eligibility/offer details. on all transactions carried out in Indian Currency
-• EasyEMI Processing Fee: An EMI at an international location or at merchants which
-processing fee of upto ₹299 will be levied are located in India but registered overseas. FCY
-for customers availing EMI facility at Markup fees will be clubbed and shared as
-merchant (w.e.f 1st August’24) one single entry on the credit card statement.
-• Pre-Closure Charges: 3% of the Balance q. Add-on Card Fee: Lifetime Free
-Principal Outstanding r. Fuel Charges: 1% fee will be levied on Fuel
-k. Rent Pay Transactions: W.e.f. 1st August transaction exceeding -
-2024, 1% fee on transaction amount will be levied Rs 15,000 for consumer cards
-on rental transactions done on any applicable Rs.30,000 for business cards
-merchant for the month. Fee capped at Rs 4999 Fee will be applied on the total transacted
-per transaction. amount. Fee capped at Rs 4999 per transaction.
-l. Card Validation charges: ₹2 will be charged s. Utility Charges: 1% fee will be levied on utility
-on the Credit Card and the same shall not be spends exceeding
-reversed by the bank (All variants except Rs 50,000 per Calendar month for consumer
-MasterCard). cards Rs.75,000 per Calendar month for
-₹25 will be charged and made void at the POS business cards.
-terminal (Applicable for MasterCard variant), Fee will be applied on the total Utility spends in a
-which means that the transaction is cancelled by calendar month. Fee capped at Rs 4999 per
-the merchant before it settles through your credit month.
-card account and hence it will not appear on your t. Education Charges: • 1% fee will be levied on
-credit card statement. Education transactions done through third party
-Rs. 2 will be charged and made void at the POS applications like (but not limited to ) CRED,
-terminal for MasterCard variant from 1st January Nobroker, Cheq etc.Fee capped at Rs 4999 per
-2024 onwards. transaction
-m. Priority Pass Lounge Charges: (For • Education transactions done directly through
-Regalia / Regalia Activ / Doctor's Regalia / college / school websites or through POS
-Regalia Gold/ Tata Neu Infinity/ Business machines at their premises will not be charged.
-Regalia/ BizPower): All lounge visits within India • International Education transactions will not be
-using Priority Pass will be charged at $27 (in INR charged
-equivalent) + Taxes per person per visit. All The Card Member can use HDFC Bank
-lounge visits outside India beyond the International Credit Card to pay bills, fees, and
-complimentary cap will be charged at $27 (in INR bookings and to shop online or in stores.
-equivalent Card) - Taxes per person per visit. Sometimes, the member banks that work with 2 6
+• Smart EMI Processing Fee: Processing • ₹3,500 for metal cards.
+fees levied is upto Rs 849, (Exclusive of p. Dynamic currency conversion currency
+GST for all loan amounts) depending on conversion Markup Fee: With effect from 15th
+the customer’s eligibility/offer details. May 2026, a Markup fee of 1.75% will be levied
+• EasyEMI Processing Fee: An EMI on all transactions carried out in Indian Currency
+processing fee of upto ₹299 will be levied at an international location or at merchants which
+for customers availing EMI facility at are located in India but registered overseas. FCY
+merchant (w.e.f 1st August’24) Markup fees will be clubbed and shared as
+one single entry on the credit card statement.
+• Pre-Closure Charges: 3% of the Balance
+Principal Outstanding q. Add-on Card Fee: Lifetime Free
+k. Rent Pay Transactions: W.e.f. 1st August r. Fuel Charges: 1% fee will be levied on Fuel
+2024, 1% fee on transaction amount will be levied transaction exceeding -
+on rental transactions done on any applicable Rs 15,000 for consumer cards
+merchant for the month. Fee capped at Rs 4999 Rs.30,000 for business cards
+per transaction. Fee will be applied on the total transacted
+l. Card Validation charges: ₹2 will be charged amount. Fee capped at Rs 4999 per transaction.
+on the Credit Card and the same shall not be s. Utility Charges: 1% fee will be levied on utility
+reversed by the bank (All variants except spends exceeding
+MasterCard). Rs 50,000 per Calendar month for consumer
+₹25 will be charged and made void at the POS cards Rs.75,000 per Calendar month for
+terminal (Applicable for MasterCard variant), business cards.
+which means that the transaction is cancelled by Fee will be applied on the total Utility spends in a
+the merchant before it settles through your credit calendar month. Fee capped at Rs 4999 per
+card account and hence it will not appear on your month.
+credit card statement. t. Education Charges: • 1% fee will be levied on
+Rs. 2 will be charged and made void at the POS Education transactions done through third party
+terminal for MasterCard variant from 1st January applications like (but not limited to ) CRED,
+2024 onwards. Nobroker, Cheq etc.Fee capped at Rs 4999 per
+m. Priority Pass Lounge Charges: (For transaction
+Regalia / Regalia Activ / Doctor's Regalia / • Education transactions done directly through
+Regalia Gold/ Tata Neu Infinity/ Business college / school websites or through POS
+Regalia/ BizPower): All lounge visits within India machines at their premises will not be charged.
+using Priority Pass will be charged at $27 (in INR • International Education transactions will not be
+equivalent) + Taxes per person per visit. All charged
+lounge visits outside India beyond the The Card Member can use HDFC Bank
+complimentary cap will be charged at $27 (in INR International Credit Card to pay bills, fees, and
+6
+equivalent Card) - Taxes per person per visit. bookings and to shop online or in stores. 2
 0
-Please refer the product features of the card for these places charge a fee for using your card. 2
+Please refer the product features of the card for Sometimes, the member banks that work with
 r
+2
 e
-details on bank website. All guest/s (person This fee may be changed by member banks and b
+details on bank website. All guest/s (person these places charge a fee for using your card. b
 o
-accompanying the priority pass holder) will be added to your bill. HDFC Bank doesn't control
+accompanying the priority pass holder) will be This fee may be changed by member banks and
 tc
 O
-charged at $27 (in INR equivalent) + Taxes per these fees, so you must pay them –
+charged at $27 (in INR equivalent) + Taxes per added to your bill. HDFC Bank doesn't control –
 d
-person per visit. u. Global Value Program - Annual Membership e ta
+person per visit. these fees, so you must pay them e ta
 D
-n. V2P SmartHub Vyapar charge: Flat interest Fees of Rs. 199+GST will be charged for 0
+n. V2P SmartHub Vyapar charge: Flat interest u. Global Value Program - Annual Membership 1
 2
-of 1% + GST on the transaction amount will be customers enrolled for Global Value Program .4
+of 1% + GST on the transaction amount will be Fees of Rs. 199+GST will be charged for .4
 n
-charged on Business Cards for making Vendor (GVP). If enrolled, the membership gets auto- o
+charged on Business Cards for making Vendor customers enrolled for Global Value Program o
 is
-Payments / Utility Payments / GST via V2P renewed every year along with a fee of r e
+Payments / Utility Payments / GST via V2P (GVP). If enrolled, the membership gets auto- r e
 V
-module in SmartHub Vyapar. (Transactions via 199+GST. For more details, please visit :
-SmartHub Vyapar has been discontinued https://offers.smartbuy.hdfc.bank.in/offer_details
-effective Feb’24 on business cards). /global-value-program/29289
-o. Reissue charges (Lost, Stolen, Damaged v. Online Skill based Gaming- W.e.f. 1st July
-Card, or Network Change): 2025, 1% fee will be levied on Online Skill based
-• ₹199 for non-metal cards; gaming spends exceeding Rs 10,000 in a
-• ₹3,500 for metal cards. calendar month.Fee will be applied on the total
+module in SmartHub Vyapar. (Transactions via renewed every year along with a fee of
+SmartHub Vyapar has been discontinued 199+GST. For more details, please visit :
+effective Feb’24 on business cards). https://offers.smartbuy.hdfc.bank.in/offer_details
+o. Reissue charges (Lost, Stolen, Damaged /global-value-program/29289
+Card, or Network Change): v. Online Skill based Gaming- W.e.f. 1st July
+• ₹199 for non-metal cards (including 2025, 1% fee will be levied on Online Skill based
+virtual cards); gaming spends exceeding Rs 10,000 in a
 Page 9 of 50 Back to Table of Content
-Online skill-based gaming spends in a calendar All other variants 3.75% 45.0%
-month. Fee capped at Rs 4999 per month. Micro Enterprise Card 1.5% 18%
-w. Wallet Loading (excl PayZapp) - W.e.f. 1st (new changes w.e.f 1st August’24)
-July 2025, 1% fee will be levied on Wallet loading For cards issued against a Fixed Deposit will
-spends exceeding Rs 10,000 in a calendar carry the same revolving rate as the respective
-month. Fee will be applied on the total wallet card variant. Finance charges are payable at the
-loading spends in a calendar month Fee capped monthly percentage rate on all transactions from
-at Rs 4999 per month. the date of transaction in the event of the
-iv. Interest free (grace Period): The interest Cardmember choosing not to pay his balance in
-free credit period could range from 20 to 50 days full, and on all cash, advances taken by the
-subject to the scheme applicable on the specific Cardmember, till they are paid back. Finance
-Credit Card and the submission on the specific charges, if payable, are debited to the
-Credit Card (please refer to the Schedule of Cardmember's account till the outstanding on the
-Charges) and the submission of claims by the card is paid in full.
-merchant. However, this is not applicable if the Finance charges on cash advances are
-Previous month's balance has not been cleared applicable from the date of transaction until the
-in full or if the Cardmember has availed of cash payment is made in full.
-from ATM. For instance, the HDFC Bank When the customer carries forward any
-International Platinum Plus Card has an interest- outstanding amount or avails of Cash Advance,
-free credit period of up to 50 days. This means a finance charge calculated by average Daily
-that a customer who has a billing date of 4th of Balance Method, will apply to balances carried
-the month can spend on his Card from 5th April forward and to fresh billings.
-to 4th May, his bill will be generated on 4th May If a Cardholder avails of the revolving credit
-and his Payment Due Date will be 24th May. facility of the HDFC Bank Credit Card and hence
-Hence a purchase made on 14th April will have a chooses to pay an amount less than the total
-credit period of 41 days, while a purchase made amount due reflected in the monthly billing
-on 2nd May will have a credit period of 23 days. statement, the entire outstanding amount except
-charges would attract finance charges and all
+calendar month.Fee will be applied on the total Card, UPI RuPay Mega
+Online skill-based gaming spends in a calendar Saver Card
+month. Fee capped at Rs 4999 per month. All other variants 3.75% 45.0%
+w. Wallet Loading (excl PayZapp) - W.e.f. 1st Micro Enterprise Card 1.5% 18%
+July 2025, 1% fee will be levied on Wallet loading (new changes w.e.f 1st August’24)
+spends exceeding Rs 10,000 in a calendar For cards issued against a Fixed Deposit will
+month. Fee will be applied on the total wallet carry the same revolving rate as the respective
+loading spends in a calendar month Fee capped card variant. Finance charges are payable at the
+at Rs 4999 per month. monthly percentage rate on all transactions from
+iv. Interest free (grace Period): The interest the date of transaction in the event of the
+free credit period could range from 20 to 50 days Cardmember choosing not to pay his balance in
+subject to the scheme applicable on the specific full, and on all cash, advances taken by the
+Credit Card and the submission on the specific Cardmember, till they are paid back. Finance
+Credit Card (please refer to the Schedule of charges, if payable, are debited to the
+Charges) and the submission of claims by the Cardmember's account till the outstanding on the
+merchant. However, this is not applicable if the card is paid in full.
+Previous month's balance has not been cleared Finance charges on cash advances are
+in full or if the Cardmember has availed of cash applicable from the date of transaction until the
+from ATM. For instance, the HDFC Bank payment is made in full.
+International Platinum Plus Card has an interest- When the customer carries forward any
+free credit period of up to 50 days. This means outstanding amount or avails of Cash Advance,
+that a customer who has a billing date of 4th of a finance charge calculated by average Daily
+the month can spend on his Card from 5th April Balance Method, will apply to balances carried
+to 4th May, his bill will be generated on 4th May forward and to fresh billings.
+and his Payment Due Date will be 24th May. If a Cardholder avails of the revolving credit
+Hence a purchase made on 14th April will have a facility of the HDFC Bank Credit Card and hence
+credit period of 41 days, while a purchase made chooses to pay an amount less than the total
+on 2nd May will have a credit period of 23 days. amount due reflected in the monthly billing
+statement, the entire outstanding amount except
 This period will be free of interest only if all
-new transactions will also attract finance charges
+charges would attract finance charges and all
 previous dues are paid in full and there is no
-till such time as the previous outstanding
+new transactions will also attract finance charges
 unpaid balance carried over from previous
-amounts are repaid in full.
+till such time as the previous outstanding
 months.
-If a credit card moves to invalidation/written off
+amounts are repaid in full.
 Interest Free Credit Period for BizBlack Metal
-status due to non-payment, applicable finance
+If a credit card moves to invalidation/written off
 Card, BizPower, BizGrow, BizFirst, GIGA
-charges will be levied till the receipt of complete
+status due to non-payment, applicable finance
 Micro Enterprise Card:
-payment towards the card outstanding.
+charges will be levied till the receipt of complete
 Interest free credit period ranges from 25 to 55
 days. For instance, if billing date is 4th,
-vi. Overdue interest charges: Late Payment
-customer can spend on his Card from 5th Apr to Charges (excluding Infinia, Infinia -Metal Edition) 2 6
+payment towards the card outstanding.
+2 6
 0
-4th May, bill will be generated on 4th May and 2
-will be applicable if Minimum Amount Due is not
-r
+customer can spend on his Card from 5th Apr to 2
+vi. Overdue interest charges: Late Payment r
 e
-Payment Due Date will be 28th May. Hence a Paid by the payment due date, Clear funds need b o
-purchase made on 5th April will have a credit
+4th May, bill will be generated on 4th May and b
+Charges (excluding Infinia, Infinia -Metal Edition) o
+Payment Due Date will be 28th May. Hence a
 tc
-to be credited to HDFC Bank Card account on or O
-period of 54 days, while a purchase made on –
-before the payment due date, to avoid Late
+will be applicable if Minimum Amount Due is not O
+purchase made on 5th April will have a credit –
+Paid by the payment due date, Clear funds need
 d
-2nd May will have a credit period of 27 days e
-Payment charges. Refer section ‘Schedule of ta
+period of 54 days, while a purchase made on e
+to be credited to HDFC Bank Card account on or ta
 D
-v. Finance charges for both revolving credit
-Charges’ for details. 0
-and cash advances:
-Over Limit charges (excluding Infinia, Infinia -
-.4 2
-n
-Charges Metal Edition, PhonePe HDFC Bank Ultimo o
+2nd May will have a credit period of 27 days
+before the payment due date, to avoid Late 1
+v. Finance charges for both revolving credit Payment charges. Refer section ‘Schedule of .4 2
+and cash advances: n
+Charges’ for details. o
 is
-Variant (excluding GST) Credit Card/ PhonePe HDFC Bank Uno Credit r e
+Charges Over Limit charges (excluding Infinia, Infinia - r e
 V
-Monthly Annually Card) limit applicable on total outstanding
-Infinia, Infinia (Metal exceeding the Credit limit at the rate of 2.5% of
-Edition), Diners Black the overlimit amount subject to minimum of ₹550
-Metal Edition, Diners basis explicit consent. In case the Cardholder
+Variant (excluding GST) Metal Edition, PhonePe HDFC Bank Ultimo
+Monthly Annually Credit Card/ PhonePe HDFC Bank Uno Credit
+Infinia, Infinia (Metal Card) limit applicable on total outstanding
+Edition), Diners Black exceeding the Credit limit at the rate of 2.5% of
 1.99% 23.88%
-Black, BizBlack Metal proposes to avail any limit over and above the
-Card, UPI RuPay Mega sanctioned Credit Limit, the Cardholder shall, in
-Saver Card the form and manner as may be stipulated by the
+Metal Edition, Diners the overlimit amount subject to minimum of ₹550
+Black, BizBlack Metal basis explicit consent. In case the Cardholder
+proposes to avail any limit over and above the
 Page 10 of 50 Back to
 Table of Content
+sanctioned Credit Limit, the Cardholder shall, in b. Late Payment Charges = ₹900 (excluding
+the form and manner as may be stipulated by the Infinia)
 Bank, explicit consent for such additional limit c. GST@ 18% of interest and late payment
 (Over Limit) as may be approved by the Bank in charges = ₹314.23
 its sole discretion. Upon grant of such explicit d. Total principal outstanding amount = ₹4,000
@@ -779,35 +783,36 @@ payable by you.
 Interest calculated = (outstanding amount*
 35 days) = ₹647.26
 3.75% per month (i.e., 45% per annum) * No of
-Interest on ₹8,000 @ 3.75% per month (i.e., 45%
-days) / 365. Therefore,
-per annum) from 15 May to 18 May (i.e. for 4
-a. Interest on ₹15,000 @ 3.75% per month (i.e., days) = ₹39.45 6
+Interest on ₹8,000 @ 3.75% per month (i.e., 45% 6
 2
-45% per annum) from 10 Apr to 11 May (i.e. for 0
-Interest on ₹5,000 @ 3.75% per month (i.e., 45% 2
-32 days) = ₹591.75 r e
-per annum) from 15 Apr to 18 May (i.e. for 35 b
+days) / 365. Therefore, 0
+per annum) from 15 May to 18 May (i.e. for 4 2
+a. Interest on ₹15,000 @ 3.75% per month (i.e., r e
+days) = ₹39.45 b
 o
-Interest on ₹13,000 @ 3.75% per month (i.e., days) = ₹209.59 tc
+45% per annum) from 10 Apr to 11 May (i.e. for Interest on ₹5,000 @ 3.75% per month (i.e., 45% tc
 O
-45% per annum) from 12 May to 14 May (i.e. for
-Interest on ₹1,000 @ 3.75% per month (i.e., 45% –
-3 days) = ₹48.08 d
-per annum) from 17 May to 18 May (i.e. for 2 e
+32 days) = ₹591.75
+per annum) from 15 Apr to 18 May (i.e. for 35 –
+Interest on ₹13,000 @ 3.75% per month (i.e., d
+days) = ₹209.59 e
 ta
-Interest on ₹5,000 @ 3.75% per month (i.e., 45% days) = ₹2.47 D
-per annum) from 15 Apr to 14 May (i.e. for 30 Total interest = ₹898.77 0 2
+45% per annum) from 12 May to 14 May (i.e. for Interest on ₹1,000 @ 3.75% per month (i.e., 45% D
+3 days) = ₹48.08 per annum) from 17 May to 18 May (i.e. for 2 2 1
 .4
-days) = ₹184.93
-f. Late Payment Charges = ₹900 (excluding n
+Interest on ₹5,000 @ 3.75% per month (i.e., 45%
+days) = ₹2.47 n
 o
-Interest on ₹3,000 @ 3.75% per month (i.e., 45%
-Infinia)
+per annum) from 15 Apr to 14 May (i.e. for 30
+Total interest = ₹898.77
 is
 r
 e
-per annum) from 15 May to 18 May (i.e. for 4 V
+days) = ₹184.93 V
+f. Late Payment Charges = ₹900 (excluding
+Interest on ₹3,000 @ 3.75% per month (i.e., 45%
+Infinia)
+per annum) from 15 May to 18 May (i.e. for 4
 g. GST@ 18% of interest and late payment
 days) = ₹14.79
 charges = ₹323.78
@@ -818,29 +823,28 @@ month (i.e., 45% per annum) from 14 May to 18
 May (i.e. for 5 days) = ₹6.16
 outstanding from last month's billing period)
 Total interest = ₹845.75
-Hence Total Amount Due = (e) + (f) +(g) + (h) =
-b. Late Payment Charges = ₹900 (excluding
-₹16,122.55
-Infinia)
 Page 11 of 50 Back to
 Table of Content
+Hence Total Amount Due = (e) + (f) +(g) + (h) = Minimum Amount
+17,835.22
+₹16,122.55 Due
 Please note that the Finance Charges and other In case customer has exceeded assigned credit
 charges are subject to change at the discretion of limit – *Over-limit (OVL) and If OVL amount is
 HDFC Bank. higher than the Computed MAD, then MAD =
 For a list of charges that may be levied at OVL. Please refer to Illustration 3.
-specific instances, please refer to the Schedule Jun'25 ONWARDS
+specific instances, please refer to the Schedule
+Jun'25 ONWARDS
 of Charges available at the end of this
 Illustration 3 (fig. in ₹)
 document.
 Credit Limit 40,000
 Minimum Amount Due (MAD), (WEF June’25)
-Statemented
-If 5% of (Finance Charge + Retail Spends +
-Header Amount
-Cash Advance) is higher than the Finance
+If 5% of (Finance Charge + Retail Spends + Statemented
+Cash Advance) is higher than the Finance Header Amount
 Charge, then: Retail/Cash Outstanding
 MAD = Total GST + EMI amount + 100% of A balance 42,893.00
-Fees/Charges + 5% of (Finance Charge + B Finance Charge 1,448.06
+Fees/Charges + 5% of (Finance Charge +
+B Finance Charge 1,448.06
 Retail Spends + Cash Advance) + Over-limit
 C Fees & Charges 1,100.00
 Amount* (if any). Please refer to Illustration 1
@@ -848,13 +852,13 @@ Total GST in the
 If 5% of (Finance Charge + Retail Spends +
 D statement 458.65
 Cash Advance) is less than the Finance
-Total Amount Due 45,899.71
-Charge, then:
-OVL Amount 5899.71
-MAD = Total GST + EMI amount + 100% of
+Charge, then: Total Amount Due 45,899.71
+MAD = Total GST + EMI amount + 100% of OVL Amount 5899.71
 Fees/Charges + 100% of Finance Charges +
-5% of (Retail Spends + Cash Advance) + Minimum Amount Due Calculation
-Overlimit Amount* (if any). Please refer to Retail / Cash
+5% of (Retail Spends + Cash Advance) +
+Minimum Amount Due Calculation
+Overlimit Amount* (if any). Please refer to
+Retail / Cash
 Illustration 2. A 5%
 Outstanding Balance 2220.00
 Jun'25 ONWARDS
@@ -874,45 +878,48 @@ B Finance Charges 8,390.96
 C Fees and Charges 1689.35
 MAD of ₹3778.65; MAD = OVL (₹5899.71)
 D GST amount (18%) 1,814.46
-TOTAL AMOUNT The below illustration is prepared on the
+TOTAL AMOUNT
+The below illustration is prepared on the
 1,30,586.77
-DUE assumption that the customer has not made the
-payment on time nor cleared the Total Amount
-Assuming cardholder doesn’t make any spend
-Due (TAD). 6
-transaction during the statement period, 2
+DUE 6
+assumption that the customer has not made the 2
 0
-For more details, refer welcome kit or FAQs and 2
-Minimum Amount Due (MAD) will be calculated
+Assuming cardholder doesn’t make any spend
+payment on time nor cleared the Total Amount
 r
-as given below: Terms & Conditions section mentioned on HDFC e b
-o
-Bank website www.hdfc.bank.in. The following tc
-O
-5% (Finance Charge+ Retail Spends +Cash
-illustration will indicate the method of calculating –
-advance) 5% =6360(rounded up). Since 6360 is d
-LPC: e
-lower than finance charge of 8390.96, The LPC Illustration
-ta
-D
-following calculation would apply A Statement Date 1st May 22 0 2
-.4
-Minimum Amount Due Calculation n
-o
-Retail / Cash B Statement Due 25,000.00 is r
-A 5% e V
+2
+e
+Due (TAD). b
+transaction during the statement period, o
+tc
+Minimum Amount Due (MAD) will be calculated For more details, refer welcome kit or FAQs and O
+–
+as given below: Terms & Conditions section mentioned on HDFC d
+e
+Bank website www.hdfc.bank.in. The following ta
+5% (Finance Charge+ Retail Spends +Cash D
+illustration will indicate the method of calculating 1
+advance) 5% =6360(rounded up). Since 6360 is 2
+LPC: .4
+lower than finance charge of 8390.96, The n
+LPC Illustration o
+following calculation would apply is
+A Statement Date 1st May 22 r e
+V
+Minimum Amount Due Calculation
+Retail / Cash
+B Statement Due 25,000.00
+A 5%
 Outstanding Balance 14331.41 C MAD 1,250.00
 B Finance Charges 100% Payment Due Date 20th May 22
 D
 C Fees and Charges 1689.35 100%
 E Grace Date 23rd May 22
 D GST amount (18%) 1814.46 100%
-Minimum Amount F Unbilled usage - 1st May 5,000.00
-17,835.22
-Due to 23rd May 22
 Page 12 of 50 Back to
 Table of Content
+F Unbilled usage - 1st May 5,000.00 generation is provided as a part of the monthly
+to 23rd May 22 statement. HDFC Bank will review the
 G Total Outstanding as of 30,000.00 Cardmember account periodically and may
 23rd May 22(A+E) decrease the Cardmember's credit limit basis
 H Payment Received - MAD 25th May 22 their internal criteria. In such an instance, the
@@ -956,139 +963,148 @@ Outstanding Balance email(customerservices.cards@hdfc.bank.in) or
 Charges (Excl. GST)
 by sending a physical letter as updated in MITC.
 Less than equal to ₹100 Nil
-To receive a physical copy of credit
 ₹101 to ₹500 ₹100/-
-card application and MITC, cardholders can write
-₹501 to ₹1,000 ₹500/-
-an email or contact our Phonebanking. The copy
+To receive a physical copy of credit
 6
-₹1,001 to ₹5,000 ₹600/- 2
-of the application and MITC shall be dispatched 0
 2
-₹5,001 to ₹10,000 ₹750/- to the cardholder within 7-10 days to the mailing r e
-b
-₹10,001 to ₹25,000 ₹900/- address as registered with the Bank. o tc
-₹25,001 to ₹50,000 ₹1100/- O
-*Please refrain from making payments through –
-More than ₹50,000 ₹1300/- modes other than those authorised by the bank. d e
+card application and MITC, cardholders can write 0
+₹501 to ₹1,000 ₹500/-
+an email or contact our Phonebanking. The copy r e
+2
+₹1,001 to ₹5,000 ₹600/- b
+of the application and MITC shall be dispatched o tc
+₹5,001 to ₹10,000 ₹750/- O
+to the cardholder within 7-10 days to the mailing
+–
+₹10,001 to ₹25,000 ₹900/- address as registered with the Bank. d
+e
+₹25,001 to ₹50,000 ₹1100/-
 ta
-D
-B) Drawal Limits The transaction date on the card statement may
-0
-i. Credit limit: HDFC Bank at its sole discretion be different from the actual transaction time/date .4 2
-will determine the Cardmember's credit limit and due to the dependence on the merchant to n o
+*Please refrain from making payments through D
+More than ₹50,000 ₹1300/- modes other than those authorised by the bank. 2 1
+.4
+B) Drawal Limits The transaction date on the card statement may n o
 is
-cash withdrawal limit. (Add-on Cardmembers process the same. r e
+i. Credit limit: HDFC Bank at its sole discretion be different from the actual transaction time/date r e
 V
+will determine the Cardmember's credit limit and due to the dependence on the merchant to
+cash withdrawal limit. (Add-on Cardmembers process the same.
 share the same limit as the primary cardholders). Minimum amount payable: If Finance
 ii. Available credit limit: These limits are charges > ( 5% of Retail Spends + 5% of
 communicated to the Card member at the time of finance charges) then MAD = Total GST + EMI
 card delivery and in the monthly statements. The amount + 100% of Fees/Charges + 100% of
 available credit limit at the time of the statement Finance Charges + 5% of [Retail Spends +
-generation is provided as a part of the monthly Cash Advance (if any) ] + Overlimit Amount (if
-statement. HDFC Bank will review the any) and rounded to the next higher 10th digit.
 Page 13 of 50 Back to
 Table of Content
-If Finance charges < (5% of Retail Spends + 5% a) Pay Zapp- Make quick Credit Card bill
-of Retail finance charges) then MAD = Total GST payments with PayZapp. Download the app now
-+ EMI amount + 100% of Fees/Charges + 5% of and enjoy seamless payments with a single
-[Finance Charge (if any) + Retail Spends and swipe.
-Cash Advance (if any)] + Overlimit Amount (if b) Mobile Banking- Login to the Mobile Banking
-any) and rounded to the next higher 10th digit. App, enter your credentials, choose your card,
-However, and confirm to complete your payment.
-c) NetBanking & ATM: In case the Cardmember
+Cash Advance (if any) ] + Overlimit Amount (if i. Method of payment: Payments towards the
+any) and rounded to the next higher 10th digit. card account may be made in any of the following
+If Finance charges < (5% of Retail Spends + 5% ways:
+of Retail finance charges) then MAD = Total GST a) Pay Zapp- Make quick Credit Card bill
++ EMI amount + 100% of Fees/Charges + 5% of payments with PayZapp. Download the app now
+[Finance Charge (if any) + Retail Spends and and enjoy seamless payments with a single
+Cash Advance (if any)] + Overlimit Amount (if swipe.
+any) and rounded to the next higher 10th digit. b) Mobile Banking- Login to the Mobile Banking
+However, App, enter your credentials, choose your card,
+and confirm to complete your payment.
 • In cases where MAD value is calculated as per
-has an HDFC Bank account, they can make the
-the aforementioned details falls below or equal
-Payment through NetBanking & ATMs.
-to Rs 200, the MAD value will be charged as
-Rs 200/- d) Standing Instruction on HDFC account
-(Auto Debit): In case the Cardmember has an
-• Where statement value of Total Amount Due
-HDFC Bank account, they can opt for a Standing
-(TAD) is Rs 200 and lower, MAD will be equal
+the aforementioned details falls below or equal c) NetBanking & ATM: In case the Cardmember
+to Rs 200, the MAD value will be charged as has an HDFC Bank account, they can make the
+Rs 200/- Payment through NetBanking & ATMs.
+• Where statement value of Total Amount Due d) Standing Instruction on HDFC account
+(TAD) is Rs 200 and lower, MAD will be equal (Auto Debit): In case the Cardmember has an
+to TAD. HDFC Bank account, they can opt for a Standing
 Instruction facility, where funds can be
-to TAD.
-automatically transferred from the Cardmember's
 Retail Balance means all purchases of goods or
-HDFC Bank account to the Cardmember's card
+automatically transferred from the Cardmember's
 services through store or online from the Credit
-account on the Payment due date. The Automatic
+HDFC Bank account to the Cardmember's card
 Card, excluding all Cash Advances, Balance
-debit will be processed on the registered account
+account on the Payment due date. The Automatic
 Transfers, Instalment Payment Plans, other
-nominated by the Cardmember on the Payment
+debit will be processed on the registered account
 credit plans, fees, and charges.
-Due Date and will be credited to the Card
+nominated by the Cardmember on the Payment
 HDFC Bank Credit Cards offer the Card-member
-Account.
+Due Date and will be credited to the Card
 the facility of revolving credit. The Cardmember
-In the event of non-realization of the complete
+Account.
 may choose to pay only the Minimum Amount
-standing instruction (SI) amount, which is set by
+In the event of non-realization of the complete
 Due printed on the statement. The balance
-the Cardmember, SI return charges shall be
+standing instruction (SI) amount, which is set by
 outstanding can be carried forward to
-levied to the Cardmember on the net payable
+the Cardmember, SI return charges shall be
 subsequent statements. The Cardmember can
-amount post payment attempts. The cardholder
+levied to the Cardmember on the net payable
 also choose to pay the Total Amount Due or any
-acknowledges and agrees that recovery of
+amount post payment attempts. The cardholder
 part of the amount above the Minimum Amount
-Minimum Amount Due (MAD) post failure to
+acknowledges and agrees that recovery of
 Due.
-recover Total Amount Due (TAD) shall lead to
+Minimum Amount Due (MAD) post failure to
 Such payment should be made before the
-levy of the autopay return charges on the net
+recover Total Amount Due (TAD) shall lead to
 Payment Due Date. Clear funds need to be
-payable amount remaining due and outstanding
+levy of the autopay return charges on the net
 credited to HDFC Bank Card account on or
-on the payment due date.
+payable amount remaining due and outstanding
 before payment due date to avoid Late Payment
-Charges. Cardmembers are advised to drop local Examples:
-cheques well in advance of the Payment due Scenario 1: Cardmember opts for SI facility on
-date to ensure payment reflects on the card Total Amount Due (TAD) and the SI amount is
-account within the Payment due date. Any unpaid ₹10,000 and system recovers only ₹500
-Minimum Amount Due of the previous statements (Minimum Amount Due) due to insufficient funds 2 6
+on the payment due date.
+Charges. Cardmembers are advised to drop local
+cheques well in advance of the Payment due Examples:
+6
+date to ensure payment reflects on the card Scenario 1: Cardmember opts for SI facility on 2
 0
-will be added to the Cardmember's current in the nominated account, payment return fee will
+account within the Payment due date. Any unpaid Total Amount Due (TAD) and the SI amount is
 r
 2
 e
-Minimum Amount Due in addition to the be levied on the net payable amount i.e., ₹10,000 b
-o
-outstanding exceeding the Cardmember's Credit - ₹500 = ₹9,500. Similarly, if the system is able to
+Minimum Amount Due of the previous statements ₹10,000 and system recovers only ₹500 b o
+will be added to the Cardmember's current (Minimum Amount Due) due to insufficient funds
 tc
 O
-Limit. recover only partial amount for example, ₹200
+Minimum Amount Due in addition to the in the nominated account, payment return fee will
 d
 –
-Payments made towards the card outstanding which is less than Minimum Amount Due (MAD) e ta
+e
+outstanding exceeding the Cardmember's Credit be levied on the net payable amount i.e., ₹10,000 ta
 D
-are acknowledged in subsequent statements. payment return fee will be levied on the net
-0
-Payments received against the Cardmember's payable amount i.e., ₹10,000 - ₹200 = ₹9,800 .4 2
+Limit. - ₹500 = ₹9,500. Similarly, if the system is able to 1
+2
+Payments made towards the card outstanding recover only partial amount for example, ₹200 .4
 n
-card outstanding will be adjusted against all Pre- Scenario 2: Cardmember opts for SI facility on o
+are acknowledged in subsequent statements. which is less than Minimum Amount Due (MAD) o
 is
-closure of loans (Loan Principle outstanding / Total Amount Due (TAD) and the SI amount is r e
+Payments received against the Cardmember's payment return fee will be levied on the net r e
 V
-Pre-closure Charges + GST), GST, Fees & ₹10,000. If partial payment is received for
-Charges (Other than Finance Charges), Finance example, ₹200 prior to the payment due date and
-Charges, EMI, Cash Advances and Retail subsequently standing instruction facility fails,
-Purchases in that order. payment return fee will be levied on the net
-i. Method of payment: Payments towards the payable amount i.e., ₹10,000 - ₹200 = ₹9,800
-card account may be made in any of the following e) NEFT / RTGS / IMPS: Customer can also
-ways: make payment through NEFT / RTGS fund
+card outstanding will be adjusted against all Pre- payable amount i.e., ₹10,000 - ₹200 = ₹9,800
+closure of loans (Loan Principle outstanding /
+Scenario 2: Cardmember opts for SI facility on
+Pre-closure Charges + GST), GST, Fees &
+Total Amount Due (TAD) and the SI amount is
+Charges (Other than Finance Charges), Finance
+₹10,000. If partial payment is received for
+Charges, EMI, Cash Advances and Retail
+example, ₹200 prior to the payment due date and
+Purchases in that order.
+subsequently standing instruction facility fails,
 Page 14 of 50 Back to
 Table of Content
+payment return fee will be levied on the net contact HDFC Bank Credit Cards for making any
+payable amount i.e., ₹10,000 - ₹200 = ₹9,800 enquiries or for any grievance redressal through:
+e) NEFT / RTGS / IMPS: Customer can also • Call centres: 1800 1600 / 1800 2600 within
+make payment through NEFT / RTGS fund India / +91 22 6160 6160 from outside India
 transfer mode from other bank account (use • Infinia / Infinia (Metal Edition) / Diners Black
 IFSC code HDFC0000128) or use the VISA Metal Edition/ Diners Black customers:
 Money transfer facility / IMPS. Please visit https://www.hdfc.bank.in/credit-
-f) Bill Desk: In case the Cardmember does not cards for 24 hours dedicated customer care
-have an HDFC Bank account, cardmember can number
-make the Payment through Bill Desk facility using • BizBlack Metal Card Customers:
-other bank account. Call Centre - 1800 1600 / 1800 2600
+cards for 24 hours dedicated customer care
+f) Bill Desk: In case the Cardmember does not
+number
+have an HDFC Bank account, cardmember can
+• BizBlack Metal Card Customers:
+make the Payment through Bill Desk facility using
+Call Centre - 1800 1600 / 1800 2600
+other bank account.
 Concierge - 1800 118 887
 g) Cheque / Demand Draft: By dropping the
 • Marriott Bonvoy HDFC Bank Customers:
@@ -1113,7 +1129,8 @@ Friday.
 h) Cash Payment: Through Cash Payments at
 SECTION II: OTHER MITC
 the bank branches.
-i) Visa Money Transfer only for Visa Card holders D) Default and Circumstances
+D) Default and Circumstances
+i) Visa Money Transfer only for Visa Card holders
 i. Procedure including notice period for
 ii. Billing disputes resolution: All the Contents
 reporting a cardholder as defaulter: Grace
@@ -1138,51 +1155,47 @@ account as 'past due' to credit information
 reinstated in a subsequent statement along with
 companies (CICs) and levy late payment charges
 the associated charges. Upon receipt of dispute
-when a credit card account remains 'past due' for
-from customers, within a maximum period of
-more than 3 days. The number of 'days past due'
-Thirty days, Bank would provide necessary
-and late payment charges shall, however, be
-documents, wherever applicable as received
-computed from the payment due date mentioned
-from the Member Bank, subject to operating
-in the credit card statement. 6
-guidelines laid down by the respective franchisee 2
-0
-In the event of default, the Cardmember will be 2
-like Visa / Master Card / Diners Club / Rupay, etc.
-r
-GST levied will not be reversed on any dispute sent reminders from time to time for settlement of e b o
-any outstanding on the card account, by post, tc
-on Fee & Charges / interest. O
-fax, telephone, e-mail, SMS messaging and/ or –
-iii. Complete postal address of card-issuer: engaging third parties to remind, follow up and d e
-ta
-HDFC Bank Cards Division, PO Box No 8654, collect dues. Any third party so appointed, shall D
-0
-Door No 94 SP, Estate Bus Stand, Wavin Main adhere fully to the code of conduct on debt 2
+when a credit card account remains 'past due' for 6
+2
+from customers, within a maximum period of 0
+more than 3 days. The number of 'days past due' 2
+Thirty days, Bank would provide necessary r
+and late payment charges shall, however, be e b
+documents, wherever applicable as received o
+computed from the payment due date mentioned tc
+from the Member Bank, subject to operating O
+in the credit card statement. –
+guidelines laid down by the respective franchisee d
+In the event of default, the Cardmember will be e
+like Visa / Master Card / Diners Club / Rupay, etc. ta
+sent reminders from time to time for settlement of D
+GST levied will not be reversed on any dispute 1
+any outstanding on the card account, by post, 2
+on Fee & Charges / interest.
 .4
-Road, Mogappair West, Chennai 600058. collection. n
+fax, telephone, e-mail, SMS messaging and/ or n
 o
-In case the cardholder fails to make payment of
+iii. Complete postal address of card-issuer: engaging third parties to remind, follow up and
 is
-iv. Toll free number, email-id, and dedicated r e
-either the Minimum Amount Due or the total V
+r
+e
+HDFC Bank Cards Division, PO Box No 8654, collect dues. Any third party so appointed, shall V
+Door No 94 SP, Estate Bus Stand, Wavin Main adhere fully to the code of conduct on debt
+Road, Mogappair West, Chennai 600058. collection.
+In case the cardholder fails to make payment of
+iv. Toll free number, email-id, and dedicated
+either the Minimum Amount Due or the total
 telephone number for SMS for customer care
 amount due, under each monthly billing
 services, contact details of Grievance
 statement, the bank shall place a temporary
 Redressal Official: The Cardmember can
-block to prevent further usage on the card and
-contact HDFC Bank Credit Cards for making any
-notify the customer of such non-payment and its
-enquiries or for any grievance redressal through:
-intention to report the cardholder as defaulter to
-• Call centres: 1800 1600 / 1800 2600 within
-the Credit Information Companies (CIC) in case
-India / +91 22 6160 6160 from outside India
 Page 15 of 50 Back to
 Table of Content
+block to prevent further usage on the card and card issued to the Cardmember as well as any
+notify the customer of such non-payment and its Add-on Cardmembers. The card would also be
+intention to report the cardholder as defaulter to liable to be suspended on instructions from any
+the Credit Information Companies (CIC) in case Government or Regulatory body. On cancellation
 the cardholder fails to pay the Minimum Amount or suspension of the card, all amounts
 Due or the total amount due within 7 (seven) outstanding on the card account shall be deemed
 days. In addition to the payment default in credit to have become due immediately.
@@ -1238,52 +1251,49 @@ the merchant’s official website.
 failure to do so , I/We will be liable for action
 iii. Recovery procedure in case of default
 under the Foreign exchange management act
-In case of default, upon a demand made by the
-1999 or its statutory modifications or re-
-bank, if the balance amount due on the card is
-enhancement thereof.
-not repaid within the prescribed time; bank shall
-ii. Link provided exclusively for the above on
-have a right of lien and set-off without notice on
-all monies belonging to the Cardmember and/or the website 2 6
+In case of default, upon a demand made by the 1999 or its statutory modifications or re- 2 6
 0
-Add- on Cardmember held in any account or in In case any customer wishes to close / surrender 2
-r
-custody of the bank. During settlement of the card – the customer may place the request e b
+bank, if the balance amount due on the card is 2
+enhancement thereof. r
+e
+not repaid within the prescribed time; bank shall b
 o
-redemption, in case available Reward Points through below channels. tc
+have a right of lien and set-off without notice on
+ii. Link provided exclusively for the above on tc
 O
-balance is lesser than Points required for the –
-Channels Path / Contact details
+all monies belonging to the Cardmember and/or
+the website
+–
 d
-transaction, the bank reserves rights to debit the e
-www.hdfc.bank.in > Log in >
+Add- on Cardmember held in any account or in In case any customer wishes to close / surrender e
 ta
-D
+custody of the bank. During settlement of the card – the customer may place the request D
+1
+redemption, in case available Reward Points through below channels. .4 2
+balance is lesser than Points required for the n
+Channels Path / Contact details o
+is
+transaction, the bank reserves rights to debit the r
+www.hdfc.bank.in > Log in > e V
 differential amount on the Customers
-Credit Cards > Card Control > 0
+Credit Cards > Card Control >
 Card/Account. MyCards
 Services > Other Action > Card
-.4 2
-n
-iv. Recovery of dues in case of death / Closure o is
-r
-permanent in capacitance of cardholder e
-Branch Simply visit branch and speak V
+iv. Recovery of dues in case of death / Closure
+permanent in capacitance of cardholder
+Branch Simply visit branch and speak
 The death or incapacity of Cardmember including
 Banking to our staff
 insolvency, dissolution, bankruptcy or winding
 up, shall automatically result in cancellation of the
-iii. Contact details for the cardholder to
-card issued to the Cardmember as well as any
-initiate closure / hotlisting – email-id,
-Add-on Cardmembers. The card would also be
-dedicated telephone number for SMS, IVRS
-liable to be suspended on instructions from any
-Government or Regulatory body. On cancellation Path / Contact details
 Page 16 of 50 Back to
 Table of Content
-Channels Bank reasonably believes it necessary for the
+iii. Contact details for the cardholder to bonafideness of the card transaction. Failure on
+initiate closure / hotlisting – email-id, the part of the Bank to establish contact with the
+dedicated telephone number for SMS, IVRS customer, the Bank may restrict/terminate the
+use of the Card without any further notice, if the
+Path / Contact details Bank reasonably believes it necessary for the
+Channels
 sake of the Cardholder and for security reasons
 Phone 1800 1600 / 1800 2600
 HDFC Bank can suspend the facility on the Credit
@@ -1299,8 +1309,10 @@ the card from immediate effect as the same will Terms and Conditions and applica
 be blocked. the Bank, Bank shall have a right to run periodic
 Closed Credit Card(s) cannot be re-instated. checks on the Credit Card usage to identify
 Any transactions incurred by the whether there is excessive utilization of credit
-Cardmember prior to the closure / hotlisting of limit beyond the sanctioned limit in one statement
-card and which is presented / claimed at a later cycle, unusual or excessive utilization at few
+limit beyond the sanctioned limit in one statement
+Cardmember prior to the closure / hotlisting of
+cycle, unusual or excessive utilization at few
+card and which is presented / claimed at a later
 select merchants, possible collusion with
 point by the merchant shall be billed to the
 merchant and/or usage towards non-personal/
@@ -1312,10 +1324,8 @@ for effecting necessary payments towards such
 accumulation of undue reward points/ cash back
 transactions. The new card number generated
 / other benefits amongst others. Based on the
-will be reissued / sent only upon request from
-usage patterns, if any of these is suspected by
-the Cardmember. Loan(s) once cancelled/pre-
-the Bank, Bank may take restrictive action on the
+will be reissued / sent only upon request from usage patterns, if any of these is suspected by
+the Cardmember. Loan(s) once cancelled/pre- the Bank, Bank may take restrictive action on the
 closed cannot be re-instated. Credit Card. Such action can be with immediate
 effect and may include but not be limited to
 The Bank will accept credit/ payments in the
@@ -1332,56 +1342,54 @@ incurred prior to the closure of the existing card.
 attached features/ benefits as may be deemed fit
 Bank shall report these outstanding payments on
 by the Bank. Bank's decision in this regard shall
-closed credit card (if any) of the Card
-be final and binding on the customers.
-member to CICs, if unpaid during the subsequent
-Further to this, in the event of any anomaly
-months.
-noticed at Merchant’s end, the Bank has every
-If a credit card has not been activated or used
-right to block the terminal and disallow further
-within 30 (thirty) days of card open date., the 6
-2
-transactions. 0
-Bank shall intimate the cardholder about non- 2
-In such a situation, the Cardmember must r e
-usage or non-activation of the card and request b
-the cardholder to activate or start using the card (subject to any default or other notice required by o tc
+closed credit card (if any) of the Card 6
+be final and binding on the customers. 2
+0
+member to CICs, if unpaid during the subsequent 2
+Further to this, in the event of any anomaly r
+e
+months. b
+noticed at Merchant’s end, the Bank has every o
+If a credit card has not been activated or used right to block the terminal and disallow further
+tc
 O
+within 30 (thirty) days of card open date., the –
+transactions. d
+Bank shall intimate the cardholder about non-
+In such a situation, the Cardmember must
+e ta
+D
+usage or non-activation of the card and request
+(subject to any default or other notice required by 1
+2
+the cardholder to activate or start using the card .4
 within 7 (seven) days from the date of such
 law) immediately pay HDFC Bank the total
-–
-outstanding balance on the Account. This d
-intimation. If the cardholder does not start using e
-the card within a period of 7 (seven) days, the includes all amounts due to HDFC Bank under
-ta
-D
-the Agreement, including all transactions and 0
-card account shall be closed by the Bank. 2
-.4
-In case the Bank notices unusual and abnormal
-other amounts not yet charged to the Account.
 n o
-The card will not be considered as closed until is
-transaction patterns in the use of the Card, the r
+outstanding balance on the Account. This is
+intimation. If the cardholder does not start using r
 e
-the Cardmember has paid all such due amounts. V
+includes all amounts due to HDFC Bank under V
+the card within a period of 7 (seven) days, the
+the Agreement, including all transactions and
+card account shall be closed by the Bank.
+other amounts not yet charged to the Account.
+In case the Bank notices unusual and abnormal
+The card will not be considered as closed until
+transaction patterns in the use of the Card, the
+the Cardmember has paid all such due amounts.
 Bank will try to establish contact with the
 In the event of a credit card variant is phased
 customer on the registered phone number of the
 out and no longer actively sourced by HDFC
 customer available on its records to verify the
 Bank, the Bank shall notify the cardholder at
-bonafideness of the card transaction. Failure on
-least one (1) month in advance regarding the
-the part of the Bank to establish contact with the
-replacement of the existing card with a currently
-customer, the Bank may restrict/terminate the
-active variant. During this notification period, the
-use of the Card without any further notice, if the
-cardholder may, at their own discretion, opt for
 Page 17 of 50 Back to
 Table of Content
+least one (1) month in advance regarding the cardholders not fulfilling the eligibility criteria will
+replacement of the existing card with a currently be intimated seeking to meet the terms
+active variant. During this notification period, the accordingly within specified timelines. In the
+cardholder may, at their own discretion, opt for event of customer not meeting the requisite
 an alternate active card variant, subject to criteria, Bank will offer the next best alternate
 applicable eligibility criteria as determined by card variant basis customer consent. If
 the Bank. The aforementioned process shall otherwise, customer can opt to close their card
@@ -1434,57 +1442,56 @@ Banking / (accessible across India)
 by bank basis relationship value and spends
 IVR
 HDFC Bank periodically reviews cardmember
-WhatsApp 70700 22222 > Type Hotlist
-accounts to ensure continued alignment with the
-Banking Card > Option will be
-eligibility criteria on card holding for specific card
-displayed for hotlisting
-variants.
-SMS SMS “Block CC ****” on
 6
-7308080808 2
-Effective 1st April 2026, continued access to 0
-the Infinia programme will be aligned to a
-**** last 4 digits of card number
+WhatsApp 70700 22222 > Type Hotlist 2
+accounts to ensure continued alignment with the 0
+eligibility criteria on card holding for specific card
+Banking Card > Option will be
 r
 2
 e
-minimum Card spend or Relationship value as A) The Cardmember must notify the 24-Hour Call b o
+displayed for hotlisting b
+variants. o
+SMS SMS “Block CC ****” on
 tc
-outlined below: Center immediately if the Primary Card or any O
-–
-Requirement (For a Financial Year:
-Additional credit card is misplaced, lost, stolen,
+O
+Effective 1st April 2026, continued access to
+7308080808
 d
+–
 e
-Infinia Card Spends: Rs 18 Lakhs (Primary + mutilated, not received when due or if he/she ta
+the Infinia programme will be aligned to a **** last 4 digits of card number ta
 D
-Add-ons) or Relationship Value: Rs 50 Lakhs.
-suspects that the Credit Card is being used
-0
+minimum Card spend or Relationship value as
+A) The Cardmember must notify the 24-Hour Call
+1
 2
-RLV = combined average monthly balances in
-without Cardmember's permission. Once a card .4
+outlined below:
+Center immediately if the Primary Card or any .4
 n
-your Savings, Current, Fixed and Recurring is reported lost, it should not, under any o is
-Deposit Accounts. circumstance be used if found by the r e
+Requirement (For a Financial Year: Additional credit card is misplaced, lost, stolen, o is
+Infinia Card Spends: Rs 18 Lakhs (Primary + mutilated, not received when due or if he/she r e
 V
+suspects that the Credit Card is being used
+Add-ons) or Relationship Value: Rs 50 Lakhs.
+without Cardmember's permission. Once a card
+RLV = combined average monthly balances in
+is reported lost, it should not, under any
+your Savings, Current, Fixed and Recurring
+circumstance be used if found by the
+Deposit Accounts.
 Cardmember subsequently. As the Add-On card
 Financial year will be taken as 12 months period
 is an extended facility given on the Primary Card
 from 1st April to 31st March of subsequent year.
 Account, the Add-on card is rendered invalid
 Based on this review and internal policies,
-when the primary card is reported lost. Similarly,
-cardholders not fulfilling the eligibility criteria will
-if the Add-on card is reported lost, the primary
-be intimated seeking to meet the terms
-Card Account and other Add-on cards will be
-accordingly within specified timelines. In the
-invalidated from usage.
-event of customer not meeting the requisite
 Page 18 of 50 Back to
 Table of Content
+when the primary card is reported lost. Similarly, G) HDFC Bank Contactless Cards allows you to
+if the Add-on card is reported lost, the primary pay with a simple tap. To make a transaction of
+Card Account and other Add-on cards will be ₹5,000 or less, just tap to pay with your
+invalidated from usage. contactless card and you won't need to sign or
 B) The Bank is not liable or responsible for any enter any PIN. Contactless transactions are as
 type of transaction (Online/Physical/Contactless secured as any chip or PIN based transactions.
 (Tap and Pay or Wifi/Others) transaction incurred Please note: You can make a UPI transaction of
@@ -1517,133 +1524,131 @@ D) The Cardholder is under obligation to take all unauthorised transaction or mi
 appropriate steps to keep the card (including the For single credit-card holders, the SMS block
 add-on card/s) safe and not to record the PIN, process does not mandate confirmation of the
 OneTime Password (OTP) or any other exact last four digits. Since only one active card
-token/code issued from time to time, in any form exists on record, the system can safely identify
-that would be retrievable or otherwise accessible and block the card, thereby improving customer
-to any third party if access is gained to such a experience.
-record, either honestly or dishonestly.
-iii. Liability of cardholder in case of (i) above
-E) HDFC Bank may, without referring to the in terms of RBI circular ref. 6
+token/code issued from time to time, in any form exists on record, the system can safely identify 6
 2
-Cardmember or any additional DBR.No.Leg.BC.78/09.07.2005/2017-18 dated 0 2
-r
-Cardmember, give the police or other relevant July 6, 2017 on ‘Customer Protection – e
+that would be retrievable or otherwise accessible and block the card, thereby improving customer 0
+2
+to any third party if access is gained to such a experience. r e
 b
-o
-authorities any information that HDFC Bank Limiting Liability of Customers in tc
+record, either honestly or dishonestly. o
+iii. Liability of cardholder in case of (i) above tc
 O
-consider relevant about the loss, theft, misuse of Unauthorised Electronic Banking –
-a Card or PIN. Transactions’ as updated from time to time: d e
+E) HDFC Bank may, without referring to the
+in terms of RBI circular ref. –
+Cardmember or any additional DBR.No.Leg.BC.78/09.07.2005/2017-18 dated d e
 ta
-F) An optional insurance product may be availed In case of loss/ theft/ misuse of card, the Bank D
-0
-of by the card members, at his/her own shall be guided by the ‘Customer Protection 2
+Cardmember, give the police or other relevant July 6, 2017 on ‘Customer Protection – D
+1
+authorities any information that HDFC Bank Limiting Liability of Customers in 2
 .4
-discretion, to cover the liability arising in the event Policy’ updated on the website of the Bank which n
+consider relevant about the loss, theft, misuse of Unauthorised Electronic Banking n
 o
-of any fraudulent transactions on the Credit Card. has been formulated based on the RBI circular is r
+a Card or PIN. Transactions’ as updated from time to time: is
+r
 e
-For further details and terms and conditions of on Customer Protection – Limiting Liability of V
+F) An optional insurance product may be availed In case of loss/ theft/ misuse of card, the Bank V
+of by the card members, at his/her own shall be guided by the ‘Customer Protection
+discretion, to cover the liability arising in the event Policy’ updated on the website of the Bank which
+of any fraudulent transactions on the Credit Card. has been formulated based on the RBI circular
+For further details and terms and conditions of on Customer Protection – Limiting Liability of
 such Insurance cover, kindly contact our Customers in Unauthorised Electronic Banking
 representative of the Bank. Transactions’ as updated from time to time.
-G) HDFC Bank Contactless Cards allows you to (RBI Circular - ref. DBR. No. Leg.BC.78/
-pay with a simple tap. To make a transaction of 09.07.2005/2017-18 dated July 6, 2017)
-₹5,000 or less, just tap to pay with your Please Note you can refer the Customer
-contactless card and you won't need to sign or Protection Policy Note by visiting
 Page 19 of 50 Back to
 Table of Content
-www.hdfcbank.in > Useful Links > Our Corporate iii. Compensation framework for
-Commitments > Customer Compensation Policy. unsuccessful / failed transactions, delay in
-G) Grievance Redressal and Compensation redressal of grievance, delay in closing of
-Framework account / blocking of lost or stolen cards,
-etc.: In case of unsuccessful transaction / failure,
-i. Grievance redressal and escalation
-as per Harmonisation of TAT, the Bank will
-process:
-reverse blocked amount within 5 days. In case if
-First level touch points: Queries / Feedback /
+(RBI Circular - ref. DBR. No. Leg.BC.78/ within 30 days of lodging a complaint, you may
+09.07.2005/2017-18 dated July 6, 2017) approach the Banking Ombudsman appointed by
+Please Note you can refer the Customer the Reserve Bank of India.
+Protection Policy Note by visiting iii. Compensation framework for
+www.hdfcbank.in > Useful Links > Our Corporate unsuccessful / failed transactions, delay in
+Commitments > Customer Compensation Policy. redressal of grievance, delay in closing of
+G) Grievance Redressal and Compensation account / blocking of lost or stolen cards,
+Framework etc.: In case of unsuccessful transaction / failure,
+i. Grievance redressal and escalation as per Harmonisation of TAT, the Bank will
+process: reverse blocked amount within 5 days. In case if
 the merchant claims such transaction, the regular
-Complaints. The customer can reach out to the
+First level touch points: Queries / Feedback /
 dispute process will be followed as per franchise
-following channels:
+Complaints. The customer can reach out to the
 guidelines which is covered in the compensation
-• Online Dispute Resolution
+following channels:
 policy.
-• Call us The timeline is specified and updated in the
-• Visit us compensation policy displayed on the bank
-• Write to us website under Our Corporate Commitment >
-Citizens Charter > Customer Compensation
-• Email us
-Policy > Credit Cards where it is established that
-• Report unauthorised e-transactions
+• Online Dispute Resolution
+The timeline is specified and updated in the
+• Call us
+compensation policy displayed on the bank
+• Visit us website under Our Corporate Commitment >
+• Write to us Citizens Charter > Customer Compensation
+• Email us Policy > Credit Cards where it is established that
 the Bank had issued and activated a credit card
-(Transactions not done by you)
+• Report unauthorised e-transactions
 without written consent of the recipient, the Bank
-• Chat with us
+(Transactions not done by you)
 would reverse the charges immediately and also
-• Block / Unblock credit card pay a penalty without demur to the recipient
-• Check your credit card outstanding amount amounting to twice the value of charges reversed
-• Credit cards mis-selling or harassment i n t h i s regard. Operation of credit account shall
-related complaints be in accordance with HDFC Bank credit card
-Second level touch points: If you have not terms and conditions. Transactions reported as
-received a satisfactory response for your queries erroneous by customers, which require specific
-with other channels. Please write to Mr. reference to a merchant establishment will be
-Shanmugasundar R (Grievance Redressal handled as per chargeback rules laid down by
-Officer). The Cardmember can contact HDFC card networks (VISA / MasterCard / Diners /
-Bank Credit Cards for making any enquiries or for RuPay). The Bank will provide explanation and,
-any grievance redressal through: if necessary, documentary evidence to the
-customer within a maximum period of sixty days.
-• Call Centres: 1800 1600 / 1800 2600 If you are
-Failure on the part of the card-issuers to
-not in India: +91 22 61606160
-complete the process of closure of credit card
-• Post: HDFC Bank Cards Division, PO Box No
+• Chat with us
+pay a penalty without demur to the recipient
+• Block / Unblock credit card
+amounting to twice the value of charges reversed
+• Check your credit card outstanding amount in this regard. Operation of credit account shall
+• Credit cards mis-selling or harassment b e i n accordance with HDFC Bank credit card
+related complaints terms and conditions. Transactions reported as
+Second level touch points: If you have not erroneous by customers, which require specific
+received a satisfactory response for your queries reference to a merchant establishment will be
+with other channels. Please write to Mr. handled as per chargeback rules laid down by
+Shanmugasundar R (Grievance Redressal card networks (VISA / MasterCard / Diners /
+Officer). The Cardmember can contact HDFC RuPay). The Bank will provide explanation and,
+Bank Credit Cards for making any enquiries or for if necessary, documentary evidence to the
+any grievance redressal through: customer within a maximum period of sixty days.
+• Call Centres: 1800 1600 / 1800 2600 If you are Failure on the part of the card-issuers to
+not in India: +91 22 61606160 complete the process of closure of credit card
 within seven working days shall result in a
-8654, Door No 94 SP, Estate Bus Stand, Wavin
-penalty of ₹500 per day of delay payable to the
-Main Road, Mogappair West, Chennai 600058
-customer, till the closure of credit card, provided
-• Email: customerservices.cards@hdfc.bank.in
-there is no outstanding in the credit card account.
-• Grievance Redressal Officer: Reach us on 6
-iv. Contact particulars of card-issuer - 24- 2
-0
-phone 04461084900 between 09.30 a.m. to 2
-hour call centres, email-ids, helpline, other r
-05.30 p.m. Monday to Friday e
+• Post: HDFC Bank Cards Division, PO Box No
+6
+penalty of ₹500 per day of delay payable to the 2
+8654, Door No 94 SP, Estate Bus Stand, Wavin 0
+2
+Main Road, Mogappair West, Chennai 600058 customer, till the closure of credit card, provided r e
 b
-important telephone numbers: The o
-Please note that the mechanism and timelines of tc
-Cardmember can contact HDFC Bank Credit O
-Grievance Redressal Policy is available on the –
-Cards by: d
-website – www.hdfc.bank.in and the same can be e
-• Visit www.hdfc.bank.in to know our 24 hours
+there is no outstanding in the credit card account. o
+• Email: customerservices.cards@hdfc.bank.in tc
+iv. Contact particulars of card-issuer - 24- O
+• Grievance Redressal Officer: Reach us on –
+hour call centres, email-ids, helpline, other d
+phone 04461084900 between 09.30 a.m. to e
+important telephone numbers: The
 ta
-accessed by following the path – Our Corporate D
-call centre number 0
-Commitment -> Citizens Charter
-• Infinia / Infinia (Metal Edition) / Diners Black
+05.30 p.m. Monday to Friday D
+Cardmember can contact HDFC Bank Credit 1
+Please note that the mechanism and timelines of
+Cards by:
 .4 2
-n
--> Grievance Redressal o
-Metal Edition/ Diners Black customers is
-ii. Timeline for redressal of grievances: https://www.hdfc.bank.in/credit-cards for 24 r e V
-Customer Grievance will be addressed within a
+Grievance Redressal Policy is available on the n
+o
+website – www.hdfc.bank.in and the same can be
+• Visit www.hdfc.bank.in to know our 24 hours is
+r
+e
+call centre number V
+accessed by following the path – Our Corporate
+• Infinia / Infinia (Metal Edition) / Diners Black
+Commitment -> Citizens Charter
+Metal Edition/ Diners Black customers
+-> Grievance Redressal
+https://www.hdfc.bank.in/credit-cards for 24
+ii. Timeline for redressal of grievances:
 hours dedicated customer care number
+Customer Grievance will be addressed within a
 period of 30 days, if your issue still remains
-• Marriott Bonvoy HDFC Bank Customers:
 unresolved or if you have not received response
-1800 309 3100 For dedicated concierge
-within 30 days of lodging a complaint, you may
-services (9am – 9pm).
-approach the Banking Ombudsman appointed by
-the Reserve Bank of India.
 Page 20 of 50 Back to
 Table of Content
+• Marriott Bonvoy HDFC Bank Customers: as identity, address, photograph and any such
+1800 309 3100 For dedicated concierge information to meet with KYC, AML or other
+services (9am – 9pm). statutory/regulatory requirements. I/ We hereby
 • Post - HDFC Bank Cards Division, PO Box No confirm that in case of any updates or changes
 8654, Door No 94 SP, Estate Bus Stand, Wavin to the documents submitted during the
 Main Road, Mogappair West, Chennai 600058 establishment of the business or account-based
-• email: customerservices.cards@hdfc.bank.in relationship, or thereafter as necessary, I/We
+relationship, or thereafter as necessary, I/We
+• email: customerservices.cards@hdfc.bank.in
 shall promptly inform the bank and provide the
 H) Disclosure
 updated documents within 30 days of such
@@ -1657,15 +1662,15 @@ relating to the Credit Card(s), to any credit
 I/We, give my consent to download my KYC
 bureau (Existing or Future) The Credit
 Records from the Central KYC Registry
-Information Companies are an initiative of the
-(CKYCR), only for the purpose of verification of
-Government of India and Reserve Bank of India
-my identity and address from the database of
+Information Companies are an initiative of the (CKYCR), only for the purpose of verification of
+Government of India and Reserve Bank of India my identity and address from the database of
 to improve the functionality and stability of the CKYCR Registry.
 financial system. All banks and financial I/We understand that my KYC Record includes
 institutions participating in this initiative are my KYC documents /Profile information such as
-required to share customer data with Credit my name, address, date of birth, PAN number
-Information Companies and this information is etc.
+my name, address, date of birth, PAN number
+required to share customer data with Credit
+etc.
+Information Companies and this information is
 Bank will report the customer's Alternate Account
 being provided in the terms of the Credit
 Number to Credit Information Companies
@@ -1681,46 +1686,43 @@ to the Credit Information Companies to any other
 or transactions below ₹200 will not earn Reward
 credit bureau (Existing and Future) in case the
 Points. For Infinia / Infinia Metal, Diners Black /
-card is overdue, with due intimation to the
-Diners Black Metal and Biz Black Cards, Reward
-cardholder. The Bank hereby informs the
-Points are earned on transactions amounts in
+card is overdue, with due intimation to the Diners Black Metal and Biz Black Cards, Reward
+cardholder. The Bank hereby informs the Points are earned on transactions amounts in
 Cardmember that fresh/ update on cardholder’s multiple of ₹150, residual amounts or
 data on receipt of payment towards overdue card transactions below ₹150 will not earn Reward
 accounts will reflect in CIBIL / other credit Points. For Silver cards and Freedom Plus
 bureaus within a period of 15 (Fifteen) days from Cards, Reward Points are earned on
-the date of receipt of payment by the bank. We transactions amounts in multiple of ₹200,
-wish to inform that in case of any multiple credit residual amounts or transactions below ₹200 will
-not earn Reward Points. For IRCTC HDFC Bank
-cards availed by you basis shared limit, the credit
-Credit Card Reward Points are earned on
-limit assigned at individual card level will be
-transaction amounts in multiple of ₹100, residual
-reported to Credit Information Companies. We 6
-amount or transaction below ₹100 will not earn 2
-0
-also wish to inform the Cardmember that the 2
-Reward Points. For BizFirst Credit Card / r
-bank will, at its own discretion, record specific e b
-Millennia / Tata Neu Credit Cards, Reward o
-conversations between the Cardmember and the tc
-Points/ CashPoints are earned on transaction O
-representative of the Bank, in cases of –
-amounts in multiples of ₹100, residual amount or
-d
-e
-grievance-related conversation or payments- transaction below ₹100 will not earn CashPoints. ta
-D
-recovery-related conversations or any other
-For PhonePe HDFC Bank Ultimo Credit Card/ 0
+transactions amounts in multiple of ₹200,
+the date of receipt of payment by the bank. We
+residual amounts or transactions below ₹200 will
+wish to inform that in case of any multiple credit 6
+not earn Reward Points. For IRCTC HDFC Bank 2
+cards availed by you basis shared limit, the credit 0
 2
-conversations, that the Bank may deem fit. PhonePe HDFC Bank Uno Credit Card Reward .4
+Credit Card Reward Points are earned on r
+limit assigned at individual card level will be e
+b
+transaction amounts in multiple of ₹100, residual o
+reported to Credit Information Companies. We tc
+amount or transaction below ₹100 will not earn O
+also wish to inform the Cardmember that the –
+Reward Points. For BizFirst Credit Card /
+d
+bank will, at its own discretion, record specific Millennia / Tata Neu Credit Cards, Reward e ta
+D
+conversations between the Cardmember and the Points/ CashPoints are earned on transaction 1
+2
+representative of the Bank, in cases of amounts in multiples of ₹100, residual amount or .4
 n
-I/We agree that the bank before issuing any
-Points are earned on transaction amounts in o is
+grievance-related conversation or payments- transaction below ₹100 will not earn CashPoints. o
+is
 r
-multiple of ₹1. e
+recovery-related conversations or any other For PhonePe HDFC Bank Ultimo Credit Card/ e
 V
+conversations, that the Bank may deem fit. PhonePe HDFC Bank Uno Credit Card Reward
+Points are earned on transaction amounts in
+I/We agree that the bank before issuing any
+multiple of ₹1.
 credit card account, will carry out a due diligence
 The minimum amount required for cashback
 as required under Know Your Customer
@@ -1728,491 +1730,511 @@ redemption, categorized by card variant, is
 guidelines of the bank. I / We would be required
 detailed below.
 to submit necessary documents or proofs, such
-Credit Card Type Minimum
-as identity, address, photograph and any such
-Amount
-information to meet with KYC, AML or other
-Required For
-statutory/regulatory requirements. I/ We hereby
-Cashback
 Page 21 of 50 Back to
 Table of Content
+Credit Card Type Minimum Please note cash back is eligible only for above
+Amount mentioned card variants. Cash back request for
+Required For any other card variants will not be eligible for
+Cashback redemption.
 Redemption Customers can earn cashback through a)
 (Rs) cashback offers and b) redemption of reward
 Doctors Platinum 200 points/CashPoints towards cashback.
-Cashback credits will not be considered as
-Biz Black/ Biz Grow/ Biz 250
-payment for the last statement. Customers need
-First/ Biz UPI Credit Card/
-to effect payment towards the previous statement
-Business Moneyback/
-outstanding.
-Micro Enterprise Card
-Cashback amount credited to the card account
-Corporate Moneyback/
-will be adjusted towards the next statement
-Corporate Signature/
-balance.
-Corporate Platinum/
-Bank shall exercise due care on its part in due
-GIGA/ CSC Business
-course of issuance of card PINs / Codes & and
-Moneyback/ Solitaire/
-the Bank ensures to share any confidential data
-Solitaire Premium/UPI
-of the customer/ cardholder only with the said
-RuPay Credit Card/ UPI
-customer/ Cardholder.
-RuPay Biz Credit
-For Swiggy HDFC Bank Credit Card-
-Card/UPI RuPay
-Note – For statements generated post 21st
-Megasaver Credit Card
-June’24, cashback earned using Swiggy HDFC
-Best Price Save Max 500
-Bank Credit Card will be credited against
-Walmart/ Best Price Save
-outstanding balance in card statement. However,
-Smart Walmart/ Biz
-Swiggy Money earned for statements generated
-Power / Business
-prior to 21st June’24 will be redeemable on
-Purchase/ Business
-Swiggy app. Swiggy One Membership shall be
-Regalia/ Regalia Activ/
-governed by terms and conditions available at
-Business Regalia
-https://www.swiggy.com/terms-and-conditions.
-First/Diners Black/ Diners
-The reward points awarded or credited on the
-Clubmiles/ Diners
-Marriott Bonvoy HDFC Bank Credit Card shall
-Premium/ Diners
+Biz Black/ Biz Grow/ Biz 250 Cashback credits will not be considered as
+First/ Biz UPI Credit Card/ payment for the last statement. Customers need
+Business Moneyback/ to effect payment towards the previous statement
+Micro Enterprise Card outstanding.
+Corporate Moneyback/ Cashback amount credited to the card account
+Corporate Signature/ will be adjusted towards the next statement
+Corporate Platinum/ balance.
+GIGA/ CSC Business Bank shall exercise due care on its part in due
+Moneyback/ Solitaire/ course of issuance of card PINs / Codes & and
+Solitaire Premium/UPI the Bank ensures to share any confidential data
+RuPay Credit Card/ UPI of the customer/ cardholder only with the said
+RuPay Biz Credit customer/ Cardholder.
+Card/UPI RuPay For Swiggy HDFC Bank Credit Card-
+Megasaver Credit Card Note – For statements generated post 21st
+Best Price Save Max 500 June’24, cashback earned using Swiggy HDFC
+Walmart/ Best Price Save Bank Credit Card will be credited against
+Smart Walmart/ Biz outstanding balance in card statement. However,
+Power / Business Swiggy Money earned for statements generated
+Purchase/ Business prior to 21st June’24 will be redeemable on
+Regalia/ Regalia Activ/ Swiggy app. Swiggy One Membership shall be
+Business Regalia governed by terms and conditions available at
+First/Diners Black/ Diners https://www.swiggy.com/terms-and-conditions.
+Clubmiles/ Diners The reward points awarded or credited on the
+Premium/ Diners Marriott Bonvoy HDFC Bank Credit Card shall
 Privilege/ Diners be in the form of Marriott Bonvoy Points, which
 Rewardz/ Equitas shall be calculated as a percentage of the
-Elegance Card/ Equitas spends. The reward points are not static and
-Excite Card/ Freedom may be subject to special offers, discounts, and
-Card/ Infinia/ Infinia benefits as applicable, from time to time. For
-Metal/ Millennia/ Money further details of the reward points awarded or
-Back/ Money Back Plus/
-credited on the Marriott Bonvoy HDFC Bank
+Elegance Card/ Equitas
+spends. The reward points are not static and
+Excite Card/ Freedom
+may be subject to special offers, discounts, and
+Card/ Infinia/ Infinia
+benefits as applicable, from time to time. For
+Metal/ Millennia/ Money 6
+further details of the reward points awarded or 2
+Back/ Money Back Plus/ 0
+2
 Paytm/ Paytm Business/
-Credit Card please see the terms and
-Pharmeasy/ Pine Labs/
-conditions of the Marriott Bonvoy HDFC Bank
-Platinum Edge/ Regalia/ 6
-Credit Card available at product page on 2
-Regalia First/ Regalia 0 2
-https://www.hdfc.bank.in/credit-cards/marriott- r
-Gold/ Retailio/ Shoppers e
+credited on the Marriott Bonvoy HDFC Bank
+r e
 b
-Stop/ Shoppers Stop
-bonvoy-credit-card and the terms and conditions o
-tc
-O
-of the Marriott Bonvoy Program available at
-Black/ Times Platinum/ –
-Times Titanium/ Titanium https://www.marriott.com/loyalty/terms/default.mi d e
+Credit Card please see the terms and o
+Pharmeasy/ Pine Labs/ tc
+conditions of the Marriott Bonvoy HDFC Bank O
+Platinum Edge/ Regalia/
+–
+Regalia First/ Regalia Credit Card available at product page on d
+e
+Gold/ Retailio/ Shoppers https://www.hdfc.bank.in/credit-cards/marriott-
 ta
-Edge/ UPI Credit Card/ D
-The reward points awarded or credited on the
-0
-PhonePe HDFC Bank 2
-Tata Neu Plus/Infinity HDFC Bank Credit Card .4
-Ultimo Credit Card/ n
-shall be in the form of Tata NeuCoins, which shall o
-PhonePe HDFC Bank is
+D
+Stop/ Shoppers Stop bonvoy-credit-card and the terms and conditions 2 1
+.4
+Black/ Times Platinum/ of the Marriott Bonvoy Program available at n
+o
+Times Titanium/ Titanium https://www.marriott.com/loyalty/terms/default.mi is
 r
-be calculated as a percentage of the spends. The e
-Uno Credit Card V
-reward points are not static and may be subject
-Bharat Card/ Easy EMI 2500
+e
+Edge/ UPI Credit Card/ V
+The reward points awarded or credited on the
+PhonePe HDFC Bank
+Tata Neu Plus/Infinity HDFC Bank Credit Card
+Ultimo Credit Card/
+PhonePe HDFC Bank shall be in the form of Tata NeuCoins, which shall
+Uno Credit Card be calculated as a percentage of the spends. The
+Bharat Card/ Easy EMI 2500 reward points are not static and may be subject
 Millennia/IOCL to special offers, discounts, and benefits as
-applicable, from time to time. For further details
-Please note cash back is eligible only for above
-of the reward points Tata Neu Plus/Infinity HDFC
-mentioned card variants. Cash back request for
-Bank Credit Card please see the terms and
-any other card variants will not be eligible for
-conditions of the Tata Neu Plus/Infinity HDFC
-redemption.
 Page 22 of 50 Back to
 Table of Content
-Bank Credit Card available at product page on May’20. Post replacement, his/her reward points
-https://www.hdfc.bank.in/credit-cards and the balance of 50,000 will now have a validity of 2
-terms and conditions of the Tata Neu Rewards years from the date of transfer i.e., these points
+applicable, from time to time. For further details e.g., Customer was issued a Regalia First credit
+of the reward points Tata Neu Plus/Infinity HDFC card on Feb’14. His/her card which has
+Bank Credit Card please see the terms and accumulated 50,000 reward points is being
+replaced (due to lost card, renewal etc) in
+conditions of the Tata Neu Plus/Infinity HDFC
+May’20. Post replacement, his/her reward points
+Bank Credit Card available at product page on
+balance of 50,000 will now have a validity of 2
+https://www.hdfc.bank.in/credit-cards and the
+years from the date of transfer i.e., these points
+terms and conditions of the Tata Neu Rewards
 would expire on May’22 if not utilized.
 Program available at
-https://www.tataneu.com/about-loyalty. For all future Reward points/Cash points that will
+For all future Reward points/Cash points that will
+https://www.tataneu.com/about-loyalty.
 be accrued after 18th Mar’20, the above validity
 Credit Card purchases done via UPI mode will norms will be applicable as per the card variant.
 earn reward points upto a maximum of 500 Customers* who have received their upgraded,
 points in a calendar month. For details, refer replaced, renewal or re-issued cards before 18th
-Bank’s website Mar 2020 and have also been a card member*
+Mar 2020 and have also been a card member*
+Bank’s website
 on or before 30th June 2015: then their accrued
-a. Reward Point Validity: Reward
-reward/cash points will continue to be valid till the
-Points/CashPoints are valid only for 2 years from
-date of the next card upgrade/migration,
-the date of accumulation. e.g.: - if you have
-replacement, renewal, or re-issuance. Post
-received Reward Points in the month of May
-which the reward/cash points will have limited
-2015, then the same will expire in May 2017,
-validity as per card variants explained above.
-except for Infinia / Infinia (Metal Edition)/ Diners
-Validity of Swiggy Money earned on Swiggy
-Black Metal Edition/ Diners Black Card/ BizBlack
-HDFC Bank Credit Card shall be as per the terms
-Metal Card for which reward points are valid for
-and conditions on Swiggy app www.swiggy.com.
-3 years, and Easy EMI cardson which reward
-Swiggy Money will expire post 1 year of earning
-points/ cash points are valid for 1 year.
-the cashback.
-Important notice for Customers who have been
-Note – For statements generated post 21st
-card members on or before 30th June 2015:
-June’24, cashback earned using Swiggy HDFC
-W.e.f. 18th March 2020, when you receive a new
-Bank Credit Card, Swiggy Ornge HDFC Bank
-credit card due to upgrade/migration,
-Credit Card, Swiggy BLCK HDFC Bank Credit
-replacement, renewal, or re-issuance, etc, the
-Card will be credited against outstanding balance
-reward points already accumulated earlier, will
-in card statement. However, Swiggy Money
-have limited validity between 1 to 3 years from
-earned for statements generated prior to 21st
-the date of transfer, depending on the card
-June’24 will be redeemable on Swiggy app.
-variant.
-For Marriott Bonvoy HDFC Bank Credit, the
-• For EasyEMl cards, the Cash points accrued
-Marriott Bonvoy Points accrued will not expire as
-earlier will be valid for 1 year from the date of card
-long as there is point earning or Point redemption
-upgrade / migration, replacement, renewal, or re-
-activity at least once every 24 months in your
-issuance.
-Marriott Bonvoy Member Account
-• For Infinia/Infinia (Metal Edition)/ Diners Black
-Validity of the Tata Neu Coins earned on the Tata
-Metal Edition/ Diners Black/ BizBlack Metal
-Neu Plus/Infinity HDFC Bank Credit Card shall be
-Cards, the Reward points will be valid for 3 years
-as per the terms and conditions of the Tata Neu 2 6
-from the date of card upgrade/migration, 0
-Plus/ Infinity HDFC Bank Credit Card available 2
-replacement, renewal or re-issuance, r e
-on Tata Neucoins Claims, and the terms and b
+a. Reward Point Validity: Reward reward/cash points will continue to be valid till the
+Points/CashPoints are valid only for 2 years from date of the next card upgrade/migration,
+the date of accumulation. e.g.: - if you have replacement, renewal, or re-issuance. Post
+received Reward Points in the month of May which the reward/cash points will have limited
+2015, then the same will expire in May 2017, validity as per card variants explained above.
+except for Infinia / Infinia (Metal Edition)/ Diners Validity of Swiggy Money earned on Swiggy
+Black Metal Edition/ Diners Black Card/ BizBlack HDFC Bank Credit Card shall be as per the terms
+Metal Card for which reward points are valid for and conditions on Swiggy app www.swiggy.com.
+3 years, and Easy EMI cardson which reward Swiggy Money will expire post 1 year of earning
+points/ cash points are valid for 1 year. the cashback.
+Important notice for Customers who have been Note – For statements generated post 21st
+card members on or before 30th June 2015: June’24, cashback earned using Swiggy HDFC
+W.e.f. 18th March 2020, when you receive a new Bank Credit Card, Swiggy Ornge HDFC Bank
+credit card due to upgrade/migration, Credit Card, Swiggy BLCK HDFC Bank Credit
+replacement, renewal, or re-issuance, etc, the Card will be credited against outstanding balance
+reward points already accumulated earlier, will in card statement. However, Swiggy Money
+have limited validity between 1 to 3 years from earned for statements generated prior to 21st
+the date of transfer, depending on the card June’24 will be redeemable on Swiggy app.
+variant. For Marriott Bonvoy HDFC Bank Credit, the
+• For EasyEMl cards, the Cash points accrued Marriott Bonvoy Points accrued will not expire as
+earlier will be valid for 1 year from the date of card long as there is point earning or Point redemption
+upgrade / migration, replacement, renewal, or re- activity at least once every 24 months in your 6
+2
+issuance. Marriott Bonvoy Member Account 0 2
+r
+• For Infinia/Infinia (Metal Edition)/ Diners Black Validity of the Tata Neu Coins earned on the Tata e b
 o
-• For PhonePe HDFC Bank Ultimo Credit Card/ conditions of the Tata Neu Rewards Program tc
+Metal Edition/ Diners Black/ BizBlack Metal Neu Plus/Infinity HDFC Bank Credit Card shall be tc
 O
-PhonePe HDFC Bank Uno Credit Card, the available at https://www.tataneu.com/about- –
+Cards, the Reward points will be valid for 3 years as per the terms and conditions of the Tata Neu –
 d
-Reward Points will be valid for 2 year from the loyalty. e
+from the date of card upgrade/migration, Plus/ Infinity HDFC Bank Credit Card available e
 ta
-date of card upgrade/migration, replacement, D
-EasyEmi and e-wallet loading transaction will not
-0
-renewal or re-issuance, 2
-accrue Reward Points. Any accrued reward .4
-• For all other card variants, the Reward points will be duly reversed. However, 1%/1.5% n o
+replacement, renewal or re-issuance, on Tata Neucoins Claims, and the terms and D
+1
+• For PhonePe HDFC Bank Ultimo Credit Card/ conditions of the Tata Neu Rewards Program .4 2
+PhonePe HDFC Bank Uno Credit Card, the available at https://www.tataneu.com/about- n o
 is
-points/Cash points accrued (as per feature), will NeuCoins will be accrued or Tata Neu r e
+Reward Points will be valid for 2 year from the loyalty. r e
 V
+date of card upgrade/migration, replacement, EasyEmi and e-wallet loading transaction will not
+renewal or re-issuance, accrue Reward Points. Any accrued reward
+• For all other card variants, the Reward points will be duly reversed. However, 1%/1.5%
+points/Cash points accrued (as per feature), will NeuCoins will be accrued or Tata Neu
 be valid for 2 years from the date of card Plus/Infinity credit card on the Easy EMI
 upgrade/migration, replacement, renewal, or re- transactions with eligible MCC.
 issuance,
-b. Reward Points/CashPoints accrued will be
-e.g., Customer was issued a Regalia First credit reversed if a retail transaction is converted into
-card on Feb’14. His/her card which has SmartEMI.
-accumulated 50,000 reward points is being
-c. W.e.f. 20th Dec 2019, Reward Points accrued
-replaced (due to lost card, renewal etc) in
-for insurance transactions will have a maximum
 Page 23 of 50 Back to
 Table of Content
-cap of 5000 per day for Infinia, Infinia (Metal Regalia first, Business Money back, CSC
-Edition), Diners Black Metal Edition, Diners Black small business moneyback, Paytm Business,
-cards & BizBlack Metal Card and 2000 per day Flipkart Business, Retailio, Best Price Save
-for all other credit cards. This will be valid till 30th Smart, Best Price Save Max and Pinelabs
-June 2025. • Education related transactions will not earn
-d. With effect from 1st July 2025, Reward Points Reward Points/CashPoints on BizBlack Metal
-accrued for insurance transactions will have a Card, BizPower, BizGrow, Micro Enterprise
-maximum cap of 10,000 per Month for Infinia, Card, BizFirst, GIGA Business, Business
-Infinia (Metal Edition), 5,000 per month for Diners Regalia, Business Regalia first, Business
-Black Metal Edition, Diners Black, BizBlack Metal Money back, CSC small business
-Cards and 2000 per month for all other credit moneyback, Paytm Business, Flipkart
-cards. Business, Retailio, Best Price Save Smart,
-Best Price Save Max, Swiggy HDFC Bank
+b. Reward Points/CashPoints accrued will be • Rent payments will not earn Reward
+reversed if a retail transaction is converted into Points/CashPoints on all the cards.
+SmartEMI. • Government related transactions will not earn
+c. W.e.f. 20th Dec 2019, Reward Points accrued Reward Points/CashPoints on all the cards
+for insurance transactions will have a maximum except BizBlack Metal Card, BizPower,
+cap of 5000 per day for Infinia, Infinia (Metal BizGrow, Micro Enterprise Card, BizFirst,
+Edition), Diners Black Metal Edition, Diners Black GIGA Business, Business Regalia, Business
+cards & BizBlack Metal Card and 2000 per day Regalia first, Business Money back, CSC
+for all other credit cards. This will be valid till 30th small business moneyback, Paytm Business,
+June 2025. Flipkart Business, Retailio, Best Price Save
+Smart, Best Price Save Max and Pinelabs
+d. With effect from 1st July 2025, Reward Points
+• Education related transactions will not earn
+accrued for insurance transactions will have a
+Reward Points/CashPoints on BizBlack Metal
+maximum cap of 10,000 per Month for Infinia,
+Card, BizPower, BizGrow, Micro Enterprise
+Infinia (Metal Edition), 5,000 per month for Diners
+Card, BizFirst, GIGA Business, Business
+Black Metal Edition, Diners Black, BizBlack Metal
+Regalia, Business Regalia first, Business
+Cards and 2000 per month for all other credit
+Money back, CSC small business
+cards.
+moneyback, Paytm Business, Flipkart
 e. For Marriott Bonvoy HDFC Bank Credit Card,
-Credit Card, Swiggy Ornge HDFC Bank
+Business, Retailio, Best Price Save Smart,
 insurance transactions will have no capping on
-Credit Card, Swiggy BLCK HDFC Bank Credit
+Best Price Save Max, Swiggy HDFC Bank
 Marriott Bonvoy Points accrual.
-Card and Pinelabs HDFC Bank Credit Card.
+Credit Card, Swiggy Ornge HDFC Bank
 f. With effect from 1st July 2025, Online Skill-
-With effect from 1st September 2024,
+Credit Card, Swiggy BLCK HDFC Bank Credit
 Based gaming transactions will not earn Reward
-Education payments made through third-
+Card and Pinelabs HDFC Bank Credit Card.
 Points/CashPoints on all the cards.
-party apps like (but not limited to) CRED,
+With effect from 1st September 2024,
 g. With effect from 1st Jan 2023, Reward Points
-Cheq, MobiKwik, etc will not earn Reward
+Education payments made through third-
 redemption for flights & hotels bookings are
-Points. Any reward points earned from these
+party apps like (but not limited to) CRED,
 capped per calendar month at 1,50,000 reward
-third-party apps will be reversed back.
+Cheq, MobiKwik, etc will not earn Reward
 points for Infinia, 75,000 reward points for Diners
-l. With effect from 1st January 2023, Reward
+Points. Any reward points earned from these
 Black Metal Edition, Diners Black, Biz Black and
-Points earned on Grocery transactions will be
+third-party apps will be reversed back.
 50,000 reward points for all other cards.
-capped per month to:
+l. With effect from 1st January 2023, Reward
 h. With effect from 1st October 2024,
-• 2000 Reward Points for Infinia, Diners Black
-• Reward Points/CashPoint redemption for
-Metal Edition, Diners Black, Regalia, Regalia
+Points earned on Grocery transactions will be
+• Reward Points/CashPoint redemption for capped per month to:
 Tanishq vouchers are capped to 50,000
-Gold, Regalia Activ, Regalia first, BizBlack
+• 2000 Reward Points for Infinia, Diners Black
 reward points/CashPoint per calendar quarter
-Metal Card, BizPower, Business Regalia,
+Metal Edition, Diners Black, Regalia, Regalia
 for Infinia cards.
-Business Regalia first, Diners Privilege,
+Gold, Regalia Activ, Regalia first, BizBlack
 • Reward Points/CashPoint redemption for
-Diners Premium,Diners Clubmiles, Tata Neu
+Metal Card, BizPower, Business Regalia,
 Apple products are capped to one quantity
-Infinity cards, Marriott Bonvoy HDFC Bank
-per calendar quarter for Infinia cards.
-Credit Card and,
-i. With effect from 1st Feb 2023, Reward Points
-• 1000 reward points for the rest of the cards
-redemption for CashBack redemption are
-m. With effect from 1st September 2024,
-capped per calendar month to 3000 rewards
-• Reward Points earned on Utility transactions
-points for Millennia, Easy Emi millennia, Bharat,
-will be capped at 2000 Reward Points per 6
-Pharmeasy and Paytm cards and 50,000 reward 2
-calendar month. 0 2
-points/CashPoints for all other cards.
-r
-• Reward Points earned on Telecom e
-j. With effect from 1st Feb 2023, cardmembers b o
-transactions will be capped at 2000 Reward tc
-can redeem upto 70% of product/Voucher value O
-Points per calendar month.
+Business Regalia first, Diners Privilege,
+6
+per calendar quarter for Infinia cards. 2
+Diners Premium,Diners Clubmiles, Tata Neu 0
+2
+i. With effect from 1st Feb 2023, Reward Points Infinity cards, Marriott Bonvoy HDFC Bank r
+e
+b
+redemption for CashBack redemption are Credit Card and, o
+tc
+capped per calendar month to 3000 rewards • 1000 reward points for the rest of the cards O
 –
-through Reward Points/CashPoints on select
-Please note: For Millennia, UPI, BIZ UPI, d e
-vouchers/products and pay the remaining ta
-Swiggy, BIZ First, Paytm, Paytm Business, D
-amount via Credit card. This is not applicable for 0
-Easy EMI Millennia, Best Price Save Smart 2
-Infinia, Diners Black Metal Edition, Diners Black .4
-and Bharat credit cards, the capping as per n
-& BizBlack Metal Cards. o
-the product feature will continue to be is
+points for Millennia, Easy Emi millennia, Bharat,
+m. With effect from 1st September 2024, d
+e
+Pharmeasy and Paytm cards and 50,000 reward ta
+• Reward Points earned on Utility transactions D
+points/CashPoints for all other cards. 1
+will be capped at 2000 Reward Points per 2
+j. With effect from 1st Feb 2023, cardmembers
+.4
+calendar month. n
+can redeem upto 70% of product/Voucher value • Reward Points earned on Telecom o is
 r
-k. With effect from 1st Jan 2023, e
-applicable. V
-• Rent payments will not earn Reward
-n. Tata NeuCoins accrued shall be utilizable in
-Points/CashPoints on all the cards.
-accordance with the terms and conditions of the
-• Government related transactions will not earn
-Tata Neu Plus/ Infinity HDFC Bank Credit Card
-Reward Points/CashPoints on all the cards
-available at product page on
-except BizBlack Metal Card, BizPower,
-https://www.hdfc.bank.in/credit-cards, and the
-BizGrow, Micro Enterprise Card, BizFirst,
-terms and conditions of the Tata Neu Rewards
-GIGA Business, Business Regalia, Business
+through Reward Points/CashPoints on select e
+transactions will be capped at 2000 Reward V
+vouchers/products and pay the remaining
+Points per calendar month.
+amount via Credit card. This is not applicable for
+Please note: For Millennia, UPI, BIZ UPI,
+Infinia, Diners Black Metal Edition, Diners Black
+Swiggy, BIZ First, Paytm, Paytm Business,
+& BizBlack Metal Cards.
+Easy EMI Millennia, Best Price Save Smart
+k. With effect from 1st Jan 2023, and Bharat credit cards, the capping as per
 Page 24 of 50 Back to
 Table of Content
-Program available at w.e.f. 25th July 2020. This is applicable to retail
-https://www.tataneu.com/about-loyalty. and business card variants of Regalia, Regalia
-o. If the Credit Card is not used for more than First, Regalia Gold, Regalia Activ and other
-365 days, Reward Points/CashPoints accrued Diners card variants (ClubMiles, Rewardz,
-will be nullified. Privilege, Premium), since 25th Nov 2019. This
-condition applies for transactions done on HDFC
+the product feature will continue to be r. For flight and hotel bookings, Credit Card
+applicable. members can redeem up to a maximum of 70%
+n. Tata NeuCoins accrued shall be utilizable in of the booking value through Reward
+accordance with the terms and conditions of the Points/CashPoints. Rest of the transaction
+Tata Neu Plus/ Infinity HDFC Bank Credit Card amount will have to be paid via the same Credit
+available at product page on Card limit. This applies to Infinia, Infinia (Metal
+https://www.hdfc.bank.in/credit-cards, and the Edition), Diners Black Metal Edition, Diners Black
+terms and conditions of the Tata Neu Rewards cards, BizBlack Metal Card, BizPower, BizGrow,
+Program available at Micro Enterprise Card BizFirst, GIGA Business
+https://www.tataneu.com/about-loyalty. w.e.f. 25th July 2020. This is applicable to retail
+and business card variants of Regalia, Regalia
+o. If the Credit Card is not used for more than
+First, Regalia Gold, Regalia Activ and other
+365 days, Reward Points/CashPoints accrued
+Diners card variants (ClubMiles, Rewardz,
+will be nullified.
+Privilege, Premium), since 25th Nov 2019. This
 p. The Bank reserves the right to cancel or
-Bank Smartbuy or the dedicated website portals
+condition applies for transactions done on HDFC
 suspend Reward Points/CashPoints accrued on
-of the bank for the respective card variants.
+Bank Smartbuy or the dedicated website portals
 the Credit Card if it is in arrears, restructured,
-suspension or default or if the Card Account is or s. For flight and hotel bookings, Credit Card
-is reasonably suspected to be operated members can redeem up to a maximum of 50%
-fraudulently. Reward Points/CashPoints earned of booking value through Reward
-but not redeemed at the time of death of the Points/CashPoints. Rest of the transaction
-Cardmember shall be forfeited. amount will have to be paid via the same Credit
-Card limit. This condition applies to all cards
+of the bank for the respective card variants.
+suspension or default or if the Card Account is or
+s. For flight and hotel bookings, Credit Card
+is reasonably suspected to be operated
+members can redeem up to a maximum of 50%
+fraudulently. Reward Points/CashPoints earned
+of booking value through Reward
+but not redeemed at the time of death of the
+Points/CashPoints. Rest of the transaction
+Cardmember shall be forfeited.
+amount will have to be paid via the same Credit
 q. When the card member receives a merchant
-other than those mentioned in above point (i) The
+Card limit. This condition applies to all cards
 refund for a transaction incurred earlier on the
-cards are grouped as Regular, Cashback,
+other than those mentioned in above point (i) The
 card it will be credited to the card account upon
-Premium,Premium Travel, Professional, Co-
+cards are grouped as Regular, Cashback,
 receipt. If the said refund amount is greater than
-branded and Business cards on the bank's
+Premium,Premium Travel, Professional, Co-
 the last statemented balance / billed outstanding,
-website.This condition applies for transactions
+branded and Business cards on the bank's
 then the excess amount post adjustment against
-done on HDFC Bank Smartbuy. This is in effect
+website.This condition applies for transactions
 last statement balance / billed outstanding will be
-from 10th June 2019. (The limit mentioned under
+done on HDFC Bank Smartbuy. This is in effect
 refunded to your account, provided the said
-point (p) and (q) above do not apply to the
+from 10th June 2019. (The limit mentioned under
 merchant refund had originated from a
-Marriott Bonvoy Points. Please refer to the terms
+point (p) and (q) above do not apply to the
 transaction incurred prior to the last statement
-and conditions of the Marriott Bonvoy Program
+Marriott Bonvoy Points. Please refer to the terms
 date. If you have not furnished your account
-available at
+and conditions of the Marriott Bonvoy Program
 number for such credits, kindly call to
-https://www.marriott.com/loyalty/terms/default.mi
+available at
 phonebanking to issue DD or visit our nearest
-branch for updating the account number. t. If the Credit card is blocked due to hot listing
-i.e. lost, stolen, etc (or) Card is Returned i.e. not
+https://www.marriott.com/loyalty/terms/default.mi
+branch for updating the account number.
+t. If the Credit card is blocked due to hot listing
 If the merchant refund received pertains to a
-delivered due to address change, etc (or)
-recent transaction incurred post the last
-resident card holder holding a Non-resident
-statement date, then the refund received will be
-account (or) de-activation of card till card holder
-credited to card account and adjusted against the
-authorization and is not re-activated within 6
-original transaction.
-months from block placement - For such cases
-Such credits posted to the Card Account
-Reward Points accrued in the card will be
-including but not limited to those arising from
-nullified.
+i.e. lost, stolen, etc (or) Card is Returned i.e. not
+recent transaction incurred post the last 6
+delivered due to address change, etc (or) 2 0
+statement date, then the refund received will be 2
+resident card holder holding a Non-resident r
+credited to card account and adjusted against the e b
+account (or) de-activation of card till card holder o
+original transaction. tc
+authorization and is not re-activated within 6 O
+Such credits posted to the Card Account –
+months from block placement - For such cases d
+including but not limited to those arising from e
+Reward Points accrued in the card will be ta
+D
 returned goods or services or cancelled
-u. Customers can earn cashback through
-transactions, the Reward Points or cashpoints
-accrued as per product feature will be reduced /
-redemption of reward points/CashPoints towards
-6
-2
-cashback. 0
-reversed / adjusted. 2
-In case of cancellation of E vouchers that were Cashback credits will not be considered as r e b
-o
-availed by redeeming reward points/CashPoints, payment for the last statement. Customers need tc
-O
-the restoration of reward points/CashPoints, if to effect payment towards the previous statement –
-allowed at the discretion of the Bank, would be outstanding. d e
-ta
-allowed at same rate at which the E vouchers v. W.e.f Jan’23 Reward Points earned through D
-0
-were redeemed. transaction having Instant Discount / Cashback 2
-.4
-r. For flight and hotel bookings, Credit Card offered by HDFC Bank will be invalid & debited in n
-o
-members can redeem up to a maximum of 70% 120 days of posting. is r
+nullified. 1
+t
+a
+r
+c
+a
+c
+n
+r
+s
+u
+a
 e
-V
-of the booking value through Reward w. With effect from 1st November 2025, the value
-Points/CashPoints. Rest of the transaction for cashback redemption against the statement
-amount will have to be paid via the same Credit balance will be
-Card limit. This applies to Infinia, Infinia (Metal • 20 paise per point for Money Back Plus, Biz
-Edition), Diners Black Metal Edition, Diners Black Grow, Micro Enterprise Card ,GIGA cards
-cards, BizBlack Metal Card, BizPower, BizGrow,
-Micro Enterprise Card BizFirst, GIGA Business
+c
+d
+t io
+a
+n
+s
+s
+p
+,
+e
+t
+r
+h e
+p ro
+R
+d
+e
+u
+w
+c
+a
+t
+r
+f
+d
+e a
+P
+tu
+o
+re
+in t
+w
+s
+ill
+o
+b
+r
+e
+c a
+re
+s
+d
+h
+u
+p
+c
+o
+e
+in
+d
+t s
+/
+u. Customers can earn cashback through
+n
+.4 2
+o
+redemption of reward points/CashPoints towards is
+reversed / adjusted. r
+e
+cashback. V
+In case of cancellation of E vouchers that were
+Cashback credits will not be considered as
+availed by redeeming reward points/CashPoints,
+payment for the last statement. Customers need
+the restoration of reward points/CashPoints, if
+to effect payment towards the previous statement
+allowed at the discretion of the Bank, would be
+outstanding.
+allowed at same rate at which the E vouchers
+were redeemed. v. W.e.f Jan’23 Reward Points earned through
+transaction having Instant Discount / Cashback
 Page 25 of 50 Back to
 Table of Content
-• 15 paise per point for Money Back, Business business freedom, business gurantee IS
-Money Back, Regalia, Regalia Gold, Regalia 15,000.
-Activ, Business Regalia, Biz Power cards. • The maximum reward points that can be
-earned in a statement cycle for BizBlack
+offered by HDFC Bank will be invalid & debited in Pharmeasy, Pinelabs, Equitas Excite,
+120 days of posting. Equitas Elegance is 25,000.
+w. With effect from 1st November 2025, the value • The Maximum reward points that can be
+for cashback redemption against the statement earned in a statement cycle for solitaire, best
+balance will be price save max walmart, teachers, doctors,
+• 20 paise per point for Money Back Plus, Biz signature, value plus, gold, corporate
+premium, snap deal, business platinum,
+Grow, Micro Enterprise Card ,GIGA cards
+privilege, silver, titanium, all miles, maruti,
+• 15 paise per point for Money Back, Business
+business freedom, business gurantee IS
+Money Back, Regalia, Regalia Gold, Regalia
+15,000.
+Activ, Business Regalia, Biz Power cards.
+• The maximum reward points that can be
 • 10 paise per point for Regalia First, Business
-Metal Card is 1,50,000, BizPower is 60,000,
+earned in a statement cycle for BizBlack
 Regalia First, Biz First cards
-BizGrow is 15,000, BizFirst is 15,000 and
-x. For Closed Cards:
-GIGA Business is 15,000, Micro Enterprise
-• Reward points will be available for
-Card is 5,000
-redemption only for 30 days from the date of
-• For Swiggy HDFC Bank Credit Card, the
-card closure. Any points not redeemed within
-maximum cashback that can be earned in a
-this period will lapse. statement cycle is cash back Rs 3500
-• Reward Points can only be redeemed • For Swiggy Ornge HDFC Bank Credit Card,
-towards products/vouchers via manual the maximum cashback that can be earned in
-redemption process. The completed a statement cycle is Rs 2500
-redemption form must be submitted to the • For Swiggy BLCK HDFC Bank Credit Card
-address specified in the form. the maximum cashback that can be earned in
-a statement cycle is 4000
+Metal Card is 1,50,000, BizPower is 60,000,
+x. For Closed Cards: BizGrow is 15,000, BizFirst is 15,000 and
+• Reward points will be available for GIGA Business is 15,000, Micro Enterprise
+redemption only for 30 days from the date of Card is 5,000
+card closure. Any points not redeemed within • For Swiggy HDFC Bank Credit Card, the
+this period will lapse. maximum cashback that can be earned in a
+• Reward Points can only be redeemed statement cycle is cash back Rs 3500
+• For Swiggy Ornge HDFC Bank Credit Card,
+towards products/vouchers via manual
+the maximum cashback that can be earned in
+redemption process. The completed
+a statement cycle is Rs 2500
+redemption form must be submitted to the
+• For Swiggy BLCK HDFC Bank Credit Card
+address specified in the form.
+the maximum cashback that can be earned in
 • Cashback redemptions is not allowed on
-• For Flipkart cards, the maximum cashback
+a statement cycle is 4000
 closed cards.
-that can be earned under "1% cash back
-y. Fair Usage Policy as of Oct’23:
-category" is Rs.25,000 per month.
-• The maximum reward points that can be
-• (*) applicable only on the spend categories
-earned in a statement cycle for Infinia/infinia
-that does not have an existing Fair Usage
-Metal is 2,00,000.
-Policy
-• The maximum reward points that can be
-J) Other Important Information
-earned in a statement cycle for Diners Black
-a) HDFC Bank UPI RuPay/ UPI RuPay Biz
-Metal Edition, Diners Black Card is 75,000. Credit Card: No physical Credit Card will
-• The maximum reward points that can be be provided for customers who were
-earned in a statement cycle for Regalia Gold, issued with HDFC Bank UPI RuPay/ UPI
-Regalia, Regalia Activ, Business Regalia, RuPay Biz Credit Card/ UPI RuPay Mega
-Diners Privilege, Diners ClubMiles, Diners Saver Credit Card and it will be a virtual
-Premium Card is 50,000. only card. The virtual card details will be
-available in the MyCards platform.
-• The maximum reward points that can be
-Customers can call on the IVR number
-earned in a statement cycle for Regalia First,
-(1860 266 0333) to set the PIN of their
-Business Regalia First is 25,000.
-virtual card.
-• The maximum reward points that can be
-Capital Account transactions outside
-earned in a statement cycle for Money back,
-India such as “Opening of an account
-Money back plus, Diners Rewards, Freedom 6
-with a bank outside India, Investment, 2
+• For Flipkart cards, the maximum cashback
+y. Fair Usage Policy as of Oct’23: that can be earned under "1% cash back
+• The maximum reward points that can be category" is Rs.25,000 per month.
+earned in a statement cycle for Infinia/infinia • (*) applicable only on the spend categories
+Metal is 2,00,000. that does not have an existing Fair Usage
+• The maximum reward points that can be Policy
+earned in a statement cycle for Diners Black J) Other Important Information
+Metal Edition, Diners Black Card is 75,000. a) HDFC Bank UPI RuPay/ UPI RuPay Biz
+• The maximum reward points that can be Credit Card: No physical Credit Card will
+be provided for customers who were
+earned in a statement cycle for Regalia Gold,
+issued with HDFC Bank UPI RuPay/ UPI
+Regalia, Regalia Activ, Business Regalia,
+RuPay Biz Credit Card/ UPI RuPay Mega
+Diners Privilege, Diners ClubMiles, Diners 6
+Saver Credit Card and it will be a virtual 2
 0
-Card, Business Moneyback is 15,000. 2
-setting up of an entity and purchase of r
+Premium Card is 50,000. 2
+only card. The virtual card details will be r
+• The maximum reward points that can be e b
+available in the MyCards platform. o
+earned in a statement cycle for Regalia First, tc
+Customers can call on the IVR number O
+Business Regalia First is 25,000. –
+(1860 266 0333) to set the PIN of their d
 e
-• The maximum reward points that can be Immovable Property” are not allowed/ b o
-tc
-earned in a statement cycle for Tata Neu permitted using HDFC Bank’s Credit O
-–
-Infinity* is 50,000. Card.” d
-e
-• The maximum reward points that can be b) Over Limit Credit Facility & Add- on card ta
+• The maximum reward points that can be virtual card. ta
 D
-earned in a statement cycle for Times facility will not be provided for Micro 0
+earned in a statement cycle for Money back, Capital Account transactions outside 1
 2
-Platinum,Times Titanium, Tata Neu Enterprise Card .4
+Money back plus, Diners Rewards, Freedom India such as “Opening of an account .4
 n
-Plus*,IOCL,IRCTC*,Retailo, Medvol, c) Transactions will be declined for below o
+Card, Business Moneyback is 15,000. with a bank outside India, Investment, o
 is
 r
-Pharmeasy, Pinelabs, Equitas Excite, MCC’s transactions performed in Micro e
+• The maximum reward points that can be setting up of an entity and purchase of e
 V
-Equitas Elegance is 25,000. Enterprise card.
-• The Maximum reward points that can be MCC codes - 3501 to 3834
-earned in a statement cycle for solitaire, best (Hotel/Resorts category)
-price save max walmart, teachers, doctors, MCC codes -
-signature, value plus, gold, corporate 5094/5723/5816/5921/5944/5947/5967/6
-premium, snap deal, business platinum, 051/6211/6540/7011/7012/7273/7800/78
-privilege, silver, titanium, all miles, maruti, 01/7996/8299/8211/8220/8651/9223
+earned in a statement cycle for Tata Neu Immovable Property” are not allowed/
+permitted using HDFC Bank’s Credit
+Infinity* is 50,000.
+Card.”
+• The maximum reward points that can be
+b) Over Limit Credit Facility & Add- on card
+earned in a statement cycle for Times
+facility will not be provided for Micro
+Platinum,Times Titanium, Tata Neu
+Enterprise Card
+Plus*,IOCL,IRCTC*,Retailo, Medvol,
 Page 26 of 50 Back to
 Table of Content
+c) Transactions will be declined for below holders is offered if customer requests for
+MCC’s transactions performed in Micro the same via phone banking. Minimum 4
+Enterprise card. transactions to be completed on the card to
+MCC codes - 3501 to 3834 apply for Priority Pass.
+(Hotel/Resorts category) • Diners Club Credit Cardholders can use
+MCC codes - their credit card to avail lounge access
+5094/5723/5816/5921/5944/5947/5967/6 outside India
+051/6211/6540/7011/7012/7273/7800/78 • Diners Privilege Credit Card customers can
+01/7996/8299/8211/8220/8651/9223 avail international lounge access by
 K) Lounge Access downloading vouchers from SmartBuy on
 Airport Lounge Access within India: meeting quarterly spends criteria. April -
 • Infinia, Infinia (Metal Edition), Diners Black, June'26 spends will be considered for
@@ -2241,213 +2263,215 @@ access from July 1st, 2026. inclusive of taxes. Card validation charges
 • Diners Privilege Credit Card customers can for the lounge will be levied and not
 avail lounge access by downloading reversed.
 vouchers from SmartBuy on meeting • Please ensure the safety of your Priority
-quarterly spends criteria. April - June'26 Pass to avoid misuse. The priority pass is
-spends will be considered for availing lounge not transferable. Bank has the right to
-access from July 1st, 2026. withdraw the Priority Pass membership, or
-• Bank offers complimentary lounge access any other benefit associated with your credit
-through an aggregator and does not take card if your card is closed or remains
-any responsibility towards denial of service inactive for more than 90 days. These
-or quality of service offered at the lounge. charges will be billed on your subsequent
-Airport Lounge Access outside India: statement within 90 days of date of visit and
-• Infinia, Infinia (Metal Edition): this transaction will not accrue Reward
 6
-Complimentary priority pass membership for Points. Currency conversion rate is 2
-0
-Primary and add-on card holders with applicable as on the date of settlement /
-r
-2
+quarterly spends criteria. April - June'26 Pass to avoid misuse. The priority pass is 2 0
+spends will be considered for availing lounge not transferable. Bank has the right to r 2
 e
-unlimited lounge access for priority pass charging. b
-o
-card holder. Complimentary Lounge Access Within India
+access from July 1st, 2026. withdraw the Priority Pass membership, or b o
+• Bank offers complimentary lounge access any other benefit associated with your credit
 tc
 O
-• Regalia Gold, Regalia, Regalia Activ, for BizBlack Metal Card and BizPower:
-d
-–
+through an aggregator and does not take card if your card is closed or remains d –
 e
-Business Regalia and Biz Biz Black Metal Card: Unlimited monthly lounge ta
+any responsibility towards denial of service inactive for more than 90 days. These ta
 D
-Power: Complimentary Priority Pass access eligible on making min one transaction
-0
+or quality of service offered at the lounge. charges will be billed on your subsequent 1
 2
-membership for Primary and Add-on card of any amount in previous month (excluding first .4
+Airport Lounge Access outside India: statement within 90 days of date of visit and .4
 n
-holders is offered if customer requests for month of card issuance) o
+• Infinia, Infinia (Metal Edition): this transaction will not accrue Reward o
 is
-the same via phone banking. Minimum 4 Biz Power: Two complimentary lounge access r e
+Complimentary priority pass membership for Points. Currency conversion rate is r e
 V
-transactions to be completed on the card to per quarter on min spends of Rs.75,000 in
-apply for Priority Pass. previous calendar quarter
-• Diners Club Credit Cardholders can use PhonePe HDFC Bank Ultimo Credit Card – two
-their credit card to avail lounge access complimentary domestic lounge access every
-outside India calendar quarter, additional two complimentary
-• Diners Privilege Credit Card customers can domestic lounge access (excluding first quarter
-avail international lounge access by of card issuance) on min sp
+Primary and add-on card holders with applicable as on the date of settlement /
+unlimited lounge access for priority pass charging.
+card holder. Complimentary Lounge Access Within India
+• Regalia Gold, Regalia, Regalia Activ, for BizBlack Metal Card and BizPower:
+Business Regalia and Biz Biz Black Metal Card: Unlimited monthly lounge
+Power: Complimentary Priority Pass access eligible on making min one transaction
+membership for Primary and Add-on card
 Page 27 of 50 Back to
 Table of Content
-ends of Rs.75,000 in previous calendar quarter. accounts. In case, if any payments are observed
-Following spends will not be eligible for lounge through these accounts, customer may receive a
-access- notice from the Ministry of Home Affairs seeking
-• Cash advances explanation for such payments.
-• Credit card fees or any charges Please select APR calculator from Membership
-• All EMI spends (Easy EMI, Smart EMI/ Dial an kit tab in the below link:
-EMI etc) https://www.hdfc.bank.in/calculators/apr-
-L) Goods and Services Tax (GST): Applicable calculator
-on all Fees, Interest, and other Charges. The N) Most Important Terms and Conditions in
-applicable GST would be dependent on place of Regional Languages
-provision (POP) and place of supply (POS). If
+of any amount in previous month (excluding first In line with RBI mandate, basis the nature and
+month of card issuance) purpose of the transactions carried out on your
+Biz Power: Two complimentary lounge access credit card, customers are advised not to make
+per quarter on min spends of Rs.75,000 in any payments to the credit card through FCRA
+previous calendar quarter accounts. In case, if any payments are observed
+PhonePe HDFC Bank Ultimo Credit Card – two through these accounts, customer may receive a
+complimentary domestic lounge access every notice from the Ministry of Home Affairs seeking
+calendar quarter, additional two complimentary explanation for such payments.
+domestic lounge access (excluding first quarter Please select APR calculator from Membership
+of card issuance) on min sp kit tab in the below link:
+ends of Rs.75,000 in previous calendar quarter. https://www.hdfc.bank.in/calculators/apr-
+Following spends will not be eligible for lounge calculator
+access-
+N) Most Important Terms and Conditions in
+• Cash advances
+Regional Languages
+• Credit card fees or any charges
 Please Visit www.hdfc.bank.in for information on
-POP and POS are in the same state then
+• All EMI spends (Easy EMI, Smart EMI/ Dial an
 MITC in regional languages, Options available
-applicable GST would be CGST and SGST /
+EMI etc)
 1) Hindi 2) Kannada 3) Malayalam 4) Telugu 5)
-UTGST else, IGST. GST For FEE & Charges /
+L) Goods and Services Tax (GST): Applicable
 Tamil 6) Bengali 7) Marathi 8) Gujarati 9) Punjabi
-Interest transactions Billed on statement date will
+on all Fees, Interest, and other Charges. The
 10) Oriya 11) Assamese
-reflect in next month statement. GST levied will
+applicable GST would be dependent on place of
 The Cardmember hereby acknowledges that the
-not be reversed on Any dispute on Fee &
+provision (POP) and place of supply (POS). If
 Most Important Terms and Conditions available
-Charges / interest.
+POP and POS are in the same state then
 in regional languages at www.hdfc.bank.in is the
-M) TDS on withdrawals above Rs 1 crore:
+applicable GST would be CGST and SGST /
 representative text of the English version of the
-TDS@2% is applicable on aggregate cash
+UTGST else, IGST. GST For FEE & Charges /
 Most Important Terms and Conditions.
-withdrawals exceeding Rs 1 Cr from accounts
-and cards, in a FY. Visit www.hdfc.bank.in for The Cardmember agrees and acknowledges that
-details. in the event of any inconsistency between the
-In line with RBI mandate, basis the nature and texts in English and regional languages of the
-purpose of the transactions carried out on your Most Important Terms and Conditions, the text in
-credit card, customers are advised not to make English shall prevail and shall be binding on the
-any payments to the credit card through FCRA Cardmember
+Interest transactions Billed on statement date will
+reflect in next month statement. GST levied will The Cardmember agrees and acknowledges that
+not be reversed on Any dispute on Fee & in the event of any inconsistency between the
+Charges / interest. texts in English and regional languages of the
+M) TDS on withdrawals above Rs 1 crore: Most Important Terms and Conditions, the text in
+TDS@2% is applicable on aggregate cash English shall prevail and shall be binding on the
+withdrawals exceeding Rs 1 Cr from accounts Cardmember
+and cards, in a FY. Visit www.hdfc.bank.in for
+details.
 Customer Compensation Policy is displayed on the bank website under Our Corporate
 Commitment > Citizens Charter > Customer Compensation Policy > Credit Cards
 For any sales queries on mis-selling / harassment / complaints, please write to
-cardsalescomplaint@hdfc.bank.in or call at 044 – 61084900
-For Credit Card services like Checking Your Reward Points/CashPoints, Converting Eligible
-Spends to EMI and Reporting Credit Card Disputes through SMS, please send an SMS to
-7308080808.
-There are no pre-defined keywords and you can type your own query to use this facility.
-PHONEBANKING NUMBERS
-6
-1800 1600 / 1800 2600 If you are not in India: +91 22 61606160 2 0
+cardsalescomplaint@hdfc.bank.in or call at 044 – 61084900 6
 2
-If you don’t wish to be called about our products and services, kindly login to our website: r e
-b
-www.hdfc.bank.in and register yourself in our Don’t call Registration option. Card account levied with o tc
-O
-late payment charges in the latest generated statement will be exempted from the cash processing
-–
-fee. d
-e
-Non-Performing Asset (NPA) in the course of the
-ta
-D
-O) Additional Schedule - Income
-conduct of the accounts. 0 2
-Recognition, Asset Classification and .4
-Provisioning pertaining to Advances- Also understand that loan account referred n
-o
-herein shall be applicable to both the credit card is
-Clarifications (IRACP) r
-e
-and/or any other additional loan that may avail V
-With reference to the Credit Card application
-from the bank based on the credit card if the
-submitted by me/by us, l/we confirm having
-application is approved.
-understood the following concepts and illustrative
-(The additional loans would be applicable for
-examples (as detailed below) related to due
-cards issued to individual only & subject to
-dates, classification of my/our Card/loan
-certain eligibility criteria and includes loans given
-accounts as Special Mention Account (SMA)/
-Page 28 of 50 Back to
-Table of Content
-within the credit card sanctioned limit or as a Outstanding in the Credit card account or
-separate facility based on credit card) Additional Loan thereon (For credit card
-Concepts / Clarifications / Illustrative dues referred hereinto is the Minimum
-Examples Amount Due as mentioned in the card
-Dues: mean, the principal/ interest/ any charges statement)
-levied on the loan account which are payable Basis for classification - Principal
-SMA Sub-
-within the period stipulated as per the terms of or interest payment or any other
-categories
-sanction of the credit facility/payment due date amount wholly or partly overdue
-mentioned in the monthly statement.
-SMA-0 Up to 30 days
-Overdue: Means, the principal interest/ any
-SMA-1 > 30 days and up to 60 days
-charges levied on the loan account which are
-SMA-2 > 60 days and up to 90 days
-payable but have not been paid within the period
-stipulated as per the terms of sanction of the Non-performing Asset: Non-Performing Asset
-credit facility. In other words, any amount due to (NPA) is a loan or an advance where: A term loan
-the bank under any credit facility is 'overdue' if it where interest and/ or instalment of principal
-is not paid on the due date fixed by the bank. remains overdue for a period of more than 90
-Appropriation of payments: Payments days, A credit card account will be treated as
-received against the Cardmember’s card non-performing asset if the minimum amount
-outstanding will be adjusted against all pre- due, as mentioned in the statement, is not paid
-closure, GST, fees and charges, EMI, cash fully within 90 days from the payment due date
-advances and retail purchases in that order. mentioned in the statement.
-If in any loan account as on 01.02.21 there are Illustrative movement of an account to SMA
-no over dues and an amount of ₹X is due for category to NPA category based on delay 1 non-
-payment towards principal instalment / interest / payment of dues and subsequent upgradation to
-charges, any payment being credited on or after Standard category during End of Day (EOD)
-01.02.21 in the loan account will be used to pay process (considering February as a non-leap
-off the dues outstanding on 01.02.21. year month): Dues referred hereinto is the
-Minimum Amount Due/ EMl amount as
-Assuming that nothing is paid or there is partial
-mentioned in the loan statement.
-payment (₹Y) of dues during February month, the
-overdue as on 01.03.21 will be ₹X-Y. DISCLOSURE ON REVENUE SHARING
-Additionally, an amount of ₹Z becomes due as on BETWEEN HDFC BANK AND THE
-01.03.21, Now any payment/ partial payment into COBRANDING PARTNER ENTITY
-the account on or after 01.03.21 will be first The arrangement between HDFC Bank and its
-utilized to pay off the partial due of 01.02.21 (₹X co-brand partners for issuance of the co-branded
-- ₹Y) If there is more recovery than the ₹X - ₹Y. credit card may involve sharing of revenues in
-then. After recovering dues of 01.02.21, the respect of the relevant co-brand cards, between
-6
-remaining amount will be treated as recovery HDFC Bank and the relevant co-brand partner. 2
 0
+For Credit Card services like Checking Your Reward Points/CashPoints, Converting Eligible 2
+r
+Spends to EMI and Reporting Credit Card Disputes through SMS, please send an SMS to e b
+o
+7308080808. tc
+O
+There are no pre-defined keywords and you can type your own query to use this facility. –
+d
+e
+PHONEBANKING NUMBERS ta
+D
+1800 1600 / 1800 2600 If you are not in India: +91 22 61606160 1
 2
-towards due of 01.03.21. The typical manner of revenue sharing under the
+.4
+If you don’t wish to be called about our products and services, kindly login to our website:
+n
+o
+www.hdfc.bank.in and register yourself in our Don’t call Registration option. Card account levied with is
 r
 e
-Age of oldest Dues: The age of oldest dues is various co-brand arrangements of HDFC Bank is b o
-tc
-reckoned in days from the date on which the set out below: O
-–
-oldest payment is due and continues to remain • Membership Fee: HDFC Bank may make d
-e
-unpaid in the aforesaid illustration, if the Dues payment of a certain percentage of the realised ta
-D
-relating to 1st Feb’21 remain unpaid till 01.03.21, membership fee applicable on the co-branded 0
-2
-the age of the oldest dues is reckoned as 29 days credit card to the co-brand partner; .4
-n
-on 02.03.21. o
-• Annual fee: HDFC Bank may make payment of is
-Classification as Special Mention Account r e
-a certain percentage of the annual fee as V
-(SMA) and Non-Performing Asset (NPA)
-applicable to the co-branded credit card realised
-Lending institutions will recognize the incipient
-by HDFC Bank to the co-brand partner;
-stress in loan accounts, immediately on Default,
-• Percentage of spends: HDFC Bank may make
-by classifying them as Special Mention Accounts
-payment of a certain percentage of the spends
+late payment charges in the latest generated statement will be exempted from the cash processing V
+fee.
+With reference to the Credit Card application
+O) Additional Schedule - Income
+submitted by me/by us, l/we confirm having
+Recognition, Asset Classification and
+understood the following concepts and illustrative
+Provisioning pertaining to Advances-
+examples (as detailed below) related to due
+Clarifications (IRACP)
+dates, classification of my/our Card/loan
+Page 28 of 50 Back to
+Table of Content
+accounts as Special Mention Account (SMA)/ relating to 1st Feb’21 remain unpaid till 01.03.21,
+Non-Performing Asset (NPA) in the course of the the age of the oldest dues is reckoned as 29 days
+conduct of the accounts. on 02.03.21.
+Also understand that loan account referred Classification as Special Mention Account
+herein shall be applicable to both the credit card (SMA) and Non-Performing Asset (NPA)
+and/or any other additional loan that may avail Lending institutions will recognize the incipient
+from the bank based on the credit card if the stress in loan accounts, immediately on Default,
+application is approved. by classifying them as Special Mention Accounts
 (SMA) The basis of classification of SMA / NPA
-made using the co-brand credit cards to the co-
+(The additional loans would be applicable for
 Category shall be as follows:
-brand partner
+cards issued to individual only & subject to
+certain eligibility criteria and includes loans given
+Outstanding in the Credit card account or
+within the credit card sanctioned limit or as a
+Additional Loan thereon (For credit card
+separate facility based on credit card)
+dues referred hereinto is the Minimum
+Concepts / Clarifications / Illustrative Amount Due as mentioned in the card
+Examples statement)
+Dues: mean, the principal/ interest/ any charges Basis for classification - Principal
+SMA Sub-
+levied on the loan account which are payable or interest payment or any other
+categories
+within the period stipulated as per the terms of amount wholly or partly overdue
+sanction of the credit facility/payment due date
+SMA-0 Up to 30 days
+mentioned in the monthly statement.
+SMA-1 > 30 days and up to 60 days
+Overdue: Means, the principal interest/ any
+SMA-2 > 60 days and up to 90 days
+charges levied on the loan account which are
+payable but have not been paid within the period Non-performing Asset: Non-Performing Asset
+stipulated as per the terms of sanction of the (NPA) is a loan or an advance where: A term loan
+credit facility. In other words, any amount due to where interest and/ or instalment of principal
+the bank under any credit facility is 'overdue' if it remains overdue for a period of more than 90
+is not paid on the due date fixed by the bank. days, A credit card account will be treated as
+Appropriation of payments: Payments non-performing asset if the minimum amount
+received against the Cardmember’s card due, as mentioned in the statement, is not paid
+outstanding will be adjusted against all pre- fully within 90 days from the payment due date
+closure, GST, fees and charges, EMI, cash mentioned in the statement.
+advances and retail purchases in that order. Illustrative movement of an account to SMA
+If in any loan account as on 01.02.21 there are category to NPA category based on delay 1 non-
+no over dues and an amount of ₹X is due for payment of dues and subsequent upgradation to
+payment towards principal instalment / interest / Standard category during End of Day (EOD)
+charges, any payment being credited on or after process (considering February as a non-leap
+6
+01.02.21 in the loan account will be used to pay year month): Dues referred hereinto is the 2
+0
+off the dues outstanding on 01.02.21. Minimum Amount Due/ EMl amount as
+r
+2
+e
+Assuming that nothing is paid or there is partial mentioned in the loan statement. b o
+tc
+payment (₹Y) of dues during February month, the O
+DISCLOSURE ON REVENUE SHARING
+–
+overdue as on 01.03.21 will be ₹X-Y.
+BETWEEN HDFC BANK AND THE d
+e
+Additionally, an amount of ₹Z becomes due as on COBRANDING PARTNER ENTITY ta
+D
+01.03.21, Now any payment/ partial payment into 1
+The arrangement between HDFC Bank and its 2
+the account on or after 01.03.21 will be first
+.4
+co-brand partners for issuance of the co-branded n
+utilized to pay off the partial due of 01.02.21 (₹X credit card may involve sharing of revenues in o is
+r
+- ₹Y) If there is more recovery than the ₹X - ₹Y. e
+respect of the relevant co-brand cards, between V
+then. After recovering dues of 01.02.21, the
+HDFC Bank and the relevant co-brand partner.
+remaining amount will be treated as recovery
+The typical manner of revenue sharing under the
+towards due of 01.03.21.
+various co-brand arrangements of HDFC Bank is
+Age of oldest Dues: The age of oldest dues is set out below:
+reckoned in days from the date on which the
+• Membership Fee: HDFC Bank may make
+oldest payment is due and continues to remain
+payment of a certain percentage of the realised
+unpaid in the aforesaid illustration, if the Dues
 Page 29 of 50 Back to
 Table of Content
+membership fee applicable on the co-branded
+credit card to the co-brand partner;
+• Annual fee: HDFC Bank may make payment of
+a certain percentage of the annual fee as
+applicable to the co-branded credit card realised
+by HDFC Bank to the co-brand partner;
+• Percentage of spends: HDFC Bank may make
+payment of a certain percentage of the spends
+made using the co-brand credit cards to the co-
+brand partner
 6
 2
 0
@@ -2463,7 +2487,7 @@ d
 e
 ta
 D
-0
+1
 2
 .4
 n
@@ -2545,7 +2569,7 @@ d
 e
 Over dues ta
 D
-l/we also understand that the aforesaid few examples are illustrative and not exhaustive in nature covering 0
+l/we also understand that the aforesaid few examples are illustrative and not exhaustive in nature covering 1
 2
 common scenarios, and that, the IRACP norms and clarifications provided by RBI on the subjects referred
 .4
@@ -2610,7 +2634,7 @@ H) Disclosure ..................................................................
 I) Reward Points ...................................................................................................................................... 12
 ta
 D
-J) Goods and Services Tax (GST) .......................................................................................................... 13 0
+J) Goods and Services Tax (GST) .......................................................................................................... 13 1
 2
 K) Tap and Pay ........................................................................................................................................ 13
 .4
@@ -2644,7 +2668,7 @@ d
 e
 ta
 D
-0
+1
 2
 .4
 n

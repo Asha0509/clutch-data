@@ -924,7 +924,6 @@ Trade & Forex
  BXP - Online Trade Portal
 Loans & Finance 
  View all Business Loans
- Professional Loan
  Loan Against Property
  Business Loan for Women
  Working Capital Loan
@@ -935,6 +934,8 @@ Loans & Finance
  Tractor Loan
  Agri Infra Funds Scheme
  ECLGS
+ ECLGS
+ Professional Loan
  Startups
  Liquidity Management
  Startup Working Capital
@@ -1404,7 +1405,7 @@ Reward Points
 on UPI Spends
 Already have the FIRST Millennia Credit Card?
  Activate UPI Now
- FIRST Millennia Credit Card – lifetime free credit card for everyday rewards & perks
+ FIRST Millennia Credit Card – a lifetime-free credit card for everyday rewards & perks
  Step into a world of exciting rewards with the FIRST Millennia Credit Card. Designed for trendsetters and young earners, this lifetime-free card turns your shopping, dining, and online purchases into exciting rewards. With exclusive lifestyle perks like 25% off on movie tickets, fuel surcharge waiver and merchant offers all year long, make your everyday spending smarter, simpler, and more rewarding.
  Eligibility: Annual income of ₹3 lakhs or more
  Exciting welcome offers
@@ -1850,7 +1851,6 @@ Donate to PMNRF
 Cyber Security Awareness
 UPI-Help
 Emerging Bankers Program
-FIRST LEAP Program
 Elevate Program
 RBI Retail Direct - Investment in Government Securities
  Follow Us
