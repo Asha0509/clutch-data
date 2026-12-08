@@ -24,10 +24,12 @@ import asyncio
 import datetime as dt
 import hashlib
 import io
+import ipaddress
 import json
 import pathlib
 import random
 import re
+import socket
 import sys
 import urllib.robotparser
 from html.parser import HTMLParser
@@ -42,6 +44,7 @@ UA = "ClutchCatalogueBot/0.1 (+https://github.com/Asha0509/clutch-data)"
 MAX_IN_FLIGHT = 8
 DELAY = (2.0, 5.0)
 RETRIES = 3
+MAX_BYTES = 30_000_000
 
 # Hosts the daily CI crawl can't reach. Crawl them with --hosts from India.
 LOCAL_ONLY = {
@@ -233,6 +236,31 @@ def real_changes(old, new, snapshots):
     return out
 
 
+async def public_only(request):
+    """Refuse plain http and private addresses, on every redirect too: snapshots are public."""
+    host = request.url.host
+    # ponytail: the name is looked up again to connect, so a site that changes its
+    # DNS in between gets through. Connect to the checked address if that matters.
+    try:
+        found = await asyncio.get_running_loop().getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+    except OSError as e:
+        raise httpx.ConnectError(str(e), request=request) from e
+    if request.url.scheme != "https" or not all(ipaddress.ip_address(a[4][0]).is_global for a in found):
+        raise httpx.UnsupportedProtocol(f"not a public https address: {host}", request=request)
+
+
+async def fetch(client, url, headers=None):
+    """GET that gives up on a huge answer instead of filling the memory."""
+    async with client.stream("GET", url, headers=headers) as r:
+        body = bytearray()
+        async for chunk in r.aiter_bytes():
+            body += chunk
+            if len(body) > MAX_BYTES:
+                raise httpx.DecodingError("answer too large", request=r.request)
+        head = [(k, v) for k, v in r.headers.multi_items() if k.lower() not in ("content-encoding", "content-length", "transfer-encoding")]
+        return httpx.Response(r.status_code, headers=head, content=bytes(body), request=r.request)
+
+
 class Polite:
     """One request at a time per host, with a random gap; robots.txt per host."""
 
@@ -245,7 +273,7 @@ class Polite:
         if host not in self.robots:
             rp = urllib.robotparser.RobotFileParser()
             try:
-                r = await self.client.get(f"{scheme}://{host}/robots.txt")
+                r = await fetch(self.client, f"{scheme}://{host}/robots.txt")
                 rp.parse(r.text.splitlines() if r.status_code == 200 else [])
             except httpx.HTTPError:
                 rp.parse([])
@@ -264,7 +292,7 @@ class Polite:
             try:
                 for attempt in range(RETRIES):
                     try:
-                        r = await self.client.get(url, headers=headers)
+                        r = await fetch(self.client, url, headers)
                         if r.status_code < 500 and r.status_code != 429:
                             return r
                     except httpx.HTTPError:
@@ -367,7 +395,8 @@ def main():
     limits = httpx.Limits(max_connections=MAX_IN_FLIGHT)
     async def run():
         async with httpx.AsyncClient(
-            headers={"User-Agent": UA}, follow_redirects=True, timeout=30, limits=limits
+            headers={"User-Agent": UA}, follow_redirects=True, timeout=30, limits=limits,
+            event_hooks={"request": [public_only]},
         ) as client:
             return await crawl(urls, state, client)
 
