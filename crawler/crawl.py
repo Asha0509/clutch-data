@@ -32,6 +32,7 @@ import sys
 import urllib.robotparser
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
+from xml.etree import ElementTree
 
 import httpx
 
@@ -58,8 +59,9 @@ PDFS_CRAWLABLE = {"www.au.bank.in"}
 
 
 def sources():
-    """Every source URL cited anywhere in catalogue/."""
-    urls = set()
+    """Every source URL cited anywhere in catalogue/, and the announcement pages."""
+    lines = (ROOT / "crawler/announcements.txt").read_text(encoding="utf-8").splitlines()
+    urls = {x.strip() for x in lines if x.strip() and not x.startswith("#")}
 
     def walk(x):
         if isinstance(x, dict):
@@ -103,7 +105,27 @@ class _Text(HTMLParser):
             self.out.append(data)
 
 
+# RBI's feeds cover all of banking: keep what touches cards and payments.
+_PAYMENTS = re.compile(
+    r"\b(cards?|upi|prepaid|wallets?|digital payments?|payment systems?|e-?mandates?|recurring|tokeni[sz]ation|"
+    r"authentication|card networks?|merchant discount)\b",
+    re.I,
+)
+
+
+def feed_text(body: bytes) -> str:
+    """Date, title and link of each matching item of an RSS feed."""
+    get = lambda i, tag: re.sub(r"\s+", " ", i.findtext(tag) or "").strip()
+    return "\n".join(
+        f"{get(i, 'pubDate')} | {get(i, 'title')} | {get(i, 'link')}"
+        for i in ElementTree.fromstring(body.strip()).iter("item")
+        if _PAYMENTS.search(get(i, "title"))
+    )
+
+
 def to_text(body: bytes, content_type: str) -> str:
+    if b"<rss" in body[:500]:
+        return feed_text(body)
     if "pdf" in content_type or body[:5] == b"%PDF-":
         import pdfplumber
 

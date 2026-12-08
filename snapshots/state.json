@@ -47,6 +47,22 @@
   "length": 39692,
   "sha256": "a4b51faed9ccc5a5406d03ad95b00448dc43f7b25d42ca6ea9dccd7f17278330"
  },
+ "https://rbi.org.in/notifications_rss.xml": {
+  "checked_at": "2026-12-08",
+  "etag": "W/\"7496449a2c87dd1:0\"",
+  "file": "text/rbi.org.in-9366636a0f.txt",
+  "last_modified": "Tue, 08 Dec 2026 15:55:52 GMT",
+  "length": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "https://rbi.org.in/pressreleases_rss.xml": {
+  "checked_at": "2026-12-08",
+  "etag": "W/\"c4f8469a2c87dd1:0\"",
+  "file": "text/rbi.org.in-52878bf699.txt",
+  "last_modified": "Tue, 08 Dec 2026 15:55:52 GMT",
+  "length": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
  "https://www.americanexpress.com/content/dam/amex/in/benefits/Membership_Rewards_Terms_Others.pdf": {
   "checked_at": "2026-12-08",
   "etag": null,
@@ -1193,8 +1209,16 @@
   "length": 12761,
   "sha256": "c9b714d9486b7ed2156063466b2db001e1d63d44e2e8e196a49b68878a042f53"
  },
+ "https://www.sbicard.com/en/customer-notices.page": {
+  "checked_at": "2026-12-08",
+  "etag": null,
+  "file": "text/www.sbicard.com-65b5899fae.txt",
+  "last_modified": null,
+  "length": 37368,
+  "sha256": "36b0b06faa5f8c331fbbb772c22244137d5dd562110cb4fe469d38129317108c"
+ },
  "https://www.sbicard.com/en/faq/cashback-sbi-card-faq.page": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-ddc10b054e.txt",
   "last_modified": null,
@@ -1202,7 +1226,7 @@
   "sha256": "383bc1e3655744777f8f3992739f2c9dd6e04d42ce1d076a83305a706d6b72ea"
  },
  "https://www.sbicard.com/en/most-important-terms-and-conditions.page": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-129abddea6.txt",
   "last_modified": null,
@@ -1210,7 +1234,7 @@
   "sha256": "4571679f60c8f1ded9c643d2cab9908e667cf75d3c7385ca8ce0f6af3a03f80b"
  },
  "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-599c6223bc.txt",
   "last_modified": null,
@@ -1218,7 +1242,7 @@
   "sha256": "2662f0d9f296011d2fcd02f40bdc8c1c9e919ae92b4107df1919b62563b180f1"
  },
  "https://www.sbicard.com/en/personal/credit-cards/lifestyle/sbi-card-elite.page": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-5390bfb1a3.txt",
   "last_modified": null,
@@ -1226,7 +1250,7 @@
   "sha256": "64dd4597ce0cffe5962d1fff838df3d930f43b8929a1c3e0e907d96c439190e4"
  },
  "https://www.sbicard.com/en/personal/credit-cards/rewards/cashback-sbi-card.page": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-fcb24fd5c5.txt",
   "last_modified": null,
@@ -1234,7 +1258,7 @@
   "sha256": "47107482b961382c13af9f153cd9a70fa4a0aa81eefb001e0ea031a33e405b1a"
  },
  "https://www.sbicard.com/en/personal/offer/amazon-nov26.page": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-c83e5b7311.txt",
   "last_modified": null,
@@ -1242,15 +1266,15 @@
   "sha256": "8ec3d6e3ff2e86aaf15ffe033af7cc3eb924f121ad7fc18dad31f2f3ca5a40ed"
  },
  "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-bc7369355b.txt",
   "last_modified": null,
-  "length": 17169,
-  "sha256": "53f338cfe6b8cb80307740f3d54bc385dace94e7efd613d0d449b69785db0515"
+  "length": 17264,
+  "sha256": "a439a378d57f58fef67b4419f60c202f6125a2c03b1f78e7060482c4630ca078"
  },
  "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-6809543678.txt",
   "last_modified": null,
@@ -1258,7 +1282,7 @@
   "sha256": "b46c8db579ae49c610aa4394cdbb7246abe5f46d54d66be57578e1254f593112"
  },
  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/bpcl-sbi-card-octane.json": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-d0ff94ecd8.txt",
   "last_modified": "Fri, 03 Jul 2026 14:12:27 GMT",
@@ -1266,7 +1290,7 @@
   "sha256": "967204b96be9fdca188bcca779c38e21decf131bf08abf5f228f22fb76318af3"
  },
  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-1325c36751.txt",
   "last_modified": "Mon, 06 Jul 2026 08:17:29 GMT",
@@ -1274,14 +1298,14 @@
   "sha256": "3a885e263b5bd74ec7b6452320fd4b22c5251db88a6ada06d7a8bb173f770524"
  },
  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simplyclick-sbi-card.json": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-b836dd02ec.txt",
   "last_modified": "Thu, 08 Oct 2026 10:05:02 GMT",
   "sha256": "45984df1c8ac15dcc1d75221b54c666bae0c264f3f22fbad604909a598e50968"
  },
  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/Shop-Smile-TC-updated.pdf": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-fcf039828c.txt",
   "last_modified": "Wed, 23 Sep 2026 11:26:03 GMT",
@@ -1289,21 +1313,21 @@
   "sha256": "65340953992756756ede0931cc6007fe3a0d6919f617787cfc52e4ff2e65eafe"
  },
  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplyClick-TnC.pdf": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-f358ab8bff.txt",
   "last_modified": "Wed, 29 Jul 2026 04:43:28 GMT",
   "sha256": "0b0034175ff14f521b13442e5ccc3a899ef7fe41a53e1af4850a2503ad1075a6"
  },
  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-ae5e7e6ead.txt",
   "last_modified": "Thu, 26 Feb 2026 13:00:00 GMT",
   "sha256": "a2dd4a247f793c37401d77ab03c5a72456b9ecfaaf7aaf9e54e5340276ca1a72"
  },
  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-16d4285843.txt",
   "last_modified": "Wed, 07 Oct 2026 07:19:50 GMT",
@@ -1311,14 +1335,14 @@
   "sha256": "54fd41b8d18cfad569d382547c7c731425cae2c673b921494403c813670d962b"
  },
  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/cashback-tnc-ekit.pdf": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-2118dfe9a0.txt",
   "last_modified": "Tue, 13 Oct 2026 03:09:48 GMT",
   "sha256": "e16c9fd2b52d4297de992254a6db9b4c2774c450442bfccf75776d4ea86bd35d"
  },
  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-card-elite/elite-terms-and-conditions-2016.pdf": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-08",
   "etag": null,
   "file": "text/www.sbicard.com-ce2cd5ab41.txt",
   "last_modified": "Tue, 13 Oct 2026 11:19:09 GMT",
