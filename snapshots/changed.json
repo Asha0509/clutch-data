@@ -1,7 +1,10 @@
 {
  "date": "2026-12-09",
  "changed": [],
- "noise": [],
+ "noise": [
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card"
+ ],
  "failed": [],
  "total": 143
 }
