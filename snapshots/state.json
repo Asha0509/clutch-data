@@ -47,6 +47,14 @@
   "length": 39743,
   "sha256": "82379bd502f9188faa87b94dffa542d211efdc8d7798fe73b4c78b918e9c0e2f"
  },
+ "https://images.kotak.com/bank/mailers/2026/files/811_GSFC_Jul_26.pdf": {
+  "checked_at": "2026-12-09",
+  "etag": "\"58945-660ee4b2d3200\"",
+  "file": "text/images.kotak.com-f363e98b26.txt",
+  "last_modified": "Mon, 23 Nov 2026 09:34:00 GMT",
+  "length": 16901,
+  "sha256": "39aa3a65117f487771777aca8e56b00c4404ca0464675d90787f57be0d248d51"
+ },
  "https://rbi.org.in/notifications_rss.xml": {
   "checked_at": "2026-12-08",
   "etag": "W/\"39d99325087dd1:0\"",
@@ -1226,7 +1234,7 @@
   "sha256": "8b5ee4a9d1f69f45f7b0fca47e932b18afd69fc41f9abcdabff83298706c1586"
  },
  "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd": {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-09",
   "etag": null,
   "file": "text/www.kotak811.bank.in-872484d40f.txt",
   "last_modified": null,
@@ -1234,12 +1242,20 @@
   "sha256": "b16e2d7ab28c3df3a8ec6b4a1490958731a01ade033e9630b456f945c82dc1cb"
  },
  "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd/terms-and-conditions": {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-09",
   "etag": null,
   "file": "text/www.kotak811.bank.in-d3c33de130.txt",
   "last_modified": null,
   "length": 12761,
   "sha256": "c9b714d9486b7ed2156063466b2db001e1d63d44e2e8e196a49b68878a042f53"
+ },
+ "https://www.kotak811.bank.in/debit-cards/811-debit-card": {
+  "checked_at": "2026-12-09",
+  "etag": null,
+  "file": "text/www.kotak811.bank.in-4e8e21d290.txt",
+  "last_modified": null,
+  "length": 7937,
+  "sha256": "fec6b9eca4f315cf8eedad11dfd029dcb20c80b92b9b4a591efd1d15a32015a9"
  },
  "https://www.sbicard.com/en/customer-notices.page": {
   "checked_at": "2026-12-08",

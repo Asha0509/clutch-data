@@ -1,6 +1,6 @@
 {
- "version": "2026.12.04-7",
- "generated_at": "2026-12-04T08:46:30Z",
+ "version": "2026.12.09-1",
+ "generated_at": "2026-12-09T09:17:26Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -8750,6 +8750,54 @@
    ]
   },
   {
+   "id": "kotak-811-debit",
+   "kind": "debit",
+   "bank": "Kotak Mahindra Bank",
+   "name": "811 Debit Card",
+   "networks": [],
+   "fee": {
+    "annual_inr": 399,
+    "source": {
+     "url": "https://images.kotak.com/bank/mailers/2026/files/811_GSFC_Jul_26.pdf",
+     "verified_at": "2026-12-09"
+    }
+   },
+   "earn": [],
+   "forex_markup_pct": 3.5,
+   "benefits": [
+    {
+     "id": "kotak-811-debit-card-cover",
+     "kind": "insurance",
+     "title": "Card protection cover",
+     "detail": "Card Protection Liability Cover up to ₹2.5 lakh",
+     "source": {
+      "url": "https://www.kotak811.bank.in/debit-cards/811-debit-card",
+      "verified_at": "2026-12-09"
+     }
+    },
+    {
+     "id": "kotak-811-debit-purchase-cover",
+     "kind": "insurance",
+     "title": "Purchase protection",
+     "detail": "Purchase Protection Cover up to ₹50,000",
+     "source": {
+      "url": "https://www.kotak811.bank.in/debit-cards/811-debit-card",
+      "verified_at": "2026-12-09"
+     }
+    }
+   ],
+   "source": {
+    "url": "https://www.kotak811.bank.in/debit-cards/811-debit-card",
+    "verified_at": "2026-12-09"
+   },
+   "sources": [
+    {
+     "url": "https://images.kotak.com/bank/mailers/2026/files/811_GSFC_Jul_26.pdf",
+     "verified_at": "2026-12-09"
+    }
+   ]
+  },
+  {
    "id": "kotak-811",
    "bank": "Kotak Mahindra Bank",
    "name": "811 #DreamDifferent",
@@ -15726,5 +15774,6 @@
    }
   }
  ],
- "changes": []
+ "changes": [],
+ "updates": []
 }
