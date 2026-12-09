@@ -113,3 +113,8 @@ sources by `validate_numbers.py` and reviewed in a PR.
 | YES Kiwi (card) | **Validator: no snapshot** for its 3 PDFs (key fact statement, MITC, Klick user guide) | YES blocks the crawler and the manual capture didn't include these PDFs. Capture them in the user's browser |
 
 Also fixed: `validate_numbers.py` with no arguments checked nothing and printed OK; it now checks every record. CI runs it on pushes to main as well as PRs.
+
+## Kotak 811 Debit Card (2026-12-09)
+- The virtual card is free; only the physical card costs ₹399 a year. The catalogue has one fee, so virtual-only users see a fee they never pay.
+- Network and fuel surcharge: not stated on Kotak's pages; left out.
+- The ₹100 a month activation voucher (first 3 months of a new card) is left out: new cards only.
