@@ -41,6 +41,8 @@ jobs:
           git add snapshots
           git diff --cached --quiet && exit 0
           git commit -q -m "crawl: $(date -u +%F)"
+          # Someone may have pushed while the crawl ran: replay on top, today's snapshots win.
+          git pull -q --rebase -X theirs
           git push -q
           if [ "$(jq '.changed | length' snapshots/changed.json)" -gt 0 ]; then
             git push -q --force origin "HEAD:refs/heads/changes/$(date -u +%F)" # a bookmark; a second run that day moves it
