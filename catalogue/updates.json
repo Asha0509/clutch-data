@@ -441,5 +441,40 @@
       "url": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
       "verified_at": "2026-12-08"
     }
+  },
+  {
+    "id": "axis-atlas-fee-2027-07",
+    "bank": "Axis Bank",
+    "title": "Axis Atlas: annual fee doubles to ₹10,000",
+    "summary": "From 1 July 2027 the annual fee is ₹10,000 plus taxes. A renewal before 1 July 2027 still pays ₹5,000.",
+    "topic": "fees",
+    "card_ids": [
+      "axis-atlas"
+    ],
+    "published": "2026-12-09",
+    "effective": "2027-07-01",
+    "before": "₹5,000 + taxes",
+    "after": "₹10,000 + taxes",
+    "source": {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf",
+      "verified_at": "2026-12-09"
+    }
+  },
+  {
+    "id": "axis-atlas-miles-2027-01",
+    "bank": "Axis Bank",
+    "title": "Axis Atlas: miles transfer rates change",
+    "summary": "From 1 January 2027: Group A partners 2 EDGE Miles = 1 partner mile, Group B 1 EDGE Mile = 1 partner mile.",
+    "topic": "rewards",
+    "card_ids": [
+      "axis-atlas"
+    ],
+    "published": "2026-12-09",
+    "effective": "2027-01-01",
+    "after": "Group A 2:1, Group B 1:1",
+    "source": {
+      "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf",
+      "verified_at": "2026-12-09"
+    }
   }
 ]
