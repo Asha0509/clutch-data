@@ -1,10 +1,5 @@
 {
  "date": "2026-12-09",
  "new": {},
- "failed": [
-  {
-   "url": "https://www.federal.bank.in/credit-cards",
-   "error": "no card links: page changed or blocked"
-  }
- ]
+ "failed": []
 }

@@ -1,25 +1,7 @@
 {
- "date": "2026-12-08",
- "changed": [
-  "https://gokiwi.in/rewards-policy-v2/",
-  "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
-  "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
-  "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
-  "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
-  "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
-  "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
-  "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
-  "https://www.axis.bank.in/cards/credit-card/rupay-credit-card",
-  "https://www.hdfc.bank.in/important-messages",
-  "https://www.icici.bank.in/about-us/notice-board",
-  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf",
-  "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
-  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html"
- ],
- "noise": [
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card"
- ],
+ "date": "2026-12-09",
+ "changed": [],
+ "noise": [],
  "failed": [],
- "total": 141
+ "total": 143
 }
