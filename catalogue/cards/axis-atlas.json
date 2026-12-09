@@ -5,6 +5,7 @@
   "networks": [
     "visa"
   ],
+  "effective_to": "2027-06-30",
   "fee": {
     "annual_inr": 5000,
     "joining_inr": 5000,
@@ -78,6 +79,7 @@
     "9402"
   ],
   "milestone_excluded_mcc": [
+    "4784",
     "4814",
     "4900",
     "5541",

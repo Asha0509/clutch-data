@@ -118,3 +118,8 @@ Also fixed: `validate_numbers.py` with no arguments checked nothing and printed 
 - The virtual card is free; only the physical card costs ₹399 a year. The catalogue has one fee, so virtual-only users see a fee they never pay.
 - Network and fuel surcharge: not stated on Kotak's pages; left out.
 - The ₹100 a month activation voucher (first 3 months of a new card) is left out: new cards only.
+
+## IndusInd fuel and transport fees (2026-12-09)
+From 15 June 2026: "1% Fee + GST on cumulative fuel transactions exceeding" ₹30,000 a statement cycle (Legend, Platinum RuPay), and on transport
+(MCC 4111, 4112, 4784, 4131) "exceeding ₹40,000". The MITC doesn't say whether the 1% is on the whole cycle's spend or only the part above the limit,
+so these are not in the card rules (shown in the feed only). Source: MITC_Premium.pdf.

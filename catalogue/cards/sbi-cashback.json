@@ -149,6 +149,23 @@
         "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
         "verified_at": "2026-12-01"
       }
+    },
+    {
+      "mccs": [
+        "5172",
+        "5541",
+        "5542",
+        "5983"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 50000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all fuel once it passes ₹50,000 in a cycle",
+      "source": {
+        "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+        "verified_at": "2026-12-09"
+      }
     }
   ],
   "fuel_waiver": {
