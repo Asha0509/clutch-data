@@ -1,0 +1,20 @@
+# Each bank's "all cards" page. The daily crawl keeps the card links on each one
+# (snapshots/listings.json) and reports links that weren't there the day before:
+# usually a new card. Tested 2026-12-09. Not listed: IDFC debit (500), IDBI and
+# Bank of Baroda and Federal (no readable list page), YES and AU (block bots).
+https://www.hdfc.bank.in/credit-cards
+https://www.hdfc.bank.in/debit-cards
+https://www.icici.bank.in/personal-banking/cards/credit-card
+https://www.icici.bank.in/personal-banking/cards/debit-card
+https://www.axis.bank.in/cards/credit-card
+https://www.axis.bank.in/cards/debit-card
+https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html
+https://www.kotak.bank.in/en/personal-banking/cards/debit-cards.html
+https://www.kotak811.bank.in/debit-cards
+https://www.idfcfirst.bank.in/credit-card
+https://www.indusind.bank.in/in/en/personal/cards/credit-card.html
+https://www.hsbc.bank.in/credit-cards/
+https://www.sc.bank.in/credit-cards/
+https://www.americanexpress.com/in/credit-cards/all-cards/
+https://www.rbl.bank.in/personal-banking/cards/credit-cards
+https://www.sbicard.com/en/personal/credit-cards.html

@@ -18,6 +18,7 @@ jobs:
         with: { persist-credentials: false }
       - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
       - run: uv run python crawler/crawl.py
+      - run: uv run python crawler/discover.py
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with: { name: snapshots, path: snapshots, retention-days: 3 }
   # Reading pages and PDFs from outside and writing to this repo are separate jobs:
@@ -27,6 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      issues: write # "new cards" issue
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { fetch-depth: 0 } # a second run on one day moves that day's branch forward
@@ -43,3 +45,16 @@ jobs:
           if [ "$(jq '.changed | length' snapshots/changed.json)" -gt 0 ]; then
             git push -q origin "HEAD:refs/heads/changes/$(date -u +%F)"
           fi
+      - name: Open an issue for links new on banks' card lists
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          [ -f snapshots/new_links.json ] || exit 0
+          n=$(jq '[.new[] | length] | add // 0' snapshots/new_links.json)
+          [ "$n" -gt 0 ] || exit 0
+          # Links were kept only if they are https on the list page's own host.
+          body=$(jq -r '.new | to_entries[] | "From \(.key):\n" + (.value | map("- " + .) | join("\n")) + "\n"' snapshots/new_links.json)
+          gh label create new-cards --color 0E8A16 2>/dev/null || true
+          gh issue create --label new-cards --title "New links on bank card lists ($(date -u +%F)): $n" \
+            --body "$body
+
+          A person checks which are new cards, then adds them from the bank's own page (every number with its source)."
