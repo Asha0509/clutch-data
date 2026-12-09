@@ -43,7 +43,7 @@ jobs:
           git commit -q -m "crawl: $(date -u +%F)"
           git push -q
           if [ "$(jq '.changed | length' snapshots/changed.json)" -gt 0 ]; then
-            git push -q origin "HEAD:refs/heads/changes/$(date -u +%F)"
+            git push -q --force origin "HEAD:refs/heads/changes/$(date -u +%F)" # a bookmark; a second run that day moves it
           fi
       - name: Open an issue for links new on banks' card lists
         env: { GH_TOKEN: "${{ github.token }}" }
