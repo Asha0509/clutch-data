@@ -6,19 +6,22 @@ on:
   push:
     branches: [main]
     paths: ["catalogue/**", "schema/**", "tools/**", "crawler/**", "tests/**"]
+permissions:
+  contents: read
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { fetch-depth: 0 }
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
       - run: uv run pytest -q
       - name: Schema + sanity bounds
         run: uv run python tools/build_catalogue.py --check
       - name: Numbers must appear in their sources (changed records only)
+        env:
+          base: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || github.event.before }}
         run: |
-          base=${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || github.event.before }}
           files=$(git diff --name-only --diff-filter=AM "$base...HEAD" -- 'catalogue/cards/*.json' 'catalogue/offers/*.json')
           [ -z "$files" ] && { echo "no record changes"; exit 0; }
           uv run python tools/validate_numbers.py $files

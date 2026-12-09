@@ -151,3 +151,15 @@ def test_noise_is_saved_but_listed_apart(tmp_path, monkeypatch):
     count[0] = "53,809"
     assert run([url], state, handler, tmp_path, monkeypatch) == ([], [], [url])
     assert "53,809" in (tmp_path / state[url]["file"]).read_text()
+
+
+def test_rss_keeps_only_payment_items():
+    body = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>RBI card news</title>
+    <item><title><![CDATA[Credit Card and Debit Card Directions]]></title><link>https://x/1</link>
+      <pubDate>Tue, 08 Dec 2026</pubDate><description><![CDATA[<p>long</p>]]></description></item>
+    <item><title>Auction of Government Securities</title><link>https://x/2</link></item></channel></rss>"""
+    assert crawl.to_text(body, "text/xml") == "Tue, 08 Dec 2026 | Credit Card and Debit Card Directions | https://x/1"
+
+
+def test_announcement_pages_are_crawled():
+    assert "https://rbi.org.in/notifications_rss.xml" in crawl.sources()

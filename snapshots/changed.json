@@ -1,22 +1,10 @@
 {
- "date": "2026-12-08",
- "changed": [
-  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
-  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
-  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
-  "https://www.idfcfirst.bank.in/credit-card/classic",
-  "https://www.idfcfirst.bank.in/credit-card/millennia",
-  "https://www.idfcfirst.bank.in/credit-card/select"
+ "date": "2026-12-09",
+ "changed": [],
+ "noise": [
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card"
  ],
  "failed": [],
- "total": 135
+ "total": 143
 }
