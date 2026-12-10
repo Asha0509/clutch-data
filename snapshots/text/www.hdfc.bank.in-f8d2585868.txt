@@ -258,12 +258,12 @@ Comprehensive Deposit Policy
 Erstwhile HDFC Ltd Deposits
  View More About Fixed Deposits
  Recurring Deposit
- View All About Regular Deposit
+ View All About Recurring Deposit
  Recurring Deposit Interest Rate
  Recurring Deposits Eligibility
  Need Help?
 My Passion Fund
- View More About Regular Deposit
+ View More About Recurring Deposit
  Senior Citizens Savings Scheme
  Safe Deposit Locker
  View All About Safe Deposit Locker
@@ -476,6 +476,7 @@ Loan e NACH & e Mandate
  Home Loan Balance Transfer
  Rural Housing Loans
  Top Up Loans
+ Home Loan Customer Service Portal
  Need Help?
 Home Loan Portal
  View More About Home Loans
@@ -1670,6 +1671,54 @@ Exclusive deals with your card on electronics, travel and shopping!
  Important Messages
  Important Messages
  Important Messages
+Important Update: RTGS Service Maintenance
+RTGS transactions will be temporarily unavailable on 13th December 2026 (Sunday, between 01:30 AM and 04:30 AM IST) due to scheduled system maintenance. During this period, you can continue to make payments through IMPS or NEFT. We regret the inconvenience and appreciate your understanding.
+Scheduled Maintenance Notice
+To enhance your banking experience, we are undergoing essential system maintenance on 12 December 2026 from 02:30 AM to 05:30 AM IST (3 hours). It is important to note that during this period, services like Merchant Payments, Fund transfer services - NEFT, IMPS, RTGS will be unavailable. We value your patience & cooperation as we strive to enhance the efficiency of our services.
+Scheduled Upgrade for Forex Prepaid Cards on 13th December'26
+Services that will be affected during the downtime:
+DETAILS
+DATE
+TIME
+IMPACT
+Services unavailable
+13th December'26
+03.00 AM to 06.00 AM IST
+Forex Card loading via Prepaid card NetBanking & Instant Reload will not work
+Services that will be available during the downtime:
+DETAILS
+DATE
+TIME
+NO IMPACT
+Services available
+13th December'26
+03.00 AM to 06.00 AM IST
+Ecom, ATM withdrawal, POS, Tap & Pay transactions will continue to work
+For any queries, our customer service team is available at 18001600 / 18002600 within India or +912261606160 for overseas assistance.
+Click here to stay updated with our International toll-free numbers.
+We recommend planning your card transactions before the scheduled upgrade to minimize any inconvenience.
+Scheduled Upgrade for Forex Prepaid Cards on 13th December'26
+Services that will be affected during the downtime:
+DETAILS
+DATE
+TIME
+IMPACT
+Services unavailable
+13th December'26
+03.00 AM to 06.00 AM IST
+Forex Card loading via Prepaid card NetBanking & Instant Reload will not work
+Services that will be available during the downtime:
+DETAILS
+DATE
+TIME
+NO IMPACT
+Services available
+13th December'26
+03.00 AM to 06.00 AM IST
+Ecom, ATM withdrawal, POS, Tap & Pay transactions will continue to work
+For any queries, our customer service team is available at 18001600 / 18002600 within India or +912261606160 for overseas assistance.
+Click here to stay updated with our International toll-free numbers.
+We recommend planning your card transactions before the scheduled upgrade to minimize any inconvenience.
 Scheduled Upgrade for Forex Prepaid Cards on 10th December'26
 Services that will be affected during the downtime:
 DETAILS

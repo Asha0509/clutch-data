@@ -1,120 +1,20 @@
 {
- "date": "2026-12-09",
- "changed": [],
- "noise": [],
- "failed": [
-  {
-   "url": "https://www.yes.bank.in/personal-banking/cards/credit-card/reserv-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-first/cards/credit-card/yes-first-preferred-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/anq-phi-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/byoc-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/elite-plus-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/emi-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/essence-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/finbooster-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/freo-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/marquee-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/max-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/novio-rupay-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/paisabazaar-rupay-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/rupay-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-rupay-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-cards",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/wellness-plus-cards",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/yes-prosperity-cashback-plus-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/personal-banking/yes-private-credit-card",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT0D7487AE860E45A6A28CEF0199C9AC63/native/redemption_rules.pdf",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTAA57595B2EF245259C4C623B1F7D33B3/native/ybl_mitc_pdf.pdf",
-   "error": "ReadTimeout"
-  },
-  {
-   "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONTD761E1D607794FB484485C383950BC34/native/ybl_yes_bank_user_guide_klick_rupay_credit_card.pdf",
-   "error": "ReadTimeout"
-  }
+ "date": "2026-12-10",
+ "changed": [
+  "https://gokiwi.in/rewards-policy-v2/",
+  "https://www.hdfc.bank.in/important-messages",
+  "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf",
+  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+  "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
  ],
- "total": 28
+ "noise": [
+  "https://www.hsbc.bank.in/accounts/products/debit-card/",
+  "https://www.hsbc.bank.in/accounts/terms/",
+  "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+  "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card"
+ ],
+ "failed": [],
+ "total": 145
 }

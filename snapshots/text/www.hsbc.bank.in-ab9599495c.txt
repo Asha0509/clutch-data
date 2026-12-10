@@ -115,20 +115,17 @@ Services
  RLLR
  Investing
  Wealth & Insurance
-Investments
- Bonds
- Mutual Funds Online
- Mutual Funds
- Systematic Investment Plan
- Goal Planning
-Digital Wealth
- Mutual Funds Online
- Wealth Shopping Cart
- Wealth Management Account opening
- Wealth Dashboard
-Managing your wealth
+Wealth
  HSBC wealth management
  Wealth Insights
+Investments
+ Mutual funds
+ Corporate bonds
+ Systematic Investment Plan
+ Open an investment account
+ Managing your wealth
+ HSBC Wealth Shopping Cart
+ View all investments
 Insurance
  General insurance
  Health insurance
@@ -352,20 +349,17 @@ Services
  RLLR
  Investing
  Wealth & Insurance
-Investments
- Bonds
- Mutual Funds Online
- Mutual Funds
- Systematic Investment Plan
- Goal Planning
-Digital Wealth
- Mutual Funds Online
- Wealth Shopping Cart
- Wealth Management Account opening
- Wealth Dashboard
-Managing your wealth
+Wealth
  HSBC wealth management
  Wealth Insights
+Investments
+ Mutual funds
+ Corporate bonds
+ Systematic Investment Plan
+ Open an investment account
+ Managing your wealth
+ HSBC Wealth Shopping Cart
+ View all investments
 Insurance
  General insurance
  Health insurance
