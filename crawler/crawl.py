@@ -55,6 +55,8 @@ MANUAL = {
     "www.npci.org.in": "403 for bots; check the UPI circular by hand monthly",
     "www.yes.bank.in": "no response to automated clients (Akamai); read in a browser, import with tools/import_manual.py",
     "www.au.bank.in": "HTML pages behind a Cloudflare challenge; PDFs crawl fine. Pages: tools/import_manual.py",
+    "www.federal.bank.in": "Radware bot block on pages and PDFs (2026-12-10); read in a browser, import with tools/import_manual.py",
+    "www.scapia.cards": "403 for automated clients (2026-12-10); read in a browser",
 }
 
 # MANUAL hosts whose PDFs still crawl fine.
