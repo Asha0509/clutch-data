@@ -1,20 +1,9 @@
 {
  "date": "2026-12-10",
  "changed": [
-  "https://gokiwi.in/rewards-policy-v2/",
-  "https://www.hdfc.bank.in/important-messages",
-  "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf",
-  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
-  "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
+  "https://res.cloudinary.com/scapiacards/raw/upload/v1774342764/spitha_prod_uploads/2026_03/Cardholderagreementv1027_02_26_1774342761664.pdf"
  ],
- "noise": [
-  "https://www.hsbc.bank.in/accounts/products/debit-card/",
-  "https://www.hsbc.bank.in/accounts/terms/",
-  "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
-  "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card"
- ],
+ "noise": [],
  "failed": [],
- "total": 145
+ "total": 1
 }

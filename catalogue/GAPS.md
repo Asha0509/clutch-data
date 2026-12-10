@@ -123,3 +123,10 @@ Also fixed: `validate_numbers.py` with no arguments checked nothing and printed 
 From 15 June 2026: "1% Fee + GST on cumulative fuel transactions exceeding" ₹30,000 a statement cycle (Legend, Platinum RuPay), and on transport
 (MCC 4111, 4112, 4784, 4131) "exceeding ₹40,000". The MITC doesn't say whether the 1% is on the whole cycle's spend or only the part above the limit,
 so these are not in the card rules (shown in the feed only). Source: MITC_Premium.pdf.
+
+## Scapia (added 2026-12-10)
+
+- Source: Federal Bank cardholder agreement v10 (27 Feb 2026), linked from scapia.cards and hosted on Scapia's file host. federal.bank.in shows a bot check (CAPTCHA) even in a browser, so the newer MITC v12 / agreement v14 couldn't be read: re-check when it loads.
+- Left out: 20% rewards on travel booked in the Scapia app (no merchant entry for the Scapia app yet); utility/telecom and fuel fees above ₹50,000 a cycle (the agreement doesn't say whether the 1% is on all of it or only the excess); rounding of rewards (₹48 → 5 and ₹52 → 5, i.e. nearest; the schema only has rupee_down).
+- Conflicts: RuPay earn "more than ₹500" (agreement) vs "₹500 or more" (scapia.cards); lounge unlock combined across Visa and RuPay (scapia.cards) vs per card (agreement). The agreement is used.
+- Not added: the BOBCARD and Axis Bank Scapia cards.
