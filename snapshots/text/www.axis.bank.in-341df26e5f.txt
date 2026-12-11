@@ -2595,7 +2595,7 @@ Annual Fee: ₹500
 Complimentary Sony LIV Premium subscription for 1 Year worth ₹1499
 Flat ₹120 off* on Swiggy; twice a month 
 Enjoy complimentary airport lounge access* (4 times per year)
-Lifetime free offer valid from1st November - 31st December 2026
+Lifetime free offer valid till 31st December 
 Joining Fee: ₹0
 Annual Fee: ₹0
  (This card is currently Lifetime Free on the Visa Network) 
@@ -2610,7 +2610,6 @@ Annual Fee: ₹0
 Welcome benefit of up to ₹300* on Utility bill payment
 Monthly 2 times - Flat ₹120* off on Zomato 
 10%* off on Blinkit and BookMyShow
-Lifetime free offer valid from1st November - 31st December 2026
 Joining Fee: ₹0
 Annual Fee: ₹0
  Know More
@@ -2878,6 +2877,7 @@ Continuous Clearing in CTS
 Secured Assets possessed under the SARFAESI Act, 2002
 Details of SEBI registration
 Unclaimed Assets Portal
+List of DSA for Credit Cards
 Our Offerings
 Savings Account
 Digital Current Account

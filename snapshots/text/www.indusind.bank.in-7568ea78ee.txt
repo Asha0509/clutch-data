@@ -298,7 +298,7 @@ Report the Unauthorized Digital Transactions to National Cyber Frauds Reporting 
 Issue with our Services? Let us help you out 
 Offers
 Rates
-Savings Account (up to)4%*
+Savings Account (up to)6%*
 Fixed Deposit7.25%*
 Fixed Deposit Sr. Citizen7.85%*
 Quick Links
@@ -461,9 +461,9 @@ Grievance Redressal
  Offers
  Rates
  Rates
-Savings Account (up to)4%*
-Fixed Deposit7%*
-Fixed Deposit Sr. Citizen7.75%*
+Savings Account (up to)6%*
+Fixed Deposit7.25%*
+Fixed Deposit Sr. Citizen7.85%*
  Quick Links
  Quick Links
  V-KYC
@@ -625,9 +625,9 @@ Grievance Redressal
  Offers
  Rates
  Rates
-Savings Account (up to)4%*
-Fixed Deposit7%*
-Fixed Deposit Sr. Citizen7.75%*
+Savings Account (up to)6%*
+Fixed Deposit7.25%*
+Fixed Deposit Sr. Citizen7.85%*
  Quick Links
  Quick Links
  V-KYC
@@ -789,9 +789,9 @@ Grievance Redressal
  Offers
  Rates
  Rates
-Savings Account (up to)4%*
-Fixed Deposit7%*
-Fixed Deposit Sr. Citizen7.75%*
+Savings Account (up to)6%*
+Fixed Deposit7.25%*
+Fixed Deposit Sr. Citizen7.85%*
  Quick Links
  Quick Links
  V-KYC
@@ -953,9 +953,9 @@ Grievance Redressal
  Offers
  Rates
  Rates
-Savings Account (up to)4%*
-Fixed Deposit7%*
-Fixed Deposit Sr. Citizen7.75%*
+Savings Account (up to)6%*
+Fixed Deposit7.25%*
+Fixed Deposit Sr. Citizen7.85%*
  Quick Links
  Quick Links
  V-KYC
@@ -1117,9 +1117,9 @@ Grievance Redressal
  Offers
  Rates
  Rates
-Savings Account (up to)4%*
-Fixed Deposit7%*
-Fixed Deposit Sr. Citizen7.75%*
+Savings Account (up to)6%*
+Fixed Deposit7.25%*
+Fixed Deposit Sr. Citizen7.85%*
  Quick Links
  Quick Links
  V-KYC
@@ -1281,9 +1281,9 @@ Grievance Redressal
  Offers
  Rates
  Rates
-Savings Account (up to)4%*
-Fixed Deposit7%*
-Fixed Deposit Sr. Citizen7.75%*
+Savings Account (up to)6%*
+Fixed Deposit7.25%*
+Fixed Deposit Sr. Citizen7.85%*
  Quick Links
  Quick Links
  V-KYC
@@ -1445,9 +1445,9 @@ Grievance Redressal
  Offers
  Rates
  Rates
-Savings Account (up to)4%*
-Fixed Deposit7%*
-Fixed Deposit Sr. Citizen7.75%*
+Savings Account (up to)6%*
+Fixed Deposit7.25%*
+Fixed Deposit Sr. Citizen7.85%*
  Quick Links
  Quick Links
  V-KYC

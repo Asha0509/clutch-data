@@ -258,12 +258,12 @@ Comprehensive Deposit Policy
 Erstwhile HDFC Ltd Deposits
  View More About Fixed Deposits
  Recurring Deposit
- View All About Regular Deposit
+ View All About Recurring Deposit
  Recurring Deposit Interest Rate
  Recurring Deposits Eligibility
  Need Help?
 My Passion Fund
- View More About Regular Deposit
+ View More About Recurring Deposit
  Senior Citizens Savings Scheme
  Safe Deposit Locker
  View All About Safe Deposit Locker
@@ -476,6 +476,7 @@ Loan e NACH & e Mandate
  Home Loan Balance Transfer
  Rural Housing Loans
  Top Up Loans
+ Home Loan Customer Service Portal
  Need Help?
 Home Loan Portal
  View More About Home Loans
@@ -1829,46 +1830,46 @@ WhatsApp Banking
 IVR
 NetBanking
 To enable card controls through NetBanking:
-Log in to HDFC Bank NetBanking using your Customer ID.
-Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits.
-View your current domestic and international usage limits.
-Enable/disable Online, Contactless, and International usage.
-Click Update, enter the OTP sent to your registered mobile number, and click Continue.
-Your card controls will be updated instantly.
+Log in to HDFC Bank NetBanking using your Customer ID
+Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits
+View your current domestic and international usage limits
+Enable/disable Online, Contactless, and International usage
+Click Update, enter the OTP sent to your registered mobile number, and click Continue
+Your card controls will be updated instantly
  Login Now
 HDFC Bank App
 To enable card controls through the HDFC Bank App:
-Log in and go to Cards.
-Select your Credit Card and tap Manage Limits.
-Enable/disable Online, Contactless, and International transactions, or update transaction limits.
-Tap Update and enter your MPIN. Your changes will be applied instantly.
-For advanced card management, visit https://mycards.hdfc.bank.in/.
+Log in and go to Cards
+Select your Credit Card and tap Manage Limits
+Enable/disable Online, Contactless, and International transactions, or update transaction limits
+Tap Update and enter your MPIN. Your changes will be applied instantly
+For advanced card management, visit https://mycards.hdfc.bank.in/
  Download App
 MyCards
 To enable card controls through MyCards:
-Visit https://mycards.hdfc.bank.in/.
-Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card.
-Open the Card Control tab.
-Enable/disable Online, Contactless, and International transactions, or update usage limits.
-Confirm your changes. They will be applied instantly.
+Visit https://mycards.hdfc.bank.in/
+Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card
+Open the Card Control tab
+Enable/disable Online, Contactless, and International transactions, or update usage limits
+Confirm your changes. They will be applied instantly
  MyCard
 PayZapp
 To enable card controls through PayZapp: 
-Log in and go to MyCards > Go to MyCards.
-Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card.
-Open the Card Control tab.
-Enable/disable Online, Contactless, and International transactions, or update usage limits.
-Confirm your changes. They will be applied instantly.
+Log in and go to MyCards > Go to MyCards
+Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card
+Open the Card Control tab
+Enable/disable Online, Contactless, and International transactions, or update usage limits
+Confirm your changes. They will be applied instantly
  Download App
  Know More
 WhatsApp Banking
 To enable card controls through WhatsApp Banking:
-Save HDFC Bank's official WhatsApp number 7070022222.
-Send "Credit Card".
-Select Manage My Card, then choose Domestic / International / Enhance Limits.
-Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number.
-Enter the last four digits of your Credit Card.
-Your updated transaction status will be displayed.
+Save HDFC Bank's official WhatsApp number 7070022222
+Send "Credit Card"
+Select Manage My Card, then choose Domestic / International / Enhance Limits
+Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number
+Enter the last four digits of your Credit Card
+Your updated transaction status will be displayed
  Chat Banking
  Know More
 IVR

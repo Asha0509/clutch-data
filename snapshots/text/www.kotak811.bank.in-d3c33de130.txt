@@ -113,17 +113,6 @@ Accounts
 Savings Account 
 Zero Balance Digital Savings Account 
 Super Savings Account 
-Instant Savings Account with Zero Balance 
-Zero Balance Current Account 
-Zero Balance Savings Account for Women 
-Savings Account for Freelancers 
-Savings Account For Travellers 
-Open Digital Savings Account 
-High Interest Savings Account 
-Digital Monthly Savings Account 
-Savings Account For Holiday 
-Savings Account For Housewife 
-Savings Account For Self-Employed 
 Cards
 Credit Card Against FD 
 Kotak811 super.money Credit Card 
@@ -190,17 +179,6 @@ Accounts
 Savings Account 
 Zero Balance Digital Savings Account 
 Super Savings Account 
-Instant Savings Account with Zero Balance 
-Zero Balance Current Account 
-Zero Balance Savings Account for Women 
-Savings Account for Freelancers 
-Savings Account For Travellers 
-Open Digital Savings Account 
-High Interest Savings Account 
-Digital Monthly Savings Account 
-Savings Account For Holiday 
-Savings Account For Housewife 
-Savings Account For Self-Employed 
 Cards
 Credit Card Against FD 
 Kotak811 super.money Credit Card 
