@@ -1,6 +1,6 @@
 {
- "version": "2026.12.11-2",
- "generated_at": "2026-12-11T08:39:20Z",
+ "version": "2026.12.11-3",
+ "generated_at": "2026-12-11T09:26:57Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -810,6 +810,13 @@
    ],
    "point_value_inr": {
     "travel": 0.3
+   },
+   "points_expiry": {
+    "never": true,
+    "source": {
+     "url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+     "verified_at": "2026-12-10"
+    }
    },
    "forex_markup_pct": 3.5,
    "source": {
@@ -8496,6 +8503,13 @@
    "point_value_inr": {
     "default": 0.25
    },
+   "points_expiry": {
+    "months": 24,
+    "source": {
+     "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+     "verified_at": "2026-12-10"
+    }
+   },
    "earn": [
     {
      "match": {
@@ -9451,6 +9465,13 @@
    },
    "point_value_inr": {
     "pay_with_points": 0.25
+   },
+   "points_expiry": {
+    "months": 24,
+    "source": {
+     "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+     "verified_at": "2026-12-10"
+    }
    },
    "forex_markup_pct": 0,
    "source": {
@@ -10453,6 +10474,13 @@
    "point_value_inr": {
     "pay_with_points": 0.25
    },
+   "points_expiry": {
+    "months": 24,
+    "source": {
+     "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+     "verified_at": "2026-12-10"
+    }
+   },
    "forex_markup_pct": 0,
    "source": {
     "url": "https://www.idfcfirst.bank.in/credit-card/select",
@@ -10715,6 +10743,13 @@
    ],
    "point_value_inr": {
     "statement_credit": 0.5
+   },
+   "points_expiry": {
+    "never": true,
+    "source": {
+     "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+     "verified_at": "2026-12-10"
+    }
    },
    "forex_markup_pct": 1.8,
    "source": {
@@ -11665,6 +11700,13 @@
    "point_value_inr": {
     "vouchers": 0.25
    },
+   "points_expiry": {
+    "months": 24,
+    "source": {
+     "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+     "verified_at": "2026-12-11"
+    }
+   },
    "forex_markup_pct": 3.5,
    "source": {
     "url": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
@@ -12102,6 +12144,13 @@
    "point_value_inr": {
     "statement_credit": 0.25
    },
+   "points_expiry": {
+    "months": 24,
+    "source": {
+     "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+     "verified_at": "2026-12-11"
+    }
+   },
    "forex_markup_pct": 1.99,
    "source": {
     "url": "https://www.sbicard.com/en/personal/credit-cards/lifestyle/sbi-card-elite.page",
@@ -12319,6 +12368,13 @@
    ],
    "point_value_inr": {
     "vouchers": 0.25
+   },
+   "points_expiry": {
+    "months": 24,
+    "source": {
+     "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+     "verified_at": "2026-12-11"
+    }
    },
    "forex_markup_pct": 3.5,
    "source": {
