@@ -1,7 +1,8 @@
 {
   "amex-mrcc": [
     "point_value_inr.vouchers",
-    "milestones[0].value_inr"
+    "milestones[0].value_inr",
+    "milestones[1].value_inr"
   ],
   "icici-coral": [
     "milestones[3].spend_inr",

@@ -50,6 +50,20 @@
         "url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
         "verified_at": "2026-11-30"
       }
+    },
+    {
+      "id": "four-txns",
+      "payments": {
+        "count": 4,
+        "min_txn_inr": 1500
+      },
+      "period": "calendar_month",
+      "value_inr": 333,
+      "label": "1,000 bonus points for 4 payments of ₹1,500 or more in a calendar month",
+      "source": {
+        "url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+        "verified_at": "2026-12-11"
+      }
     }
   ],
   "point_value_inr": {
