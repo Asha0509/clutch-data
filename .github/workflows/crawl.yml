@@ -60,3 +60,13 @@ jobs:
             --body "$body
 
           A person checks which are new cards, then adds them from the bank's own page (every number with its source)."
+      - name: Open an issue with today's changed lines (₹, %, dates) per page
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          [ "$(jq '.changed | length' snapshots/changed.json)" -gt 0 ] || exit 0
+          python3 crawler/digest.py > /tmp/digest.md
+          [ -s /tmp/digest.md ] || exit 0
+          head -c 60000 /tmp/digest.md > /tmp/body.md # GitHub's issue limit is 65,536
+          printf '\n\nA person checks each against the bank page, then adds real changes as dated rule versions or feed items (founder approves).\n' >> /tmp/body.md
+          gh label create bank-changes --color D93F0B 2>/dev/null || true
+          gh issue create --label bank-changes --title "Bank page changes ($(date -u +%F))" --body-file /tmp/body.md
