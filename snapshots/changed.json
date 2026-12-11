@@ -1,7 +1,14 @@
 {
  "date": "2026-12-11",
- "changed": [],
- "noise": [],
+ "changed": [
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/notice-board-fees-benefits.pdf",
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/website-notice.pdf",
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf"
+ ],
+ "noise": [
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card"
+ ],
  "failed": [],
- "total": 18
+ "total": 14
 }

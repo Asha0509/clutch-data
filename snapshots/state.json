@@ -912,7 +912,7 @@
   "sha256": "95dc76b243a27de2ee522db3b39cdf6f68760c39c25d429f14cebff840633570"
  },
  "https://www.icici.bank.in/about-us/notice-board": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": null,
   "file": "text/www.icici.bank.in-2cf4a09e95.txt",
   "last_modified": null,
@@ -920,7 +920,7 @@
   "sha256": "62a50e063739dde8fe3d5a3fd8e1ab0951226a3bb36c4088e705df2a310d0f00"
  },
  "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": "\"1a18ae-6624698706740\"",
   "file": "text/www.icici.bank.in-14a01d5cd8.txt",
   "last_modified": "Thu, 10 Dec 2026 12:20:05 GMT",
@@ -928,15 +928,31 @@
   "sha256": "5cce887cf3d2b5662b5f4c1dc13cd6172c5aaf44e4939324fa09d3741534c619"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/debit-card-approved-t-and-c.pdf": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": "\"4e86a-6537e7fb7ca80\"",
   "file": "text/www.icici.bank.in-40918aa3d2.txt",
   "last_modified": "Fri, 05 Jun 2026 09:43:54 GMT",
   "length": 68964,
   "sha256": "70c6465012d7de68a63c977620ea5f26da5318bb084be784dcc5f4302adf19ed"
  },
+ "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/notice-board-fees-benefits.pdf": {
+  "checked_at": "2026-12-11",
+  "etag": "\"a049d-6537ec935e0c0\"",
+  "file": "text/www.icici.bank.in-89f7b30671.txt",
+  "last_modified": "Fri, 05 Jun 2026 10:04:27 GMT",
+  "length": 7532,
+  "sha256": "3e7a37d29cebb3abffc98b8a74b7d6701318a452d768a429a936bd5f3d3299fa"
+ },
+ "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/website-notice.pdf": {
+  "checked_at": "2026-12-11",
+  "etag": "\"4aca1-661df13706c00\"",
+  "file": "text/www.icici.bank.in-05deb4f2c8.txt",
+  "last_modified": "Sat, 05 Dec 2026 08:49:52 GMT",
+  "length": 972,
+  "sha256": "1758050d918bd733742c20ebfde656325667de73391575607fbf6752fae8e01e"
+ },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": "\"175c31-660234b143000\"",
   "file": "text/www.icici.bank.in-7add5371bc.txt",
   "last_modified": "Fri, 13 Nov 2026 07:22:40 GMT",
@@ -944,29 +960,29 @@
   "sha256": "cee7e5e3a7ad926924dba854b3f934fa38eda29d67532c80eeea118407c53ca7"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc-cc-gk-t.pdf": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": "\"490ae-656a3e16dee80\"",
   "file": "text/www.icici.bank.in-bc8c5c53a4.txt",
   "last_modified": "Wed, 15 Jul 2026 10:35:22 GMT",
   "sha256": "51527345f3d9b7b091074ead4cbb2a5d50f266f63752b2237c5325a1244b89f6"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf": {
-  "checked_at": "2026-12-10",
-  "etag": "\"a480d-6621959872f00\"",
+  "checked_at": "2026-12-11",
+  "etag": "\"14aa00-6625639946540\"",
   "file": "text/www.icici.bank.in-3b6400fbb2.txt",
-  "last_modified": "Tue, 08 Dec 2026 06:21:16 GMT",
-  "length": 168869,
-  "sha256": "517de927dbd075d576f9d45b797f39d9e296ef5252a472ccf7b10e93b7ec428f"
+  "last_modified": "Fri, 11 Dec 2026 06:58:53 GMT",
+  "length": 168828,
+  "sha256": "4b5e0fd6a63f79606bbff6650ca607ef70f3f2a76948ee509bd124ec56fb2ccd"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/tc-for-amazon-pay-credit-card.pdf": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": "\"852a6-65ddda86aefc0\"",
   "file": "text/www.icici.bank.in-031d9aa9b0.txt",
   "last_modified": "Thu, 15 Oct 2026 09:27:35 GMT",
   "sha256": "fc6f355db05007fd8509e49427998346da796330f551780bfb0a07d426805d85"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": null,
   "file": "text/www.icici.bank.in-ccc2b049eb.txt",
   "last_modified": null,
@@ -974,7 +990,7 @@
   "sha256": "1fed399147ad64b5a79d81652cf12da5b96ebed015b63c2e875df5ab8db544e2"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": null,
   "file": "text/www.icici.bank.in-3807baa58f.txt",
   "last_modified": null,
@@ -982,15 +998,15 @@
   "sha256": "a3574b627b1e660eff4c38cba106bc36a3b2bfb66f5540a8565313e22e0b9489"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": null,
   "file": "text/www.icici.bank.in-bab3e1cbad.txt",
   "last_modified": null,
   "length": 37322,
-  "sha256": "0751351af1b36ada11807ec4f4e0b804d6a0cb167fbc2d5a5d1cb8be56bd7f5e"
+  "sha256": "83c4eedb0583ecee2b11205a5a9891974b1eb4de68e64e63dbb04e72b4ab5860"
  },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-reward-points": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": null,
   "file": "text/www.icici.bank.in-53fac949cb.txt",
   "last_modified": null,
@@ -998,12 +1014,12 @@
   "sha256": "031a8eb0899ecdc447c783e195ab67323503ee030c82933c7bbc8f6a032e0af7"
  },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card": {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "etag": null,
   "file": "text/www.icici.bank.in-6abe52049a.txt",
   "last_modified": null,
   "length": 18276,
-  "sha256": "39982e344c0b736a59e979108d60b4830f0f613327a08a2a6a7f87629ca6cf1f"
+  "sha256": "165e4e577e962db9c0daab7ee1d0c94f67f3069f8d3f57cee1f0fb60229297fa"
  },
  "https://www.idbi.bank.in/credit-card-faq.aspx": {
   "checked_at": "2026-12-10",
