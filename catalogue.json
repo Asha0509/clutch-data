@@ -1,6 +1,6 @@
 {
- "version": "2026.12.10-1",
- "generated_at": "2026-12-10T17:47:39Z",
+ "version": "2026.12.11-1",
+ "generated_at": "2026-12-11T07:57:17Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -705,7 +705,7 @@
      "id": "monthly-20k",
      "spend_inr": 20000,
      "period": "calendar_month",
-     "value_inr": null,
+     "value_inr": 333,
      "label": "1,000 bonus points for ₹20,000 spend in a month (enrolment needed)",
      "source": {
       "url": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
@@ -775,7 +775,7 @@
      "id": "year-4l",
      "spend_inr": 400000,
      "period": "fee_year",
-     "value_inr": null,
+     "value_inr": 3000,
      "label": "10,000 bonus points (for Platinum Travel Collection) on ₹4 lakh spend in a card year",
      "source": {
       "url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
@@ -990,7 +990,7 @@
      "id": "month-20k",
      "spend_inr": 20000,
      "period": "calendar_month",
-     "value_inr": null,
+     "value_inr": 100,
      "label": "500 bonus points on ₹20,000 retail spend in a calendar month",
      "source": {
       "url": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
@@ -3212,6 +3212,7 @@
     "6300",
     "6513",
     "6540",
+    "7832",
     "8211",
     "8220",
     "8241",
@@ -3268,7 +3269,7 @@
      "id": "annual-1000-points",
      "spend_inr": 150000,
      "period": "fee_year",
-     "value_inr": null,
+     "value_inr": 200,
      "label": "1,000 EDGE REWARD points on ₹1.5 lakh spend in a card year",
      "source": {
       "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
@@ -5790,7 +5791,7 @@
      "id": "q-10k-points",
      "spend_inr": 400000,
      "period": "quarter",
-     "value_inr": null,
+     "value_inr": 10000,
      "label": "10,000 bonus points on ₹4 lakh spend per calendar quarter",
      "source": {
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/diners-club-black-metal-edition-credit-card/diners-club-metal-tandc.pdf",
@@ -10591,7 +10592,7 @@
      "spend_inr": 500000,
      "period": "fee_year",
      "value_inr": null,
-     "label": "3,000 bonus points on ₹5 lakh spend in a card year",
+     "label": "3,000 bonus points on ₹5 lakh spend within one year of card issue",
      "source": {
       "url": "https://www.indusind.bank.in/in/en/personal/tnc-signature-legend-bonus-rewards-on-spends.html",
       "verified_at": "2026-12-03"
@@ -12043,7 +12044,7 @@
      "id": "y-3l",
      "spend_inr": 300000,
      "period": "fee_year",
-     "value_inr": null,
+     "value_inr": 2500,
      "label": "10,000 bonus points at ₹3 lakh yearly spend",
      "source": {
       "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
@@ -12054,7 +12055,7 @@
      "id": "y-4l",
      "spend_inr": 400000,
      "period": "fee_year",
-     "value_inr": null,
+     "value_inr": 2500,
      "label": "10,000 bonus points at ₹4 lakh yearly spend",
      "source": {
       "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
@@ -12065,7 +12066,7 @@
      "id": "y-5l",
      "spend_inr": 500000,
      "period": "fee_year",
-     "value_inr": null,
+     "value_inr": 3750,
      "label": "15,000 bonus points at ₹5 lakh yearly spend",
      "source": {
       "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
@@ -12076,7 +12077,7 @@
      "id": "y-8l",
      "spend_inr": 800000,
      "period": "fee_year",
-     "value_inr": null,
+     "value_inr": 3750,
      "label": "15,000 bonus points at ₹8 lakh yearly spend",
      "source": {
       "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-elite.json",
@@ -14265,7 +14266,7 @@
      "id": "annual-1l",
      "spend_inr": 100000,
      "period": "year",
-     "value_inr": null,
+     "value_inr": 1000,
      "label": "10,000 bonus points on ₹1,00,000 annual spend",
      "source": {
       "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/essence-credit-card",
