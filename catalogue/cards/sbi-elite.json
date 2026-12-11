@@ -216,6 +216,13 @@
   "point_value_inr": {
     "statement_credit": 0.25
   },
+  "points_expiry": {
+    "months": 24,
+    "source": {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "verified_at": "2026-12-11"
+    }
+  },
   "forex_markup_pct": 1.99,
   "source": {
     "url": "https://www.sbicard.com/en/personal/credit-cards/lifestyle/sbi-card-elite.page",

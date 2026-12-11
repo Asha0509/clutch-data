@@ -66,6 +66,13 @@
   "point_value_inr": {
     "travel": 0.3
   },
+  "points_expiry": {
+    "never": true,
+    "source": {
+      "url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+      "verified_at": "2026-12-10"
+    }
+  },
   "forex_markup_pct": 3.5,
   "source": {
     "url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",

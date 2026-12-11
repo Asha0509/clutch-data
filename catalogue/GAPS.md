@@ -148,3 +148,15 @@ so these are not in the card rules (shown in the feed only). Source: MITC_Premiu
 - Left out: 20% rewards on travel booked in the Scapia app (no merchant entry for the Scapia app yet); utility/telecom and fuel fees above ₹50,000 a cycle (the agreement doesn't say whether the 1% is on all of it or only the excess); rounding of rewards (₹48 → 5 and ₹52 → 5, i.e. nearest; the schema only has rupee_down).
 - Conflicts: RuPay earn "more than ₹500" (agreement) vs "₹500 or more" (scapia.cards); lounge unlock combined across Visa and RuPay (scapia.cards) vs per card (agreement). The agreement is used.
 - Not added: the BOBCARD and Axis Bank Scapia cards.
+
+## Points expiry (2026-12-11)
+Entered from the bank's own text for 8 cards: SBI BPCL Octane, Elite, SimplyClick (24 months, SBI Card MITC); IDFC FIRST Classic, Millennia,
+Select (24 months, IDFC MITC); Amex Platinum Travel and IndusInd Legend (never, while the card is active).
+- HDFC: the MITC states validity per card variant, but the captured PDF text is in two jumbled columns. Read the PDF by hand.
+- IDFC Millennia's product page still says "never expire" beside "valid for 24 months"; the MITC (24 months, from the June 2026 cycle) is used.
+- Amex MRCC, Kotak, AU, YES, Standard Chartered, Axis, Federal (Scapia): no expiry sentence in the pages captured. Needs their reward T&Cs.
+
+## UPI-app cashback and POP (2026-12-11)
+- super.money: only "up to 5%" cashback on merchant UPI, no cap or minimum stated. Skipped (value can't be pinned down).
+  Its card partners: Axis Bank SuperMoney (3% on UPI via super.money, 1% other) and Utkarsh superCard (rates only in Utkarsh's MITC PDF); add from the banks' own pages.
+- POP / POP YES Bank card: popclub.co.in didn't resolve; POPcoin's ₹ value isn't stated by the bank. Skipped.

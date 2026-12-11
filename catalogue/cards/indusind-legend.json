@@ -245,6 +245,13 @@
   "point_value_inr": {
     "statement_credit": 0.5
   },
+  "points_expiry": {
+    "never": true,
+    "source": {
+      "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+      "verified_at": "2026-12-10"
+    }
+  },
   "forex_markup_pct": 1.8,
   "source": {
     "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",

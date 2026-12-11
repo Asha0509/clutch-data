@@ -993,6 +993,13 @@
   "point_value_inr": {
     "pay_with_points": 0.25
   },
+  "points_expiry": {
+    "months": 24,
+    "source": {
+      "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+      "verified_at": "2026-12-10"
+    }
+  },
   "forex_markup_pct": 0,
   "source": {
     "url": "https://www.idfcfirst.bank.in/credit-card/select",

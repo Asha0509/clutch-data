@@ -192,6 +192,13 @@
   "point_value_inr": {
     "vouchers": 0.25
   },
+  "points_expiry": {
+    "months": 24,
+    "source": {
+      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+      "verified_at": "2026-12-11"
+    }
+  },
   "forex_markup_pct": 3.5,
   "source": {
     "url": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simplyclick-sbi-card.json",

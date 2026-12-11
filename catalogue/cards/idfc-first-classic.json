@@ -14,6 +14,13 @@
   "point_value_inr": {
     "default": 0.25
   },
+  "points_expiry": {
+    "months": 24,
+    "source": {
+      "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+      "verified_at": "2026-12-10"
+    }
+  },
   "earn": [
     {
       "match": {
