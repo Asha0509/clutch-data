@@ -446,7 +446,7 @@ Letter spacing:
  Lifestyle
  ₹4,999
  Ashva Credit Card
- 1% Forex
+ Zero Forex
  Metal
  ₹2,999
  Mayura Credit Card
@@ -610,7 +610,7 @@ Letter spacing:
  FCNR Interest Rates
  Discover
  Catch it before it's gone
- Earn up to 7.25% p.a. on Fixed Deposit
+ Earn up to 7.50% p.a. on Fixed Deposit
  Book Now
  Money Transfer View All
  Send Money to India - Wire Transfer
@@ -1132,7 +1132,7 @@ Zero Forex & Travel Credit Cards
  Lifestyle
  ₹4,999
  Ashva Credit Card
- 1% Forex
+ Zero Forex
  Metal
  ₹2,999
  Mayura Credit Card
