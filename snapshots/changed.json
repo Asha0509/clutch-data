@@ -1,18 +1,13 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "changed": [
-  "https://rbi.org.in/notifications_rss.xml",
-  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
-  "https://www.idfcfirst.bank.in/credit-card/classic",
-  "https://www.idfcfirst.bank.in/credit-card/millennia",
-  "https://www.idfcfirst.bank.in/credit-card/select",
   "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
  ],
  "noise": [
   "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
   "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
   "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
   "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card"
  ],
  "failed": [],
