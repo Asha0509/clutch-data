@@ -122,9 +122,10 @@ Charges
 Loan on Phone Across tenures of 3, 6, 9, 2.5% subject to a 3% on the outstanding principal amount,
 ` 2,000 13.99% to 22% p.a.
 (LOP) Charges 12, 18, 24 months minimum of `200 subject to a minimum of `250
-Please note: Non-payment of the entire total payment due on the Card by the payment due date will result in the levy of standard credit card interest rates on the balance outstanding. If only the
-minimum amount due (as defined above) is paid, the standard credit card interest rates will be levied on the balance outstanding. However, if such partial payments do not cover the amount of EMI
-for the month, standard finance charges (including late payment fee) will also be levied.
+• Please note: Non-payment of the entire total payment due on the Card by the payment due date will result in the levy of finance charges on the balance outstanding. If only the minimum amount
+due (as defined above) is paid, the finance charges will be levied on the balance outstanding. However, if such partial payments do not cover the amount of EMI for the month, finance charges and
+late payment fee will also be levied.
+• All fees/charges will be charged along with applicable taxes.
 1. Late Payment Fee
 The late payment fee is equivalent to 100% of the Minimum Payment Due (MPD). This fee is imposed only if the MPD is not settled within three days following the due date.
 2. Bill Statement

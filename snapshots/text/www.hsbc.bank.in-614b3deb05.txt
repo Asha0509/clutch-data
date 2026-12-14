@@ -166,12 +166,11 @@ of 3, 6, 9, `200 principal
 12, 18, 24 amount, subject
 months to a minimum of
 `250
-Please note: Non-payment of the entire total payment due on the Card by the payment due date will result
-in the levy of standard credit card interest rates on the balance outstanding. If only the minimum amount due
-(as defined above) is paid, the standard credit card interest rates will be levied on the balance outstanding.
-However, if such partial payments do not cover the amount of EMI for the month, standard finance charges
-(including late payment fee) will also be levied.
-NOTE: All fees will be charged along with applicable taxes.
+Please note: Non-payment of the entire total payment due on the Card by the payment due date will result in
+the levy of finance charges on the balance outstanding. If only the minimum amount due (as defined above)
+is paid, the finance charges will be levied on the balance outstanding. However, if such partial payments do
+not cover the amount of EMI for the month, finance charges and late payment fee will also be levied.
+NOTE: All fees/charges will be charged along with applicable taxes.
 #Finance charges per month at the prevailing rate will also apply.
 **The A
 primary and add-on cards during the relevant anniversary year exceeds `200,000

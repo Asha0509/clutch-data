@@ -1,15 +1,29 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "changed": [
+  "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+  "https://www.hdfc.bank.in/important-messages",
+  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf",
+  "https://www.icici.bank.in/about-us/notice-board",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html",
   "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
  ],
  "noise": [
-  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
   "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
   "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card"
+  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+  "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/best-credit-cards-india-2025.html"
  ],
- "failed": [],
+ "failed": [
+  {
+   "url": "https://rbi.org.in/notifications_rss.xml",
+   "error": "text shrank 212 -> 0 chars"
+  }
+ ],
  "total": 148
 }

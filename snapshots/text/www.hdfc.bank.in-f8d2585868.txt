@@ -277,7 +277,7 @@ My Passion Fund
  categoriesView All About Credit Cards
  Everyday Rewards5
  Premium2
- Digital Credit Cards3
+ Digital Credit Cards4
  Lifestyle7
  Fuel & Travel3
 Millennia Credit Card
@@ -294,6 +294,8 @@ Diners Club Black Metal Edition Credit Card
 If the world is where you belong, Welcome to the Club
 PIXEL Play Credit Card
 Not Your Usual Credit Card
+PIXEL TIMES Credit Card
+Made to Entertain
 PIXEL Go Credit Card
 Not Your Usual Credit Card
 HDFC Bank UPI RuPay Credit Card
@@ -1671,6 +1673,8 @@ Exclusive deals with your card on electronics, travel and shopping!
  Important Messages
  Important Messages
  Important Messages
+Important Update: NEFT Service Maintenance
+NEFT transactions will be temporarily unavailable on 16th December 2026 (Wednesday, between 01:30 AM and 03:00 AM IST) due to scheduled system maintenance. During this period, you can continue to make payments through UPI, IMPS or RTGS. We regret the inconvenience and appreciate your understanding.
 Important Update: RTGS Service Maintenance
 RTGS transactions will be temporarily unavailable on 13th December 2026 (Sunday, between 01:30 AM and 04:30 AM IST) due to scheduled system maintenance. During this period, you can continue to make payments through IMPS or NEFT. We regret the inconvenience and appreciate your understanding.
 Scheduled Maintenance Notice
@@ -1734,8 +1738,6 @@ Services unavailable
 For any queries, our customer service team is available at 18001600 / 18002600 within India or +912261606160 for overseas assistance.
 Click here to stay updated with our International toll-free numbers.
 We recommend planning your card transactions before the scheduled upgrade to minimize any inconvenience.
-Important Update: RTGS Service Maintenance
-RTGS transactions will be temporarily unavailable on 6th December 2026 (Sunday, between 01:30 AM and 03:00 AM IST) due to scheduled system maintenance. During this period, you can continue to make payments through IMPS or NEFT. We regret the inconvenience and appreciate your understanding.
 Scheduled Maintenance Notice for UPI services
 To enhance your banking experience, we are undergoing essential system maintenance on 4th December 2026 from 12:05 AM to 02:05 AM IST (120 mins).
 Please note that during this period, HDFC Bank account holders will not be able to use the UPI services.
@@ -1767,10 +1769,6 @@ Click here to stay updated with our International toll-free numbers.
 We recommend planning your card transactions before the scheduled upgrade to minimize any inconvenience.
 Important Update: UPI RuPay Credit Card | UPI RuPay Biz Credit Card | UPI RuPay Mega Saver Credit Card
 3% CashPoints on Groceries, SuperMarket, Dining & all PayZapp transactions valid till 31st Dec’26. W.e.f 1st Jan’27, 3% CashPoints will be given on Groceries, SuperMarket, Dining & Pharmacy transactions
-Important Update: RTGS Service Maintenance
-RTGS transactions will be temporarily unavailable on 22nd November 2026 (Sunday, between 01:00 AM and 05:30 AM IST) due to scheduled system maintenance. During this period, you can continue to make payments through IMPS or NEFT. We regret the inconvenience and appreciate your understanding.
-Important Update: IMPS Service Maintenance
-IMPS transactions will be temporarily unavailable on 21 November 2026, from 00:00 AM to 2:30 AM IST due to scheduled system maintenance. During this time, you can continue making payments through UPI, NEFT or RTGS. We regret the inconvenience and appreciate your understanding.
 Important Update : Smart Statement Maintenance 
 Your statement is safe. This link is just taking a short break. We’re carrying out scheduled maintenance on Smart Statement. It will be back by 8pm, 14 Nov 2026.
 Need it now? Your statement is available on the HDFC Bank MobileBanking App and NetBanking. The same link will work again after maintenance. Sorry for the wait.
