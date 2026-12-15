@@ -1780,11 +1780,11 @@ For e.g., Reward Points earned from July 2026 statement cycle will be valid for 
 When will the reward points be credited?
 The reward points will get credited upon statement generation. Reward points will be posted in Card Account only when the Minimum Amount Due (MAD) has been realised on or before the Payment Due Date (PDD).
 Besides lounge access, what are the other travel-related benefits of the IDFC FIRST Select Credit Card?
-Apart from complimentary lounge access, the IDFC FIRST Select Credit Card offers several travel-related benefits. Cardholders can enjoy a low 0% forex markup on international transactions, making it ideal for overseas travel. Additionally, you get CFAR (Cancellation for Any Reason) trip cancellation benefit of up to ₹10,000 for hotel & flight bookings, covering your last-minute change in plans. You can access exclusive travel deals and discounts on platforms like EaseMyTrip, Goibibo, and Ixigo. Complimentary travel insurance coverage further enhances the card’s value for frequent travellers, offering convenience  during international trips.
+Apart from complimentary lounge access, the IDFC FIRST Select Credit Card offers several travel-related benefits. Cardholders can enjoy 0% forex markup on international transactions, making it ideal for overseas travel. Additionally, you get CFAR (Cancellation for Any Reason) trip cancellation benefit of up to ₹10,000 for hotel & flight bookings, covering your last-minute change in plans. You can access exclusive travel deals and discounts on platforms like EaseMyTrip, Goibibo, and Ixigo. Complimentary travel insurance coverage further enhances the card’s value for frequent travellers, offering convenience  during international trips.
 What kind of insurance cover is included with the IDFC FIRST Select Credit Card?
 The IDFC FIRST Select Credit Card includes a comprehensive suite of insurance benefits. These include an air accident cover, personal accident cover , CFAR (Cancellation for Any Reason) trip cancellation benefit, purchase protection, credit shield, and lost card liability cover to protect against unauthorised transactions, and comprehensive travel insurance for added peace of mind during international travel. Additionally, it offers 24/7 roadside assistance to ensure help is available in case of vehicle breakdowns, making it a well-rounded card for safety and convenience on the go.
 Is the IDFC FIRST Select Credit Card a lounge access credit card for both domestic and international airports?
-The IDFC FIRST Select Credit Card offers complimentary lounge access at domestic airports in India only. Currently, it does not provide free access to international airport lounges. However, it is a valuable travel credit card with a low forex markup and comprehensive travel-related benefits.
+The IDFC FIRST Select Credit Card offers complimentary lounge access at domestic airports in India only. Currently, it does not provide free access to international airport lounges. However, it is a valuable travel credit card with zero forex markup and comprehensive travel-related benefits.
 Do I need to pay extra for lounge access with the IDFC FIRST Select Credit Card?
 The IDFC FIRST Select Credit Card offers 1 complimentary domestic airport lounge access per quarter (four annually) on a minimum spend of ₹20,000 in the previous calendar month. Additional visits beyond the complimentary quota will incur charges, which are billed to your card. To access the lounge, present your card and a valid boarding pass for travel on the same or next day.
 What is the forex mark-up on the FIRST Select Credit Card?​
@@ -1803,7 +1803,7 @@ Related Credit Card Searches
  Credit Card Apply
  Zero Forex Markup Credit Card
  Lifetime free Credit Card
- Low Forex Markup Credit Card
+ Zero Forex Markup Credit Card
  Never Expiring Reward Credit cards
  Best Travel Credit Card
  Get in touch with us
