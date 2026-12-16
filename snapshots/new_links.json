@@ -1,14 +1,8 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "new": {
-  "https://www.axis.bank.in/cards/credit-card": [
-   "https://www.axis.bank.in/blogs/debit-card/what-is-debit-card",
-   "https://www.axis.bank.in/cards/7FCA4179-6C31-406C-B582-77C547F74F4F",
-   "https://www.axis.bank.in/cards/debit-card/value-plus-debit-card"
-  ],
-  "https://www.axis.bank.in/cards/debit-card": [
-   "https://www.axis.bank.in/blogs/debit-card/what-is-debit-card",
-   "https://www.axis.bank.in/cards/7FCA4179-6C31-406C-B582-77C547F74F4F"
+  "https://www.icici.bank.in/personal-banking/cards/credit-card": [
+   "https://www.icici.bank.in/personal-banking/cards/credit-card/pm-svanidhi-rupay-credit-card"
   ]
  },
  "failed": []
