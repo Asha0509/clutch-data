@@ -1,16 +1,20 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "changed": [
-  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+  "https://gokiwi.in/cards/yesbank/",
+  "https://gokiwi.in/rewards-policy-v2/",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-of-features-of-axis-bank-atlas-credit-card.pdf",
+  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/notice-board-fees-benefits.pdf",
   "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543",
-  "https://www.sc.bank.in/credit-cards/tariffs-and-charges/"
+  "https://www.sc.bank.in/credit-cards/rewards-credit-card/"
  ],
  "noise": [
   "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card"
+  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
+  "https://www.idfcfirst.bank.in/credit-card/classic",
+  "https://www.idfcfirst.bank.in/credit-card/millennia",
+  "https://www.idfcfirst.bank.in/credit-card/select"
  ],
  "failed": [
   {
