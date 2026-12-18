@@ -186,13 +186,14 @@ Offers & Services
  Loan against property
  Agri Business Loans
  Payment Solutions
- Point Of Sale Solutions
+ Point of Sale Solutions
  BharatQR
  Explore all
  Taxes 
  Direct Tax
  GST
- Custom Duty Payment
+ Customs Duty
+ State Tax
  Trade Services
  Domestic
  International - Exports
@@ -490,13 +491,14 @@ Services
  Payments
  Payments
  Payment Solutions
- Point Of Sale Solutions
+ Point of Sale Solutions
  BharatQR
  Explore all
  Taxes 
  Direct Tax
  GST
- Custom Duty Payment
+ Customs Duty
+ State Tax
  Trade 
  Trade 
  Trade Services
@@ -759,49 +761,16 @@ Ready to take the next step?
 Compare this product with other Kotak Credit Cards
  Compare Now
 Frequently Asked Questions
-How can I activate my Kotak League Credit Card?
-To activate your card. Follow below steps
-Log in to new Kotak Mobile Banking App
-Click on “Wallet” Icon or click on “Credit Cards”
-Click on “Card Controls”
-Click on “Generate Card PIN”
-Generate your new Card PIN by entering details
-You can also activate your card by updating card controls or making a transaction or by giving missed call on 76690 10000
-Was this information helpful to you? 
- Yes 
- No
-What is the Joining or Annual Fee on my Kotak League Credit Card?
-Joining and Annual Fees for Kotak League Credit Card is ₹499 + GST/Nil. T&C apply, refer MITC for more information
-Was this information helpful to you? 
- Yes 
- No
-How can I earn reward points on my Kotak League Credit Card?
-You will earn Reward points as mentioned below:
-4 Reward points per ₹150 spent on all eligible spends
-8 Reward points per ₹150 spent on special merchant categories: Travel Agencies & Tour Operators | Package Tour Operators | Airlines and Air Carriers | Electric Sales | Durable Goods | Departmental Stores
-8 Reward points per ₹150 spent on all eligible spends of 2 lakhs & above in a card anniversary year
-T&C* applicable 
-Was this information helpful to you? 
- Yes 
- No
-Are there any categories where I will not earn any Reward points? 
-Reward points will not be earned on below mentioned transaction categories:
-Utility/Telecom (4812, 4814, 4899, 4900) (on utility/telecom spends> ₹35,000 per statement cycle)
-Insurance (5960, 6300 , 6381, 6399)
-Education and Government (8211, 8220, 8241, 8244, 8249, 8299, 9222, 9223, 9311, 9399, 9402, 9405)
-Rent (6513)
-Fuel (5172, 5541, 5542, 5983)
-Wallet Loading (6540)
-Gaming & Gaming Digital (5816)
-Railways(4011, 4112)
-Was this information helpful to you? 
- Yes 
- No
-Post transaction by when Reward points will get credited in my card account?
-Reward points will get credited in your card account within 5 days of transaction settlement
-Was this information helpful to you? 
- Yes 
- No
+What is the minimum salary required for a lifetime free credit card?
+There is no single salary threshold for every lifetime free card. Kotak's income criteria vary by variant and applicant profile. Some secured options may be available against a fixed deposit, subject to terms.
+Can I get a Kotak Credit Card without a credit score?
+It may be possible with a secured card against a fixed deposit. The bank still checks eligibility, so approval is not automatic.
+What is the reward point value on Kotak Credit Card?
+Reward point value varies by card and redemption method. The earning rate and value for cash, vouchers, shopping, or travel may differ. Check the selected card's reward terms before calculating a rupee value.
+How long does it take to get the Kotak Credit Card?
+Kotak Credit Card processing takes at least 2 working days after a complete application is received. Verification and physical delivery can take longer. Use your application reference number to track status.
+What is the interest rate on Kotak Lifetime Free Credit Card?
+Rates vary by card and are listed in its fee schedule or MITC. Finance charges may apply if you carry a balance, pay only part of the bill, or use a chargeable transaction.
 View All
 Credit Card Services
  Track Application Status
@@ -812,10 +781,10 @@ Credit Card Services
  Block Credit Card
  Access all services
 Credit Cards Guide
+ Marvel Cinematic Universe Superhero Film Avengers: Doomsday Release Date, Cast, Booking and Card Offers
  The King Is Coming: SRK Returns with One of 2026’s Biggest Movie Events
  Last-Minute Diwali Gifting Ideas with Credit Card Offers
  Amitabh Bachchan’s Next Thriller: Why You Should Watch Section 84
- Best Places to Visit This Diwali with Credit Card Travel Benefits
  View all stories
 What’s New?
  Myntra Credit Card
