@@ -463,7 +463,7 @@ Grievance Redressal
  Rates
 Savings Account (up to)6%*
 Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.85%*
+Fixed Deposit Sr. Citizen7.75%*
  Quick Links
  Quick Links
  V-KYC
@@ -627,7 +627,7 @@ Grievance Redressal
  Rates
 Savings Account (up to)6%*
 Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.85%*
+Fixed Deposit Sr. Citizen7.75%*
  Quick Links
  Quick Links
  V-KYC
@@ -791,7 +791,7 @@ Grievance Redressal
  Rates
 Savings Account (up to)6%*
 Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.85%*
+Fixed Deposit Sr. Citizen7.75%*
  Quick Links
  Quick Links
  V-KYC
@@ -955,7 +955,7 @@ Grievance Redressal
  Rates
 Savings Account (up to)6%*
 Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.85%*
+Fixed Deposit Sr. Citizen7.75%*
  Quick Links
  Quick Links
  V-KYC
@@ -1119,7 +1119,7 @@ Grievance Redressal
  Rates
 Savings Account (up to)6%*
 Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.85%*
+Fixed Deposit Sr. Citizen7.75%*
  Quick Links
  Quick Links
  V-KYC
@@ -1283,7 +1283,7 @@ Grievance Redressal
  Rates
 Savings Account (up to)6%*
 Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.85%*
+Fixed Deposit Sr. Citizen7.75%*
  Quick Links
  Quick Links
  V-KYC
@@ -1447,7 +1447,7 @@ Grievance Redressal
  Rates
 Savings Account (up to)6%*
 Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.85%*
+Fixed Deposit Sr. Citizen7.75%*
  Quick Links
  Quick Links
  V-KYC
