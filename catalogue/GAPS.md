@@ -20,6 +20,7 @@ Verified on 2026-11-30.
 | axis-magnus | Network read only from a "Mastercard Offers" section on the card page | n/a | Confirm with Axis |
 | sbi-prime | Network and PRIME rules read from the PRIME/Prime Pro e-kit SBI links on the card page, which is printed for the Bank of Maharashtra co-brand ("VISA/RuPay"); 20 points per ₹100 on utility standing instructions skipped (only for autopays registered before April 2021); rent and government exclusions point to a card list not in the PDF text | Rent/government spends may show points | Confirm with SBI |
 | hdfc-indianoil | Network not stated; "bill payments" read as utilities (MCC 4900) as HDFC gives no MCCs; IndianOil 5% is card swipes only (not UPI) and its cap is 250 points a month in the first 6 months, 150 after (150 used) | Telecom bills earn the base rate; a UPI payment at IndianOil is over-counted | Confirm with HDFC |
+| icici-sapphiro, icici-rubyx (not added) | ICICI's card pages give no rupee value per point, as with Coral | Not added: points would count as ₹0 | Add when ICICI states a value |
 | amex-mrcc | No statement-credit value per point; only voucher values (≈ ₹0.33) | Points valued at the voucher rate | Amex terms page |
 | icici-amazonpay | Earn rates differ for Prime and non-Prime | **Modelled** (2026-12-03): `conditions: amazon_prime` + `match.requires`; non-Prime 3% from ICICI's card page. App 0.1.3 shows the switch | Done |
 | sbi-simplyclick | "10X/5X" written as multiples only; read as 10 and 5 points per ₹100 | Probably right | n/a |
