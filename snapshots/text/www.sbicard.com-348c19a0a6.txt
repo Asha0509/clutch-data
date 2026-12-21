@@ -1,0 +1,546 @@
+https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json
+
+{
+ "locale": "en",
+ "categoryLookup": [
+  {
+   "category": "featured"
+  },
+  {
+   "category": "shopping"
+  }
+ ],
+ "tagLookup": {
+  "tag": "best-selling"
+ },
+ "filterBenefitsLookup": {
+  "filterBenefits": "upi-payments"
+ },
+ "monthlyIncomeRangeLookup": {
+  "monthlyIncomeRange": "1k-49k"
+ },
+ "isVerticalCardImage": "yes",
+ "isCoreCard": "yes",
+ "cardImage": "/static-resources/img/card-face/front/vertical/simply-save-card-face-min.png",
+ "cardImageAltText": "simply save card front",
+ "cardBackSideImage": "/static-resources/img/card-face/back/Vertical/simply-save-back.png",
+ "cardBackSideImageAltText": "simply save card backside",
+ "cardKeyPoints": {
+  "keyPointsIconLookup": [
+   {
+    "keyPointsIcon": "1-percent-rewards-on-all-spends",
+    "keyPointsText": "2,000 Bonus Reward Points worth Rs. 500"
+   },
+   {
+    "keyPointsIcon": "complimentary-movie-tickets",
+    "keyPointsText": "10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+   },
+   {
+    "keyPointsIcon": "fuel-surcharge-waiver",
+    "keyPointsText": "1% fuel surcharge waiver"
+   }
+  ]
+ },
+ "cardKeyHighlights": {
+  "keyHighlightsLookup": [
+   {
+    "keyHighlights": "reward-benefits"
+   },
+   {
+    "keyHighlights": "extravangaza-offer"
+   },
+   {
+    "keyHighlights": "spend-based-reversal"
+   }
+  ]
+ },
+ "ctaSection": [
+  {
+   "ctaText": "APPLY NOW",
+   "ctaView": "primary",
+   "ctaTarget": "_blank",
+   "urlType": "external",
+   "internalurl": "",
+   "externalurl": "/sprint/c/simplySave?CS=sbic&GEMID1=simplysave_home_product_catalog_eapply&GEMID2=org_rp",
+   "popupid": ""
+  },
+  {
+   "ctaText": "SEE BENEFITS",
+   "ctaView": "secondary",
+   "ctaTarget": "_self",
+   "urlType": "external",
+   "internalurl": "",
+   "externalurl": "/en/personal/credit-cards/simplysave-sbi-card.html",
+   "popupid": ""
+  }
+ ],
+ "isCompare": "yes",
+ "isOnline": "yes",
+ "isVisibleOnWebsite": "yes",
+ "cardLaunchDate": "2024-03-30 00:00:00",
+ "productType": "SAVE",
+ "themeInfoLookup": {
+  "themeInfo": "core-card-simply-save"
+ },
+ "leftBannerSection": {
+  "cardTitle": "SimplySAVE SBI Card",
+  "cardSubTitle": "Enjoy 10X Reward Points on Dining, Movies, Grocery and Departmental Stores",
+  "bestForLabel": "Best For",
+  "bestForLookup": [
+   {
+    "bestFor": "reward-benefits"
+   },
+   {
+    "bestFor": "extravaganza-offer"
+   },
+   {
+    "bestFor": "spend-based-reversal"
+   }
+  ],
+  "bestForMoreText": "Embrace smarter spending, unlock greater savings and make every moment more rewarding",
+  "labelLookup": [
+   {
+    "label": "best-for-more-label"
+   },
+   {
+    "label": "best-for-less-label"
+   }
+  ],
+  "ctaSection": {
+   "ctaText": "Apply Now",
+   "ctaView": "primary",
+   "ctaTarget": "_blank",
+   "urlType": "external",
+   "internalurl": "",
+   "externalurl": "/sprint/c/simplySave?CS=sbic&GEMID1=simplysave_home_product_catalog_eapply&GEMID2=org_rp",
+   "popupid": ""
+  },
+  "isVerticalCardImage": "yes",
+  "cardImage": "/static-resources/img/card/product-detail-assets/core-cards/simply-save/left-banner/simply-save-card-face.png",
+  "cardImageAltText": "simply save card front image",
+  "cardBackSideImage": "/static-resources/img/card/card-face-assets/back-optimized/vertical/simply-save-back.png",
+  "cardBackSideImageAltText": "simply click card back",
+  "backgroundImage": "/static-resources/img/card/product-detail-assets/core-cards/simply-save/left-banner/simply-save.jpg",
+  "backgroundImageAltText": "banner image",
+  "isFloralImage": "yes",
+  "leftFloralImage": "/static-resources/img/card/product-detail-assets/core-cards/simply-save/left-banner/left-floral.png",
+  "leftFloralImageAltText": "simply save left floral",
+  "rightFloralImage": "/static-resources/img/card/product-detail-assets/core-cards/simply-save/left-banner/right-floral.png",
+  "rightFloralImageAltText": "right floral"
+ },
+ "subNavigationContainer": {
+  "subNavigationLookup": [
+   {
+    "subNavigation": "benefits"
+   },
+   {
+    "subNavigation": "privileges"
+   },
+   {
+    "subNavigation": "rewards"
+   },
+   {
+    "subNavigation": "fees"
+   },
+   {
+    "subNavigation": "features"
+   }
+  ]
+ },
+ "keyBenefitsContainer": {
+  "title1": "Key",
+  "title2": "BENEFITS",
+  "keyBenefitsLookup": [
+   {
+    "keyBenefits": "rewards-on-all-spends",
+    "benefitsText": "2,000 Bonus Reward Points worth Rs. 500"
+   },
+   {
+    "keyBenefits": "complimentary-movie-tickets",
+    "benefitsText": "10X Reward Points on Dining, Movies, Departmental Stores and Grocery"
+   },
+   {
+    "keyBenefits": "fuel-surcharge-waiver",
+    "benefitsText": "1% Fuel Surcharge Waiver"
+   }
+  ],
+  "cardImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/key-benefits-desktop.jpg",
+  "cardImageAltText": "key benefit"
+ },
+ "exclusivePrivilegesContainer": {
+  "title1": "Exclusive",
+  "title2": "PRIVILEGES",
+  "exclusivePrivilegesLookup": [
+   {
+    "exclusivePrivileges": "extravaganza-offer",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "Spend Rs. 2,000 or more in first 60 days and get 2,000 Bonus Reward Points"
+     },
+     {
+      "list": "Click <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/value-savings/Simplysave card/simplysave-welcome-rewards.pdf\">here</a> to know more."
+     },
+     {
+      "list": "For SimplySAVE Advantage Welcome Offer T&Cs, <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/value-savings/welcome-offer-simplysave-advantage.pdf\">click here</a>"
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "reward-benefits",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+    },
+    "backCard": [
+     {
+      "list": "On all other spends, earn 1 Reward Point per Rs. 150 spent"
+     },
+     {
+      "list": "Pay your outstanding card bill using reward points"
+     },
+     {
+      "list": "4 Reward Points = Re. 1"
+     }
+    ],
+    "moreCard": [
+     {
+      "list": "Earn 10X Reward Points per Rs. 150 spent on dining, movies, departmental stores and grocery"
+     },
+     {
+      "list": "On all other spends, earn 1 Reward Point per Rs. 150 spent"
+     },
+     {
+      "list": "Pay your outstanding card bill using reward points"
+     },
+     {
+      "list": "4 Reward Points = Re. 1"
+     },
+     {
+      "list": "Click <a href=\"https://www.sbicard.com/en/personal/rewards.page\">here</a> to browse through the Rewards Catalogue to choose your gifts"
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "fuel-surcharge-waiver",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 3,000 at all petrol pumps across India."
+     },
+     {
+      "list": "Maximum waiver of Rs. 100 per statement cycle, per credit card account."
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "spend-based-reversal",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Reversal of renewal fee on annual spends of Rs. 1 lakh"
+    },
+    "compareText": ""
+   }
+  ],
+  "mobileExclusivePrivilegesImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/exclusive-privileges-mobile.jpg",
+  "mobileExclusivePrivilegesImageText": "exclusive privileges mobile image",
+  "mobileSmallImage": "/static-resources/img/exlusive-privilage-small.png",
+  "mobileSmallImageText": "exclusive privileges small",
+  "mobileLargeImage": "/static-resources/img/exlusive-privilage-large.png",
+  "mobileLargeImageText": "exclusive privileges large",
+  "labelLookup": [
+   {
+    "label": "exclusive-privileges-more"
+   },
+   {
+    "label": "exclusive-privileges-less"
+   }
+  ]
+ },
+ "exploreRewardsContainer": {
+  "title1": "Explore",
+  "title2": "REWARDS",
+  "exploreRewardsLookup": {
+   "exploreRewards": "reward-benefits",
+   "listType": "bullet",
+   "description": [
+    {
+     "list": "10X Reward Points on Dining"
+    },
+    {
+     "list": "10X Reward Points on Departmental Stores and Grocery"
+    },
+    {
+     "list": "10X Reward Points on Movies"
+    },
+    {
+     "list": "1 Reward Point per Rs. 150 spent on all other spends"
+    }
+   ],
+   "bonusRewardsImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/exclusive-rewards.png",
+   "bonusRewardsImageAltText": "explore rewards"
+  },
+  "tickerContainer": {
+   "ticketText": "Secured card variant 'Advantage' also available",
+   "tickerImage": "/static-resources/img/img/ticker.svg",
+   "tickerImageAltText": "ticker image"
+  }
+ },
+ "feesAndChargesContainer": {
+  "title1": "Credit Card",
+  "title2": "FEES and CHARGES",
+  "annualFeeLabel": "Annual Fee: Rs.",
+  "annualFeeAmount": "499",
+  "taxesLabel": "taxes",
+  "zeroFeeLabel": "",
+  "renewalFeeLabel": "Renewal Fee(per annum): Rs. ",
+  "renewalFeeAmount": "499",
+  "feesAndChargesSection": [
+   {
+    "tabLabel": "Fees & Charges",
+    "tabIconImage": "/static-resources/img/product/tab-rupee.svg",
+    "tabIconImageAltText": "rupee",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "section image",
+    "descriptionSection": {
+     "title": "Fees & Charges",
+     "listType": "bullet",
+     "description": [
+      {
+       "list": "Annual Fee: Rs. 499 + taxes"
+      },
+      {
+       "list": "Renewal Fee (per annum): Rs. 499 + taxes from second year onwards"
+      },
+      {
+       "list": "Renewal Fee is reversed if annual spends for last year >= Rs. 1,00,000."
+      },
+      {
+       "list": "Add-on Card Fee (per annum): Nil"
+      },
+      {
+       "list": "For information regarding fees and other applicable charges, please refer to the <a href=\"https://www.sbicard.com/en/most-important-terms-and-conditions.page\">Most Important Terms & Conditions</a>"
+      }
+     ]
+    }
+   },
+   {
+    "tabLabel": "FAQs",
+    "tabIconImage": "/static-resources/img/product/tab-faq.svg",
+    "tabIconImageAltText": "faq",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "section-image",
+    "descriptionSection": {
+     "title": "FAQ",
+     "listType": "bullet",
+     "description": [
+      {
+       "list": "<b>What is Annual Fee and Renewal Fee of the card?</b></br>\nThe Annual Fee of the card is Rs. 499 + taxes. The Renewal Fee is Rs. 499 + taxes from second year onwards. Renewal Fee is reversed if annual spends for last year >= Rs. 1,00,000."
+      },
+      {
+       "list": "<b>Can I use my card internationally?</b></br>\nYes, you can use your SimplySAVE SBI CARD at over 24 million outlets across the globe, including 3,25,000 outlets in India. You can use your card to make payments at any outlet that accepts Visa / Master Card. You can withdraw cash from over 1 million Visa or MasterCard ATMs across the globe."
+      },
+      {
+       "list": "<b>How can I apply for the card?</b></br>\nYou can apply for an SBI Credit Card through our Website <a href=\"https://www.sbicard.com/en/eapply.page\">sbicard.com</a> or via our Chatbot ILA. Alternatively, you can call SBI Card Helpline 39 02 02 02 (prefix your city STD code) or visit the nearest SBI branch."
+      }
+     ]
+    }
+   }
+  ],
+  "labelLookup": [
+   {
+    "label": "fee-more"
+   },
+   {
+    "label": "fee-less"
+   }
+  ]
+ },
+ "termsAndDocumentsContainer": {
+  "title1": "Terms &",
+  "title2": "DOCUMENTS",
+  "ctaSection": [
+   {
+    "ctaText": "Digital Membership Kit ",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://static.sbicard.com/brochures-master/simplySAVE/brochure/brochure.html#p=1",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Order of Payment Settlement",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/en/order-of-payment-settlement.page",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Most Important Terms & Conditions",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Terms & Conditions",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplySAVE-TnC.pdf",
+    "popupid": ""
+   }
+  ]
+ },
+ "otherFeaturesContainer": {
+  "title1": "Other",
+  "title2": "FEATURES",
+  "otherFeaturesImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/shopping/other-features.png",
+  "otherFeaturesAltText": "other features image",
+  "otherFeaturesLookup": [
+   {
+    "otherFeatures": "contactless-advantage",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "<b>Tap & Pay with Ease:</b> Make everyday payments effortlessly with SimplySAVE SBI Card. Simply tap your card on a secure reader for instant transactions."
+     },
+     {
+      "list": "<b>Fast & Convenient:</b> No need to hand over your card or fumble for cash or coins. Tap and go for small, everyday payments in seconds."
+     },
+     {
+      "list": "<b>Secure Transactions:</b> Your card stays in your hand during the transaction, reducing the risk of loss or fraud. Visa PayWave’s unique security key ensures that even if the card is tapped multiple times, only one transaction is processed."
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-signature-contactless-card/Signature Contactless FAQ.pdf\">Click here</a> for FAQs on contactless credit card."
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/cards/list-of-stores.pdf\">Click here</a> for the list of Merchants enabled for contactless transactions."
+     }
+    ]
+   },
+   {
+    "otherFeatures": "global-acceptance",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Accepted at over 24 million outlets globally, including 3,25,000 in India"
+     },
+     {
+      "list": "Use your card to make payments at any outlet that accepts VISA or Master Card"
+     }
+    ]
+   },
+   {
+    "otherFeatures": "cash-access-across-the-world",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Withdraw cash from over 1 million Visa or MasterCard ATMs across the globe"
+    }
+   },
+   {
+    "otherFeatures": "flexipay-emi",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Convert eligible purchases into easy monthly EMIs"
+     },
+     {
+      "list": "Applicable on transactions of Rs. 2,500 or more"
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/en/personal/benefits/lower-interest-option/flexi-pay.page\">Click here</a> to learn how to apply for Flexipay EMI"
+     }
+    ]
+   },
+   {
+    "otherFeatures": "add-on-cards",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Empower your family with <a href=\"https://www.sbicard.com/en/personal/benefits/add-on-card.page\">add-on cards</a> for your parents, spouse, children or siblings above the age of 18"
+    }
+   },
+   {
+    "otherFeatures": "utility-bill-payment-facility",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Pay your electricity, telephone, mobile and other utility bills using the Easy Bill Pay facility. <a href=\"https://www.sbicard.com/en/personal/benefits.page\">Click here</a> to know more"
+    }
+   },
+   {
+    "otherFeatures": "balance-transfer-on-emi",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Save money on your credit card repayments."
+     },
+     {
+      "list": "Transfer outstanding balances of other banks’ credit cards to your SimplyCLICK SBI Card at a lower interest rate and repay in easy EMIs. <a href=\"https://www.sbicard.com/en/personal/benefits/lower-interest-option/balance-transfer-on-emi.page\">Click here</a> to know about Balance Transfer on EMI."
+     },
+     {
+      "list": "Login to your account to avail this facility."
+     }
+    ]
+   }
+  ],
+  "labelLookup": [
+   {
+    "label": "other-features-more"
+   },
+   {
+    "label": "other-features-less"
+   }
+  ]
+ },
+ "productVideosContainer": {
+  "title1": "Product",
+  "title2": "VIDEOS",
+  "productVideosSection": [
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simplysave-sbi-card-shopping-credit-card-benefits-rewards-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "SimplySAVE SBI Credit Card | Shopping Credit Card Benefits & Rewards",
+    "videoLink": "https://www.youtube.com/watch?v=XTwASXOCJWY"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simplysave-sbi-card-is-simply-better-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "SimplySAVE SBI Card is simply better!",
+    "videoLink": "https://www.youtube.com/watch?v=MU3gDxkS-K4"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/more-savings-more-rewards-simplysave-sbi-card-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "More savings, more Rewards | SimplySAVE SBI Card",
+    "videoLink": "https://www.youtube.com/watch?v=VViQI-Pmu1s"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/make-your-spends-rewarding-with-simplysave-sbi-card-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "Make your spends rewarding with SimplySAVE SBI Card",
+    "videoLink": "https://www.youtube.com/watch?v=hT_VF9fYMiU"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simplysave-sbi-credit-card-shopping-credit-card-benefits-rewards-01.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "SimplySAVE SBI Credit Card | Shopping Credit Card Benefits & Rewards",
+    "videoLink": "https://www.youtube.com/watch?v=vozHBbdKVAQ"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/simplysave-sbi-credit-card-shopping-credit-card-benefits-rewards-02.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "SimplySAVE SBI Credit Card | Shopping Credit Card Benefits & Rewards",
+    "videoLink": "https://www.youtube.com/watch?v=QEJHAk_iyuc"
+   }
+  ]
+ }
+}

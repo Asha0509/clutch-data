@@ -1379,6 +1379,14 @@
   "length": 4783,
   "sha256": "47107482b961382c13af9f153cd9a70fa4a0aa81eefb001e0ea031a33e405b1a"
  },
+ "https://www.sbicard.com/en/personal/credit-cards/simplysave-sbi-card.html": {
+  "checked_at": "2026-12-21",
+  "etag": null,
+  "file": "text/www.sbicard.com-17da6a607a.txt",
+  "last_modified": null,
+  "length": 4794,
+  "sha256": "bc968ab297d103117f0230f7d921e59c4360031bce1d04657dc9fafb22de69f1"
+ },
  "https://www.sbicard.com/en/personal/offer/amazon-nov26.page": {
   "checked_at": "2026-12-21",
   "etag": null,
@@ -1427,6 +1435,14 @@
   "length": 24492,
   "sha256": "33755de9c1511bd7c81fd41dc9e548e2d672201ca20763f2c6a32788f4034d99"
  },
+ "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json": {
+  "checked_at": "2026-12-21",
+  "etag": null,
+  "file": "text/www.sbicard.com-348c19a0a6.txt",
+  "last_modified": "Fri, 11 Dec 2026 13:42:49 GMT",
+  "length": 18498,
+  "sha256": "2b122340424614bae486372b42bae5f783eb1d5c0439dfae2d60a4c0a6c1c1f0"
+ },
  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simplyclick-sbi-card.json": {
   "checked_at": "2026-12-21",
   "etag": null,
@@ -1449,11 +1465,19 @@
   "last_modified": "Wed, 29 Jul 2026 04:43:28 GMT",
   "sha256": "0b0034175ff14f521b13442e5ccc3a899ef7fe41a53e1af4850a2503ad1075a6"
  },
+ "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplySAVE-TnC.pdf": {
+  "checked_at": "2026-12-21",
+  "etag": null,
+  "file": "text/www.sbicard.com-9b8bdeeb9a.txt",
+  "last_modified": "Tue, 13 Oct 2026 10:34:44 GMT",
+  "length": 766321,
+  "sha256": "40964d7a91446316266a8bfe4f6cdf2ff1e671d01322c40ab1415313d6c6fc35"
+ },
  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf": {
   "checked_at": "2026-12-21",
   "etag": null,
   "file": "text/www.sbicard.com-ae5e7e6ead.txt",
-  "last_modified": "Thu, 26 Feb 2026 20:34:24 GMT",
+  "last_modified": "Thu, 26 Feb 2026 20:34:33 GMT",
   "length": 1195,
   "sha256": "a2dd4a247f793c37401d77ab03c5a72456b9ecfaaf7aaf9e54e5340276ca1a72"
  },
