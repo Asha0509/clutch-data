@@ -1,6 +1,6 @@
 {
- "version": "2026.12.21-1",
- "generated_at": "2026-12-21T10:53:31Z",
+ "version": "2026.12.21-2",
+ "generated_at": "2026-12-21T18:19:10Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -23,7 +23,7 @@
   "5300": "grocery",
   "5311": "grocery",
   "5331": "grocery",
-  "5399": "electronics",
+  "5399": "fashion",
   "5411": "grocery",
   "5412": "grocery",
   "5422": "grocery",
@@ -162,7 +162,7 @@
    ],
    "upi_handles": [],
    "mcc": null,
-   "category": "electronics"
+   "category": "fashion"
   },
   {
    "id": "amazon-pay",
@@ -325,7 +325,7 @@
    ],
    "upi_handles": [],
    "mcc": null,
-   "category": "electronics"
+   "category": "fashion"
   },
   {
    "id": "flipkart-wholesale",
