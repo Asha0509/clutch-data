@@ -124,7 +124,7 @@ Government Schemes
  Explore all
  Health Insurance
  Group Smart Cash
- Health Premier
+ Health 360
  Group Accident Protect
  Explore all
  Other Insurance Offerings
@@ -187,13 +187,14 @@ Offers & Services
  Loan against property
  Agri Business Loans
  Payment Solutions
- Point Of Sale Solutions
+ Point of Sale Solutions
  BharatQR
  Explore all
  Taxes 
  Direct Tax
  GST
- Custom Duty Payment
+ Customs Duty
+ State Tax
  Trade Services
  Domestic
  International - Exports
@@ -426,7 +427,7 @@ Services
  Explore all
  Health Insurance
  Group Smart Cash
- Health Premier
+ Health 360
  Group Accident Protect
  Explore all
  Other Insurance Offerings
@@ -491,13 +492,14 @@ Services
  Payments
  Payments
  Payment Solutions
- Point Of Sale Solutions
+ Point of Sale Solutions
  BharatQR
  Explore all
  Taxes 
  Direct Tax
  GST
- Custom Duty Payment
+ Customs Duty
+ State Tax
  Trade 
  Trade 
  Trade Services
