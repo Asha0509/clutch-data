@@ -17,6 +17,7 @@ Verified on 2026-11-30.
 | axis-ace | Network only appears in a press-release title (Visa) | n/a | Confirm with Axis |
 | hdfc-swiggy | Forex markup is blank in the MITC table | No forex fee counted | Ask HDFC / wait for the MITC update |
 | hdfc-millennia, hdfc-tata-neu-infinity | Forex markup read from a merged MITC table cell | Probably right (3.5% / 2%) | Re-read the next MITC version |
+| axis-magnus | Network read only from a "Mastercard Offers" section on the card page | n/a | Confirm with Axis |
 | amex-mrcc | No statement-credit value per point; only voucher values (≈ ₹0.33) | Points valued at the voucher rate | Amex terms page |
 | icici-amazonpay | Earn rates differ for Prime and non-Prime | **Modelled** (2026-12-03): `conditions: amazon_prime` + `match.requires`; non-Prime 3% from ICICI's card page. App 0.1.3 shows the switch | Done |
 | sbi-simplyclick | "10X/5X" written as multiples only; read as 10 and 5 points per ₹100 | Probably right | n/a |
@@ -61,6 +62,8 @@ These are bank rules we know about but can't model. Each is under-counted or ove
 | Per-payment tiers (UPI 1X up to ₹2,000, 3X above) | idfc-first-millennia | No UPI rule | `earn[].tiers` |
 | Caps on the cardholder's **statement quarter** | axis-flipkart | Uses the calendar quarter | `period: statement_quarter` |
 | Brand rate limited to one of its MCCs (Uber 5% only on 4121) | hdfc-millennia | **Modelled** (`match.require_all`) | Done |
+| Accelerated earn after a monthly spend level (Magnus: 35 points per ₹200 above ₹1.5 lakh a month; from 1 Jan 2027, 24 per ₹200 capped at 20,000 points) | axis-magnus | Counts 12 per ₹200 on all spends, so above ₹1.5 lakh a month Magnus is under-valued | New earn field: rate after a period spend threshold |
+| Fee waiver by bank relationship, not spend (Magnus from 1 Jul 2027: ₹30 lakh TRV in 9 of 12 months) | axis-magnus-2027-07 | Fee always counted | Leave: Clutch can't see balances |
 | Context the MCC can't show (education via CRED, SmartBuy, gift cards, EMI, tolls) | most | Ignored | Needs channel/partner data, not MCCs |
 | Thresholds that are strictly "above" (fee only over ₹1,000) | sbi-*, hdfc fuel, icici fuel/utilities | **Modelled** (`surcharges[].strictly_above`) where the bank's text says exceeding/more than (17 surcharges) | Axis "from", HDFC utilities, ICICI transport/wallet and YES Kiwi wording not yet confirmed |
 

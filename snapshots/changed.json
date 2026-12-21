@@ -1,21 +1,12 @@
 {
  "date": "2026-12-21",
  "changed": [
-  "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
-  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
-  "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/best-credit-cards-india-2025.html",
-  "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card-tnc/terms-and-conditions-for-magnus-credit-card.pdf",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/magnus-credit-card-terms-and-conditions.pdf",
+  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf"
  ],
- "noise": [
-  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
- ],
- "failed": [
-  {
-   "url": "https://rbi.org.in/notifications_rss.xml",
-   "error": "text shrank 212 -> 0 chars"
-  }
- ],
- "total": 148
+ "noise": [],
+ "failed": [],
+ "total": 30
 }

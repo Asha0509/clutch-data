@@ -457,6 +457,14 @@
   "length": 73397,
   "sha256": "077b2384d4a9de13f71fad65f26a16091388be8c4eae664139fe38044555a864"
  },
+ "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card": {
+  "checked_at": "2026-12-21",
+  "etag": null,
+  "file": "text/www.axis.bank.in-8b8e9532af.txt",
+  "last_modified": null,
+  "length": 66832,
+  "sha256": "1ce059b8f64a10b01c1a22bd5798e231f80da2ad020b49936c1f4ab8fc115ef3"
+ },
  "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card": {
   "checked_at": "2026-12-21",
   "etag": null,
@@ -519,6 +527,22 @@
   "last_modified": "Wed, 17 Jun 2026 11:27:56 GMT",
   "sha256": "d7329bccb65982d2556647dfb8153900bd6292146277ec3995dc293ad9f2768a"
  },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card-tnc/terms-and-conditions-for-magnus-credit-card.pdf": {
+  "checked_at": "2026-12-21",
+  "etag": null,
+  "file": "text/www.axis.bank.in-898003e105.txt",
+  "last_modified": "Mon, 14 Dec 2026 13:45:05 GMT",
+  "length": 2892,
+  "sha256": "43894fde54225ae109e57be6e75a00907675434e41d5d5591869e9331e1c4b1a"
+ },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/magnus-credit-card-terms-and-conditions.pdf": {
+  "checked_at": "2026-12-21",
+  "etag": null,
+  "file": "text/www.axis.bank.in-5c0dd2911b.txt",
+  "last_modified": "Wed, 16 Dec 2026 13:39:36 GMT",
+  "length": 5053,
+  "sha256": "1b32999bf94db56dfd119f7d361982f4d336a8638c7f84e47ebc14321f3dfeff"
+ },
  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/neo-edge-rewards-mcc-exclusions.pdf": {
   "checked_at": "2026-12-21",
   "etag": null,
@@ -539,7 +563,7 @@
   "checked_at": "2026-12-21",
   "etag": null,
   "file": "text/www.axis.bank.in-17e9613292.txt",
-  "last_modified": "Mon, 14 Dec 2026 13:28:24 GMT",
+  "last_modified": "Mon, 14 Dec 2026 13:44:53 GMT",
   "length": 2032,
   "sha256": "1e3b1eede5acef4561e766448c6083efc1b7b26292d9c1b9c7ae8604ffb5a0c2"
  },
@@ -547,7 +571,7 @@
   "checked_at": "2026-12-21",
   "etag": null,
   "file": "text/www.axis.bank.in-9be8b42212.txt",
-  "last_modified": "Mon, 14 Dec 2026 13:29:35 GMT",
+  "last_modified": "Mon, 14 Dec 2026 13:47:33 GMT",
   "length": 2404,
   "sha256": "b3e357b4e5286f47f03a3bfcac036038baa81e599c54180e1f460a710ccdcf44"
  },
@@ -602,6 +626,14 @@
   "last_modified": "Tue, 01 Dec 2026 10:32:10 GMT",
   "length": 1235,
   "sha256": "dff66b8359d5a03f66d29c3b09a4cd987b689f85a10c6480d534d0ede2227c2c"
+ },
+ "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf": {
+  "checked_at": "2026-12-21",
+  "etag": null,
+  "file": "text/www.axis.bank.in-5bd306c475.txt",
+  "last_modified": "Tue, 01 Dec 2026 10:33:18 GMT",
+  "length": 5009,
+  "sha256": "37eac79f34ba8ccf19d9fafd7cc065010e1c26d9ae1c76b1f5911732f88b31be"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-swiggy-offer-on-axis-bank-cards-mar-27.pdf": {
   "checked_at": "2026-12-21",
