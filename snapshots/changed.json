@@ -1,12 +1,12 @@
 {
  "date": "2026-12-21",
  "changed": [
-  "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card",
-  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card-tnc/terms-and-conditions-for-magnus-credit-card.pdf",
-  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/magnus-credit-card-terms-and-conditions.pdf",
-  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf"
+  "https://www.sbicard.com/en/customer-notices.page",
+  "https://www.sbicard.com/en/most-important-terms-and-conditions.page",
+  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-prime.json",
+  "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/prime-and-primepro/PRIMe-TnCekit.pdf"
  ],
  "noise": [],
  "failed": [],
- "total": 30
+ "total": 20
 }

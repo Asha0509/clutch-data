@@ -1160,7 +1160,7 @@ In compliance of the RBI circular on Harmonization of Turn Around Time (TAT) and
 Default
 In the event of default, the Cardholder will be sent reminders from time to time for settlement of any outstanding on the card account, by post, fax, telephone, e-mail, SMS and/or engage third parties to remind, follow up and collect dues. Any third party so appointed, shall adhere fully to the code of conduct on debt collection.
 Before reporting default status of a credit card holder to a Credit Information Company which has obtained Certificate of Registration from RBI and of which the SBICPSL is a member, we will provide a months’ notice to the card holder.
-It may further be noted, that if a card holder, post being reported as defaulter, clears his/her dues, then SBICPSL would withdraw the defaulter status from the Credit Information Company. Such changes may take 45-60 days to reflect in customer’s credit report.
+It may further be noted that if a Cardholder, after being reported as a defaulter, clears his / her outstanding dues, SBICPSL would withdraw the defaulter status from the Credit Information Company on subsequent reporting date.
 Terms and Conditions Governing Credit Card facilities shall be applicable to the Supplementary /Add on Cardholder as well.
 The total Outstanding on the Card account, together with the amount of any Charges effected but not yet charged to the Card Account, will become immediately due and payable in full to SBICPSL on bankruptcy or death of the Primary Cardholder, and the Card Account shall immediately stand cancelled. The Primary Cardholder's estate will be responsible for settling any Outstanding on the Card Account and should keep SBICPSL indemnified against all costs, including legal fees and expenses incurred in recovering such Outstanding. Pending such repayments, SBICPSL will be entitled to continue to levy finance charges at its prevailing rates.
 Termination / Revocation of Cardholder
@@ -1183,7 +1183,7 @@ g) “SBI Card offers complimentary lost/stolen card insurance/fraud liability c
 Disclosure
 The Credit Information Company is an initiative of the Government of India and the Reserve Bank of India (RBI) to improve the functionality and stability of the Indian financial system. This is in line with RBI’s efforts to provide an effective mechanism for exchange of information between banks and financial institutions, thereby enabling cardholders to avail of better credit terms from various institutions.
 The Cardholder acknowledges that SBICPSL is authorized to share cardholder information to a Credit Information Company (that has obtained Certificate of Registration from RBI).
-SBICPSL shall provide information relating to repayment record of the cardholder to a Credit Information Company within a period of 45 – 60 days.
+SBICPSL submits Cardholder data to a Credit Information Company on weekly basis, in the prescribed format.
 In the event of a dispute, SBICPSL will make suitable amends to the reporting procedure before reporting the card holder as defaulter. However it may also be noted that such disclosure/release of information would be contingent on time available to investigate and settle such disputes raised.
 The Cardholder further acknowledges that SBICPSL is authorized to share Cardholder information, including default in payments with Financial Institution, employer and to other third parties engaged by SBICPSL for proper operation of card accounts, verification and other administrative services.
 SBICPSL may also share Cardholder information with any parent, subsidiary, affiliate or associate of SBICPSL, for the purposes of marketing and offering various products and services of SBICPSL or its group companies, subsidiaries, affiliates and/or associates. SBI Card Most Important Terms and Conditions are also available at www.sbicard.com
@@ -1227,7 +1227,7 @@ Rs.1,100 for Outstanding Amount due greater than Rs.25,000 & up to Rs.50,000
 Rs.1,300 for Outstanding Amount due greater than Rs.50,000
 An additional Late Payment Charge of Rs. 100 will be levied on missing payment of Minimum Amount Due (MAD) by the due date for two consecutive cycles. This charge will continue to be levied for every payment cycle until the MAD is cleared
 Overlimit Fee | 2.5% of Overlimit Amount (subject to a minimum of Rs 600). Overlimit Fee will not be reversed in case of transaction reversal / cancellation / refund.
-Card Replacement: Rs. 100 - Rs. 250 (Rs.1500 for Aurum)
+Card Replacement: Rs. 100 (Rs.1500 for Aurum)
 Emergency Card Replacement(When Abroad): Actual cost ( subject to minimum of $175 for VISA $148 for Mastercard)
 Foreign Currency Transaction Fee: 3.5% (For all cards Except AURUM, Elite Prime NRI Secured, Tata Neu Infinity SBI Credit Card, SBI Card Miles Elite/Miles Prime/Miles). 3% for SBI Card Miles, 2.5% for SBI Card Miles Prime and 1.99% (For AURUM, Elite, Prime NRI Secured, Tata Neu Infinity SBI Credit Card & SBI Card Miles Elite)
 Dynamic Currency conversion fee : 3.5% (For All Cards Except Aurum, Elite, Prime NRI Secured, Tata Neu Infinity SBI Credit Card & SBI Card Miles Elite/ Miles Prime/Miles). 3% for SBI Card Miles, 2.5% for SBI Card Miles Prime and 1.99% (For AURUM, Elite, Prime NRI Secured, Tata Neu Infinity SBI Credit Card & SBI Card Miles Elite)

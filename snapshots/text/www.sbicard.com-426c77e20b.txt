@@ -1,0 +1,706 @@
+https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-prime.json
+
+{
+ "locale": "en",
+ "categoryLookup": [
+  {
+   "category": "featured"
+  },
+  {
+   "category": "premium"
+  },
+  {
+   "category": "rewards"
+  }
+ ],
+ "tagLookup": {
+  "tag": "premium"
+ },
+ "filterBenefitsLookup": [
+  {
+   "filterBenefits": "airport-lounge-access"
+  },
+  {
+   "filterBenefits": "milestone-benefits"
+  },
+  {
+   "filterBenefits": "upi-payments"
+  }
+ ],
+ "monthlyIncomeRangeLookup": {
+  "monthlyIncomeRange": "50k-99k"
+ },
+ "isVerticalCardImage": "yes",
+ "isCoreCard": "yes",
+ "cardImage": "/static-resources/img/card/card-face-assets/for-website/front/vertical/horizontal-converted-to-vertical/prime-sbi-card-vertical.png",
+ "cardImageAltText": "prime sbi card front",
+ "cardBackSideImage": "/static-resources/img/card/card-face-assets/back-optimized/horizontal/prime-card-back.png",
+ "cardBackSideImageAltText": "prime card back image",
+ "cardKeyPoints": {
+  "keyPointsIconLookup": [
+   {
+    "keyPointsIcon": "complimentary-priority-pass-membership",
+    "keyPointsText": "Welcome e-Gift Voucher worth Rs. 3,000 "
+   },
+   {
+    "keyPointsIcon": "international-lounge-program",
+    "keyPointsText": "4 International Priority Pass Lounge visits every year "
+   },
+   {
+    "keyPointsIcon": "lounge-benefits",
+    "keyPointsText": "8 Domestic Lounge visits every year"
+   }
+  ]
+ },
+ "cardKeyHighlights": {
+  "keyHighlightsLookup": [
+   {
+    "keyHighlights": "milestone-benefits"
+   },
+   {
+    "keyHighlights": "primne-rewards"
+   },
+   {
+    "keyHighlights": "lounge-access"
+   }
+  ]
+ },
+ "ctaSection": [
+  {
+   "ctaText": "Apply Now",
+   "ctaView": "primary",
+   "ctaTarget": "_blank",
+   "urlType": "external",
+   "internalurl": "https://www.sbicard.com/sprint/prime",
+   "externalurl": "/sprint/c/prime?CS=sbic&GEMID1=prime_home_product_catalog_eapply&GEMID2=org_rp",
+   "popupid": ""
+  },
+  {
+   "ctaText": "SEE BENEFITS",
+   "ctaView": "secondary",
+   "ctaTarget": "_self",
+   "urlType": "external",
+   "internalurl": "https://sbi-sit1.sbicard.com/html/en/personal/credit-cards/sbi-card-prime.html",
+   "externalurl": "/en/personal/credit-cards/sbi-card-prime.html",
+   "popupid": ""
+  }
+ ],
+ "isCompare": "yes",
+ "isOnline": "yes",
+ "isVisibleOnWebsite": "yes",
+ "cardLaunchDate": "2024-06-01 00:00:00",
+ "productType": "PRME",
+ "themeInfoLookup": {
+  "themeInfo": "core-card-prime dark-template"
+ },
+ "leftBannerSection": {
+  "cardTitle": "SBI Card PRIME",
+  "cardSubTitle": "Rewards That Match Your PRIME Lifestyle",
+  "bestForLabel": "Best For",
+  "bestForLookup": [
+   {
+    "bestFor": "milestone-benefits"
+   },
+   {
+    "bestFor": "prime-rewards"
+   },
+   {
+    "bestFor": "lounge-access"
+   }
+  ],
+  "bestForMoreText": "Treat yourself with a welcome gift and turn your spends into a rewarding experience",
+  "labelLookup": [
+   {
+    "label": "best-for-more-label"
+   },
+   {
+    "label": "best-for-less-label"
+   }
+  ],
+  "ctaSection": {
+   "ctaText": "Apply Now",
+   "ctaView": "primary",
+   "ctaTarget": "_blank",
+   "urlType": "external",
+   "internalurl": "https://sbi-sit1.sbicard.com/html/en/personal/credit-cards/sbi-card-prime.html",
+   "externalurl": "/sprint/c/prime?CS=sbic&GEMID1=prime_home_product_catalog_eapply&GEMID2=org_rp",
+   "popupid": ""
+  },
+  "isVerticalCardImage": "no",
+  "cardImage": "/static-resources/img/card/card-face-assets/for-website/front/horizontal/prime-sbi-card.png",
+  "cardImageAltText": "sbi card prime",
+  "cardBackSideImage": "/static-resources/img/card/card-face-assets/back-optimized/horizontal/prime-card-back.png",
+  "cardBackSideImageAltText": "sbi card prime back",
+  "backgroundImage": "/static-resources/img/card/product-detail-assets/core-cards/prime/left-banner/prime-card.jpg",
+  "backgroundImageAltText": "background image",
+  "isFloralImage": "no",
+  "leftFloralImage": "",
+  "leftFloralImageAltText": "",
+  "rightFloralImage": "",
+  "rightFloralImageAltText": ""
+ },
+ "subNavigationContainer": {
+  "subNavigationLookup": [
+   {
+    "subNavigation": "benefits"
+   },
+   {
+    "subNavigation": "privileges"
+   },
+   {
+    "subNavigation": "rewards"
+   },
+   {
+    "subNavigation": "fees"
+   },
+   {
+    "subNavigation": "features"
+   }
+  ]
+ },
+ "keyBenefitsContainer": {
+  "title1": "Key",
+  "title2": "BENEFITS",
+  "keyBenefitsLookup": [
+   {
+    "keyBenefits": "complimemtary-priority-pass-membership",
+    "benefitsText": "Welcome e-Gift Voucher worth Rs. 3,000"
+   },
+   {
+    "keyBenefits": "international-lounge-program",
+    "benefitsText": "4 International Priority Pass Lounge visits every year"
+   },
+   {
+    "keyBenefits": "lounge-benefits",
+    "benefitsText": "8 Domestic Lounge visits every year "
+   }
+  ],
+  "cardImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/rewards/key-benefits-desktop.jpg",
+  "cardImageAltText": "key benefits"
+ },
+ "exclusivePrivilegesContainer": {
+  "title1": "Exclusive",
+  "title2": "PRIVILEGES",
+  "exclusivePrivilegesLookup": [
+   {
+    "exclusivePrivileges": "welcome-gift",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Welcome e-Gift voucher worth Rs. 3,000 "
+    },
+    "backCard": {
+     "list": "Choose from an array of travel and lifestyle brands: Yatra, Hush Puppies/Bata, Pantaloons, Aditya Birla Fashion and Shoppers Stop"
+    },
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "prime-rewards",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent.  "
+    },
+    "backCard": [
+     {
+      "list": "Get 10 reward points on dining, departmental stores, movies and grocery spends "
+     },
+     {
+      "list": "Earn 2 reward points per Rs. 100 on all other retail spends, except fuel "
+     }
+    ],
+    "moreCard": [
+     {
+      "list": "Get 20 Reward Points on utility bill payment standing instructions. After 3000 points, earn 2 Reward Points for every Rs. 100 spent.  "
+     },
+     {
+      "list": "Get 10 reward points on dining, departmental stores, movies and grocery spends "
+     },
+     {
+      "list": "Earn 2 reward points per Rs. 100 on all other retail spends, except fuel "
+     },
+     {
+      "list": "Pay your outstanding card bill using reward points. 4 Reward Points = Re. 1 \n"
+     },
+     {
+      "list": "Enjoy a 1% fuel surcharge waiver on every transaction between Rs. 500 and Rs. 4,000 at all petrol pumps across India. (Extra service tax as applicable)  "
+     },
+     {
+      "list": "Maximum surcharge waiver of Rs. 250 per month, per statement cycle "
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "milestone-benefits",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Earn a Pizza Hut e-Voucher worth Rs. 1,000 on quarterly spends of Rs. 50,000 (Prime Pro cardholders: Voucher worth Rs. 500 on the same spends). "
+    },
+    "backCard": [
+     {
+      "list": "Renewal fee waived on annual spends of Rs. 3 lakhs. "
+     },
+     {
+      "list": "E-Gift Voucher worth Rs. 7,000 from Yatra.com/Pantaloons on annual spends of Rs. 5 lakhs."
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "lounge-benefits",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Complimentary membership to Priority Pass Program worth $99 "
+    },
+    "backCard": {
+     "list": "4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter) "
+    },
+    "moreCard": [
+     {
+      "list": "Complimentary membership to Priority Pass Program worth $99 "
+     },
+     {
+      "list": "4 complimentary International Priority Pass Lounge visits per calendar year, outside India (max. 2 visits per quarter)"
+     },
+     {
+      "list": "8 complimentary domestic airport lounge visits (max. 2 visits per quarter) "
+     },
+     {
+      "list": "For a list of lounges visit <a href =\"https://in.review.visa.com/content/dam/VCOM/regional/ap/india/global-elements/documents/in-participating-airport-lounges.pdf\">Visa</a>/<a href = \"https://specials.priceless.com/mastercard/images/05c74b3e-7c36-477c-8665-8d62e4aa62cf.pdf\">Mastercard</a>/<a href =\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/prime-lounge-list.pdf\">American Express</a>/<a href =\"https://www.rupay.co.in/lounges\">RuPay</a>"
+     },
+     {
+      "list": "<a href=\"https://www.prioritypass.com/en/airport-lounges\">Click here</a>  to know more about Priority Pass member lounges"
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "itc-silver-tier-membership",
+    "listType": "bullet",
+    "frontCard": [
+     {
+      "list": "Complimentary 1-year Club ITC Silver Tier Membership "
+     },
+     {
+      "list": "For detailed Terms & Conditions, refer to the <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/Detailed-offer-TnC.pdf\">link</a>"
+     }
+    ],
+    "compareText": ""
+   },
+   {
+    "exclusivePrivileges": "birthday-benefit",
+    "listType": "bullet",
+    "frontCard": {
+     "list": "Earn 20 Reward Points per Rs. 100 on birthday spends (valid one day before, on, and one day after your birthday)"
+    },
+    "backCard": {
+     "list": "Reward Points capped at 2,000 per calendar year "
+    },
+    "compareText": ""
+   }
+  ],
+  "mobileExclusivePrivilegesImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/rewards/exclusive-privileges-mobile.jpg",
+  "mobileExclusivePrivilegesImageText": "exclusive privileges mobile image",
+  "mobileSmallImage": "/static-resources/img/exlusive-privilage-small.png",
+  "mobileSmallImageText": "exclusive privileges small image",
+  "mobileLargeImage": "/static-resources/img/exlusive-privilage-large.png",
+  "mobileLargeImageText": "exclusive privileges large image",
+  "labelLookup": [
+   {
+    "label": "exclusive-privileges-more"
+   },
+   {
+    "label": "exclusive-privileges-less"
+   }
+  ]
+ },
+ "networkPrivilegesContainer": {
+  "title1": "Network",
+  "title2": "PRIVILEGES",
+  "networkPrivilegesLookup": [
+   {
+    "networkPrivileges": "mastercard",
+    "listType": "bullet",
+    "description": [
+     {
+      "list": "Enjoy 4 rounds of complimentary green fees access and up to 50% off on golf games, along with 1 complimentary lesson per month at selected golf courses across India. Click <a href =\"https://www1.mastercard.com/content/mc/campaign-exchange/moments/india/en/local-campaigns/tee-off-with-a-master-stroke.html\">here</a> to know more "
+     },
+     {
+      "list": "To view Mastercard privileges, <a href =\"https://specials.priceless.com/en-in/cardhome/SBI_Card_Prime?issuerId=201810190014&productId=202001060003\">Click here.</a>"
+     }
+    ],
+    "sideImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/rewards/network-privileges-desktop.jpg",
+    "sideImageAltText": "side image",
+    "compareText": ""
+   },
+   {
+    "networkPrivileges": "visa",
+    "listType": "bullet",
+    "description": [
+     {
+      "list": "Exclusive benefits across 900 luxury hotels worldwide "
+     },
+     {
+      "list": "Get Visa Concierge support <a href =\"https://www.concierge-asia.visa.com\">here.</a>"
+     }
+    ],
+    "sideImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/rewards/network-privileges-desktop.jpg",
+    "sideImageAltText": "side image",
+    "compareText": ""
+   },
+   {
+    "networkPrivileges": "american-express",
+    "listType": "bullet",
+    "description": [
+     {
+      "list": "Exclusive Global Benefits & Experiences – Just a <a href=\n\"https://isolate.menlosecurity.com/https://experiences.global/in\">click away.</a>\n"
+     },
+     {
+      "list": "Everyday Apps - Instant Rewards. Get up to Rs.600 instant discount at Swiggy, Zomato and Blinkit. <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/tnc/network-offers-terms-n-conditions.pdf\">Click here</a> to know more.\n "
+     },
+     {
+      "list": "Enjoy up to 25% discount at more than 500+ restaurants –Castles Barbeque, Yeti – The Himalayan Kitchen, Lord of The Drinks, Laidback Café and many more. <a href=\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/tnc/Dining-Offer-T&Cs.pdf\">Click here</a> for the complete list of participating restaurants and detailed T&Cs.\n "
+     },
+     {
+      "list": "These offers are brought to you by American Express and governed by their respective T&Cs.  Just a <a href=\n\"https://isolate.menlosecurity.com/https://experiences.global/in\">Click here </a> to know more.\n"
+     }
+    ],
+    "sideImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/rewards/network-privileges-desktop.jpg",
+    "sideImageAltText": "side image",
+    "compareText": ""
+   }
+  ]
+ },
+ "exploreRewardsContainer": {
+  "title1": "Explore",
+  "title2": "REWARDS",
+  "exploreRewardsLookup": [
+   {
+    "exploreRewards": "milestone-benefits",
+    "listType": "bullet",
+    "description": [
+     {
+      "list": "Rs. 1,000 Pizza Hut e-Voucher on reaching spends of Rs. 50,000 "
+     },
+     {
+      "list": "Renewal fee waived on annual spends of Rs. 3 lakhs "
+     },
+     {
+      "list": "Rs. 7,000 Yatra.com / Pantaloons e-Gift Voucher on annual spends of Rs. 5 lakhs  "
+     }
+    ],
+    "bonusRewardsImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/rewards/exclusive-milestone.png",
+    "bonusRewardsImageAltText": "rewards bg",
+    "milestoneNumber": [
+     {
+      "rewardTitle": "Rs. 1,000",
+      "rewardSubTitle": "Pizza Hut E-Voucher",
+      "milestoneLabels": "50K in a quarter"
+     },
+     {
+      "rewardTitle": "Waiver",
+      "rewardSubTitle": "of Renewal Fee",
+      "milestoneLabels": "3 Lakhs"
+     },
+     {
+      "rewardTitle": "Rs. 7,000",
+      "rewardSubTitle": " E-Gift Voucher",
+      "milestoneLabels": "5 Lakhs"
+     }
+    ]
+   },
+   {
+    "exploreRewards": "prime-rewards",
+    "listType": "bullet",
+    "description": [
+     {
+      "list": "Get 20 Reward Points on utility bill payment standing instructions. "
+     },
+     {
+      "list": "Get 10 reward points on dining, departmental stores and grocery spends "
+     },
+     {
+      "list": "Earn 2 reward points per Rs. 100 on all other retail spends, except fuel"
+     },
+     {
+      "list": "1% Fuel Surcharge Waiver across all petrol pumps. (Extra service tax as applicable)"
+     },
+     {
+      "list": "Maximum surcharge waiver of Rs. 250 per month, per statement cycle"
+     }
+    ],
+    "bonusRewardsImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/rewards/exclusive-rewards.png",
+    "bonusRewardsImageAltText": "rewards bg"
+   }
+  ],
+  "tickerContainer": {
+   "ticketText": "Secured card variant 'Advantage' also available",
+   "tickerImage": "/static-resources/img/ticker.svg",
+   "tickerImageAltText": "ticker image"
+  }
+ },
+ "feesAndChargesContainer": {
+  "title1": "Credit Card",
+  "title2": "FEE & CHARGES",
+  "annualFeeLabel": "Annual Fee: Rs.",
+  "annualFeeAmount": "2999",
+  "taxesLabel": "taxes",
+  "zeroFeeLabel": "",
+  "renewalFeeLabel": "Renewal Fee (per annum): Rs.",
+  "renewalFeeAmount": "2999",
+  "feesAndChargesSection": [
+   {
+    "tabLabel": "Fees & Charges",
+    "tabIconImage": "/static-resources/img/product/tab-rupee.svg",
+    "tabIconImageAltText": "tab rupee",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "section image",
+    "descriptionSection": [
+     {
+      "title": "Fees",
+      "listType": "bullet",
+      "description": [
+       {
+        "list": "Annual Fee: Rs. 2,999 + taxes"
+       },
+       {
+        "list": "Renewal Fee (per annum): Rs. 2,999 + taxes from second year onwards"
+       },
+       {
+        "list": "Add-on Card Fee (per annum): Nil"
+       }
+      ]
+     },
+     {
+      "title": "Fees and Charges",
+      "listType": "bullet",
+      "description": {
+       "list": "For information regarding fees and other applicable charges, please refer to the <a href=\"https://www.sbicard.com/en/most-important-terms-and-conditions.page\">Most Important Terms & Conditions</a>"
+      }
+     }
+    ]
+   },
+   {
+    "tabLabel": "FAQs",
+    "tabIconImage": "/static-resources/img/product/tab-faq.svg",
+    "tabIconImageAltText": "tab faq",
+    "sectionImage": "/static-resources/img/img/without-golden-rupee.png",
+    "sectionImageAltText": "section image",
+    "descriptionSection": {
+     "title": "FAQs",
+     "listType": "bullet",
+     "description": [
+      {
+       "list": "<b>What is Annual Fee and Renewal Fee of the card?</b></br>\nThe Annual Fee of the card is Rs. 2,999 + taxes. The Renewal Fee is Rs. 2,999 + taxes from second year onwards"
+      },
+      {
+       "list": "<b>Can I use my card internationally?</b></br>\nYes, you can use your SBI Card ELITE in over 24 million outlets across the globe, including 3,25,000 outlets in India. You can withdraw cash from over 1 million Visa or Mastercard or American Express ATMs across the globe."
+      },
+      {
+       "list": "<b>How can I apply for the card?</b></br>\nYou can apply for an SBI Credit Card through our Website <a href=\"https://www.sbicard.com/en/eapply.page\">sbicard.com</a> or via our Chatbot ILA. Alternatively, you can call SBI Card Helpline 39 02 02 02 (prefix your city STD code) or visit the nearest SBI branch."
+      }
+     ]
+    }
+   }
+  ],
+  "labelLookup": [
+   {
+    "label": "fee-more"
+   },
+   {
+    "label": "fee-less"
+   }
+  ]
+ },
+ "termsAndDocumentsContainer": {
+  "title1": "Terms &",
+  "title2": "DOCUMENTS",
+  "ctaSection": [
+   {
+    "ctaText": "Digital Membership Kit",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://static.sbicard.com/brochures-master/sbi-card-prime/brochure.html#p=1",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Order of Payment Settlement",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/en/order-of-payment-settlement.page",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Most Important Terms & Conditions",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+    "popupid": ""
+   },
+   {
+    "ctaText": "Terms & Conditions",
+    "ctaView": "",
+    "ctaTarget": "_blank",
+    "urlType": "external",
+    "internalurl": "",
+    "externalurl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/prime-and-primepro/PRIMe-TnCekit.pdf",
+    "popupid": ""
+   }
+  ]
+ },
+ "otherFeaturesContainer": {
+  "title1": "Other",
+  "title2": "FEATURES",
+  "otherFeaturesImage": "/static-resources/img/card/product-detail-assets/category-wise/category-assests/rewards/rewards-small.png",
+  "otherFeaturesAltText": "other features",
+  "otherFeaturesLookup": [
+   {
+    "otherFeatures": "contactless-advantage",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "<b>Tap & Pay with Ease:</b> Make everyday payments effortlessly with SBI Card PRIME. Simply tap your card on a secure reader for instant transactions. "
+     },
+     {
+      "list": "<b>Fast & Convenient:</b> No need to hand over your card or fumble for cash or coins. Tap and go for small, everyday payments in seconds. "
+     },
+     {
+      "list": "<b>Secure Transactions:</b> Your card stays in your hand during the transaction, reducing the risk of loss or fraud. Visa payWave’s unique security key ensures that even if the card is tapped multiple times, only one transaction is processed. "
+     },
+     {
+      "list": "<a href = \"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-signature-contactless-card/Signature%20Contactless%20FAQ.pdf\">Click here</a> for FAQs on contactless credit card. "
+     },
+     {
+      "list": "<a href =\"https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/cards/list-of-stores.pdf\">Click here</a> for the list of Merchants enabled for contactless transactions. "
+     }
+    ]
+   },
+   {
+    "otherFeatures": "global-acceptance",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Accepted in over 24 million outlets globally, including 3,25,000 in India "
+    }
+   },
+   {
+    "otherFeatures": "fraud-liability-cover",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Complimentary credit card fraud liability cover of Rs. 1 lakh. \n"
+     },
+     {
+      "list": "Coverage applies from 48 hours before reporting the loss up to 7 days after reporting. "
+     }
+    ]
+   },
+   {
+    "otherFeatures": "cash-access-across-the-world",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Withdraw cash from over 1 million Visa, Mastercard, and American Express ATMs across the globe "
+    }
+   },
+   {
+    "otherFeatures": "flexipay",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Convert eligible purchases into easy monthly EMIs. "
+     },
+     {
+      "list": "Applicable on transactions of Rs. 2,500 or more made using SBI Card PRIME. \n"
+     },
+     {
+      "list": "<a href=\"https://www.sbicard.com/en/personal/benefits/lower-interest-option/flexi-pay.page\">Click here</a> to know more "
+     }
+    ]
+   },
+   {
+    "otherFeatures": "add-on-cards",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Empower your family with <a href=\"https://www.sbicard.com/en/personal/benefits/add-on-card.page\">add-on cards</a> for your parents, spouse, children or siblings above the age of 18 "
+    }
+   },
+   {
+    "otherFeatures": "balance-transfer-on-emi",
+    "listType": "bullet",
+    "featuresDescription": [
+     {
+      "list": "Save money on your credit card repayments.  "
+     },
+     {
+      "list": "Transfer outstanding balances of other banks’ credit cards to your SBI Card PRIME at a lower interest rate and repay in easy EMIs. <a href=\"https://www.sbicard.com/en/personal/benefits/lower-interest-option/balance-transfer-on-emi.page\">Click here</a> to know about Balance Transfer on EMI. \n "
+     },
+     {
+      "list": "Log in to your account to avail this facility. \n"
+     }
+    ]
+   },
+   {
+    "otherFeatures": "utility-bill-payment-facility",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Pay your electricity, telephone, mobile and other utility bills using the Easy Bill Pay facility. <a href=\"https://www.sbicard.com/en/personal/benefits.page#area5\">Click here</a> to know more. "
+    }
+   },
+   {
+    "otherFeatures": "safe-and-secure",
+    "listType": "bullet",
+    "featuresDescription": {
+     "list": "Get enhanced security against counterfeiting and skimming with the chip and pin enabled SBI Card PRIME "
+    }
+   }
+  ],
+  "labelLookup": [
+   {
+    "label": "other-features-more"
+   },
+   {
+    "label": "other-features-less"
+   }
+  ]
+ },
+ "productVideosContainer": {
+  "title1": "Product",
+  "title2": "VIDEOS",
+  "productVideosSection": [
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/sbi-card-prime1.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "Live the Prime Life | SBI Card PRIME",
+    "videoLink": "https://www.youtube.com/watch?v=5EYmJfjFlUk"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/sbi-card-prime2.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "Celebrate milestones with SBI Card PRIME",
+    "videoLink": "https://www.youtube.com/watch?v=jw_Xvdki6vg"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/sbi-card-prime3.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "Make every birthday special | SBI Card PRIME",
+    "videoLink": "https://www.youtube.com/watch?v=9gmlocZ5sF4"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/sbi-card-prime4.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "Live the PRIME Life | SBI Card PRIME",
+    "videoLink": "https://www.youtube.com/watch?v=u5y_ktXNh_0"
+   },
+   {
+    "previewImage": "/static-resources/img/card/product-detail-assets/video-thumbnail/sbi-card-prime5.jpg",
+    "previewImageAltText": "video image",
+    "videoLabel": "SBI Card PRIME | Credit Card Benefits & Rewards | SBI Reward Card ",
+    "videoLink": "https://www.youtube.com/watch?v=FKiazBp1GhQ"
+   }
+  ]
+ }
+}
