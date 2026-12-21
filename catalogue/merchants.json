@@ -74,6 +74,17 @@
   "category": "travel"
  },
  {
+  "id": "benetton",
+  "names": [
+   "United Colors of Benetton",
+   "Benetton",
+   "UCB"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "fashion"
+ },
+ {
   "id": "bharat-gas",
   "names": [
    "Bharat Gas",
@@ -145,6 +156,16 @@
    "Cult.fit",
    "cult.fit",
    "Cult"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "other"
+ },
+ {
+  "id": "delhi-hyderabad-duty-free",
+  "names": [
+   "Delhi Duty Free",
+   "Hyderabad Duty Free"
   ],
   "upi_handles": [],
   "mcc": null,
@@ -235,6 +256,17 @@
   "category": "travel"
  },
  {
+  "id": "indianoil",
+  "names": [
+   "IndianOil",
+   "Indian Oil",
+   "IOCL"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "fuel"
+ },
+ {
   "id": "indigo",
   "names": [
    "IndiGo",
@@ -243,6 +275,15 @@
   "upi_handles": [],
   "mcc": null,
   "category": "travel"
+ },
+ {
+  "id": "interflora",
+  "names": [
+   "Interflora"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "other"
  },
  {
   "id": "makemytrip",
@@ -347,6 +388,17 @@
   "upi_handles": [],
   "mcc": null,
   "category": "electronics"
+ },
+ {
+  "id": "shop-express",
+  "names": [
+   "Shop Express",
+   "Shop Express 24*7",
+   "Shop Express 24 7"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "grocery"
  },
  {
   "id": "sony-liv",
@@ -462,6 +514,15 @@
   "category": "fashion"
  },
  {
+  "id": "william-penn",
+  "names": [
+   "William Penn"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "other"
+ },
+ {
   "id": "yatra",
   "names": [
    "Yatra"
@@ -487,55 +548,5 @@
   "upi_handles": [],
   "mcc": null,
   "category": "dining"
- },
- {
-  "id": "interflora",
-  "names": [
-   "Interflora"
-  ],
-  "upi_handles": [],
-  "mcc": null,
-  "category": "other"
- },
- {
-  "id": "benetton",
-  "names": [
-   "United Colors of Benetton",
-   "Benetton",
-   "UCB"
-  ],
-  "upi_handles": [],
-  "mcc": null,
-  "category": "fashion"
- },
- {
-  "id": "william-penn",
-  "names": [
-   "William Penn"
-  ],
-  "upi_handles": [],
-  "mcc": null,
-  "category": "other"
- },
- {
-  "id": "shop-express",
-  "names": [
-   "Shop Express",
-   "Shop Express 24*7",
-   "Shop Express 24 7"
-  ],
-  "upi_handles": [],
-  "mcc": null,
-  "category": "grocery"
- },
- {
-  "id": "delhi-hyderabad-duty-free",
-  "names": [
-   "Delhi Duty Free",
-   "Hyderabad Duty Free"
-  ],
-  "upi_handles": [],
-  "mcc": null,
-  "category": "other"
  }
 ]

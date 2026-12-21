@@ -258,12 +258,12 @@ Comprehensive Deposit Policy
 Erstwhile HDFC Ltd Deposits
  View More About Fixed Deposits
  Recurring Deposit
- View All About Recurring Deposit
+ View All About Regular Deposit
  Recurring Deposit Interest Rate
  Recurring Deposits Eligibility
  Need Help?
 My Passion Fund
- View More About Recurring Deposit
+ View More About Regular Deposit
  Senior Citizens Savings Scheme
  Safe Deposit Locker
  View All About Safe Deposit Locker
@@ -277,7 +277,7 @@ My Passion Fund
  categoriesView All About Credit Cards
  Everyday Rewards5
  Premium2
- Digital Credit Cards4
+ Digital Credit Cards3
  Lifestyle7
  Fuel & Travel3
 Millennia Credit Card
@@ -294,8 +294,6 @@ Diners Club Black Metal Edition Credit Card
 If the world is where you belong, Welcome to the Club
 PIXEL Play Credit Card
 Not Your Usual Credit Card
-PIXEL TIMES Credit Card
-Made to Entertain
 PIXEL Go Credit Card
 Not Your Usual Credit Card
 HDFC Bank UPI RuPay Credit Card
@@ -444,7 +442,6 @@ Credit Card Activation
  Two Wheeler Loan
  Digital Loan Against Mutual Funds
  GIGA Auto Loan
- Two Wheeler Top Up Loan
  Marriage Loan
  Personal Loan Top Up
  Used Car Loan
@@ -458,7 +455,6 @@ Manage Your Loan Account
  View All About Vehicle Loans
  New Car Loan
  EV Bike Loan
- Two Wheeler Top Up Loan
  EV Car Loan
  Used Car Loan
  Two Wheeler Loan
@@ -480,7 +476,6 @@ Loan e NACH & e Mandate
  Home Loan Balance Transfer
  Rural Housing Loans
  Top Up Loans
- Home Loan Customer Service Portal
  Need Help?
 Home Loan Portal
  View More About Home Loans
@@ -496,7 +491,6 @@ Home Loan Portal
  Gold Loan
  Loan Against Securities
  GIGA Auto Loan
- Two Wheeler Top Up Loan
  Doctor Loan
  New Car Loan
  Digital Loan Against Mutual Funds
@@ -516,7 +510,6 @@ Manage Your Loan Account
  Gold Loan Top Up
  Loan Against Securities
  Loan Against Car
- Two Wheeler Top Up Loan
  Digital Loan Against Mutual Funds
  Gold Loan
  Need Help?
@@ -1227,7 +1220,7 @@ Update KYC
  Turnover Greater Than ₹ 7.5 Crores
  Business Overdraft Loan
  Dukandar Overdraft Facility
- GST Overdraft Loan
+ Xpress GST Overdraft Loan
  Overdraft Against Property
  Loan for Specific Industry Segments
  View All
@@ -1812,46 +1805,46 @@ WhatsApp Banking
 IVR
 NetBanking
 To enable card controls through NetBanking:
-Log in to HDFC Bank NetBanking using your Customer ID
-Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits
-View your current domestic and international usage limits
-Enable/disable Online, Contactless, and International usage
-Click Update, enter the OTP sent to your registered mobile number, and click Continue
-Your card controls will be updated instantly
+Log in to HDFC Bank NetBanking using your Customer ID.
+Go to Cards > Select Card > Manage Card > Manage Domestic & International Limits.
+View your current domestic and international usage limits.
+Enable/disable Online, Contactless, and International usage.
+Click Update, enter the OTP sent to your registered mobile number, and click Continue.
+Your card controls will be updated instantly.
  Login Now
 HDFC Bank App
 To enable card controls through the HDFC Bank App:
-Log in and go to Cards
-Select your Credit Card and tap Manage Limits
-Enable/disable Online, Contactless, and International transactions, or update transaction limits
-Tap Update and enter your MPIN. Your changes will be applied instantly
-For advanced card management, visit https://mycards.hdfc.bank.in/
+Log in and go to Cards.
+Select your Credit Card and tap Manage Limits.
+Enable/disable Online, Contactless, and International transactions, or update transaction limits.
+Tap Update and enter your MPIN. Your changes will be applied instantly.
+For advanced card management, visit https://mycards.hdfc.bank.in/.
  Download App
 MyCards
 To enable card controls through MyCards:
-Visit https://mycards.hdfc.bank.in/
-Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card
-Open the Card Control tab
-Enable/disable Online, Contactless, and International transactions, or update usage limits
-Confirm your changes. They will be applied instantly
+Visit https://mycards.hdfc.bank.in/.
+Log in using your registered mobile number and OTP. First-time users must enter the last four digits of their card.
+Open the Card Control tab.
+Enable/disable Online, Contactless, and International transactions, or update usage limits.
+Confirm your changes. They will be applied instantly.
  MyCard
 PayZapp
 To enable card controls through PayZapp: 
-Log in and go to MyCards > Go to MyCards
-Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card
-Open the Card Control tab
-Enable/disable Online, Contactless, and International transactions, or update usage limits
-Confirm your changes. They will be applied instantly
+Log in and go to MyCards > Go to MyCards.
+Sign in using your registered mobile number and OTP. First-time users must enter the last four digits of their Credit Card.
+Open the Card Control tab.
+Enable/disable Online, Contactless, and International transactions, or update usage limits.
+Confirm your changes. They will be applied instantly.
  Download App
  Know More
 WhatsApp Banking
 To enable card controls through WhatsApp Banking:
-Save HDFC Bank's official WhatsApp number 7070022222
-Send "Credit Card"
-Select Manage My Card, then choose Domestic / International / Enhance Limits
-Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number
-Enter the last four digits of your Credit Card
-Your updated transaction status will be displayed
+Save HDFC Bank's official WhatsApp number 7070022222.
+Send "Credit Card".
+Select Manage My Card, then choose Domestic / International / Enhance Limits.
+Select the transaction type, set the preferred limit, and verify using the OTP sent to your registered mobile number.
+Enter the last four digits of your Credit Card.
+Your updated transaction status will be displayed.
  Chat Banking
  Know More
 IVR

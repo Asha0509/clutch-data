@@ -258,12 +258,12 @@ Comprehensive Deposit Policy
 Erstwhile HDFC Ltd Deposits
  View More About Fixed Deposits
  Recurring Deposit
- View All About Regular Deposit
+ View All About Recurring Deposit
  Recurring Deposit Interest Rate
  Recurring Deposits Eligibility
  Need Help?
 My Passion Fund
- View More About Regular Deposit
+ View More About Recurring Deposit
  Senior Citizens Savings Scheme
  Safe Deposit Locker
  View All About Safe Deposit Locker
@@ -476,6 +476,7 @@ Loan e NACH & e Mandate
  Home Loan Balance Transfer
  Rural Housing Loans
  Top Up Loans
+ Home Loan Customer Service Portal
  Need Help?
 Home Loan Portal
  View More About Home Loans

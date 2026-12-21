@@ -1,9 +1,14 @@
 {
  "date": "2026-12-21",
  "changed": [
-  "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/simply-save-sbi-card.json"
+  "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
  ],
- "noise": [],
+ "noise": [
+  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card"
+ ],
  "failed": [],
- "total": 23
+ "total": 22
 }
