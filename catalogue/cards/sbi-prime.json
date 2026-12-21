@@ -3,7 +3,9 @@
   "bank": "SBI Card",
   "name": "SBI Card PRIME",
   "networks": [
-    "visa"
+    "visa",
+    "mastercard",
+    "amex"
   ],
   "fee": {
     "annual_inr": 2999,

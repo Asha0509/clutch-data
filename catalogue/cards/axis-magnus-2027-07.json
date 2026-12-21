@@ -7,7 +7,6 @@
   ],
   "fee": {
     "annual_inr": 15000,
-    "joining_inr": 12500,
     "source": {
       "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf",
       "verified_at": "2026-12-21"
