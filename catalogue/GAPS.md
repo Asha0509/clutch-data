@@ -176,3 +176,15 @@ Select (24 months, IDFC MITC); Amex Platinum Travel and IndusInd Legend (never, 
 - Clutch can't tell a flight from a hotel on MakeMyTrip, Cleartrip, EaseMyTrip or Yatra, so those get the flight rate (the lower one). Goibibo, IRCTC trains and buses aren't in `merchants.json` yet.
 - Not started: ICICI iShop, SBI, Amex Reward Multiplier, other banks' portals.
 - Bills: Infinia, Freedom and MoneyBack+ now carry HDFC's MITC fees (rent, fuel above ₹15,000, utilities above ₹50,000 a month). Their reward exclusions (rent, government, wallets…) aren't in their sources yet: until then Clutch may show rewards on bills these cards don't pay. Also no bill rules yet for icici-platinum-debit, idfc-first-classic, indusind-platinum-rupay, indusind-visa-platinum-debit, kotak-811-debit, yes-emi, yes-private (the IDFC and IndusInd pages list fees; next round).
+
+## 2026-12-22, second round (fixed and still open)
+
+- Fixed: Infinia point values (₹1 a point on flights and hotels, up to ₹0.30 as statement credit, from its own page); its rent, government, fuel and wallet exclusions and the 2,000-point caps on grocery, utilities and telecom (10,000 on insurance), from its reward-points terms.
+- Fixed: Freedom and MoneyBack+ exclusions (fuel, rent, government, wallets, vouchers, cash) from their own terms; ICICI Platinum debit exclusions from ICICI's debit terms; IDFC Classic fees from the IDFC MITC ("₹20,000 on any other IDFC FIRST Bank credit card").
+- Fixed: SmartBuy now cites the rules page HDFC links from the Regalia Gold page (valid to 31 Mar 2027). Regalia Gold added from its own SmartBuy page (5X flights, 10X hotels; 6.25% flight savings = 5X × 5 points per ₹200 × ₹0.50) with the "Regalia" cap of 4,000.
+- Fixed: SmartBuy caps on points cards count accelerated points only (`counts: bonus`); 0.2.7 ignores this and errs low.
+- Fixed: Goibibo, IRCTC and redBus in `merchants.json`; SmartBuy trains (3X / 1%) and buses (5X / 5%).
+- Rule (gap 5): `travel` also holds Uber and Ola. No rule uses the category today; travel rules must use merchant lists or MCCs. A separate cab category would break 0.2.7 (it rejects unknown category names).
+- Open: IDBI says "1 Delight Points=0.25 paisa" (likely ₹0.25, not used until IDBI confirms); ICICI's debit pages give no value per point.
+- Open: IndusInd Platinum RuPay fees: the MITC's columns mix which cards are exempt; needs the bank's card page or a clean PDF. YES EMI and YES Private: no bill rules in our sources.
+- Open: the 5% "other card" SmartBuy rate may come on top of the card's base rate; still counted without it.
