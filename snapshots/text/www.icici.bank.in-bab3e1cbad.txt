@@ -418,7 +418,7 @@ Make your everyday UPI payments more rewarding with an ICICI Bank RuPay Credit C
  Know more
  APPLY
  SAVE 
-30,022 PEOPLE ARE INTERESTED
+29,814 PEOPLE ARE INTERESTED
 BEST FOR
 UPI Transactions and Savings
 Seamless UPI linking
@@ -668,25 +668,6 @@ Pay your bills: Pay your Credit Card bills on or before the due date
 Track rewards: Check and redeem your reward points
 Convert to EMI: Convert eligible purchases into easy EMIs
 For any assistance, you may call ICICI Bank Customer Care on 1800 1080.
-How to Make UPI Payments Using a RuPay Credit Card?
-Step 1: Link your Card on the ICICI Bank iMobile app
-Log into the app
-Click on the ‘UPI Payments’ tab
-Click on ‘UPI Settings’
-Click on the button at the bottom-right side of the screen
-Select ‘RuPay Credit Card’
-Select ICICI Bank and enter the last 6 digits of your Credit Card number
-Verify the Card details and click on ‘Confirm’
-On the iMobile app, you don’t need a separate UPI PIN. Your MPIN or login credentials are used for authentication. On third-party UPI apps, you will need to enter the Card’s expiry date and create a separate UPI PIN while linking.
-Step 2: Pay at a merchant
-Scan and pay: Open the ICICI Bank iMobile app > Scan any QR > Select ‘Pay with RuPay Credit Card’ > Enter UPI PIN > Confirm
-Online or in-app: Enter your UPI ID at the merchant’s app or website, then approve the request on the ICICI Bank iMobile app at UPI Payments > Payment Requests > Accept
-Keep in mind
-You can link your Card to UPI 1 hour after the Card is created
-The mobile number on your UPI app must match the one registered with your ICICI Bank RuPay Credit Card
-For online (non-QR) UPI payments, online transactions must be enabled on your Card
-If your Card is renewed or replaced, you’ll need to link it again on your UPI apps
-All of them support UPI payments.
 Where Are RuPay Credit Cards Accepted? 
 Your ICICI Bank RuPay Credit Card is accepted pan-India at:
 Retail stores and outlets with Card machines (POS terminals)
@@ -725,6 +706,25 @@ Step 4: Select ‘RuPay Credit Card’
 Step 5: Click on ‘Enter Last 6 digits of Credit Card’ and enter the corresponding digits of the Credit Card Number
 Step 6: Enter your 4-digit PIN
 Step 7: Click on ‘Confirm’.
+How to Make UPI Payments Using a RuPay Credit Card?
+Step 1: Link your Card on the ICICI Bank iMobile app
+Log into the app
+Click on the ‘UPI Payments’ tab
+Click on ‘UPI Settings’
+Click on the button at the bottom-right side of the screen
+Select ‘RuPay Credit Card’
+Select ICICI Bank and enter the last 6 digits of your Credit Card number
+Verify the Card details and click on ‘Confirm’
+On the iMobile app, you don’t need a separate UPI PIN. Your MPIN or login credentials are used for authentication. On third-party UPI apps, you will need to enter the Card’s expiry date and create a separate UPI PIN while linking.
+Step 2: Pay at a merchant
+Scan and pay: Open the ICICI Bank iMobile app > Scan any QR > Select ‘Pay with RuPay Credit Card’ > Enter UPI PIN > Confirm
+Online or in-app: Enter your UPI ID at the merchant’s app or website, then approve the request on the ICICI Bank iMobile app at UPI Payments > Payment Requests > Accept
+Keep in mind
+You can link your Card to UPI 1 hour after the Card is created
+The mobile number on your UPI app must match the one registered with your ICICI Bank RuPay Credit Card
+For online (non-QR) UPI payments, online transactions must be enabled on your Card
+If your Card is renewed or replaced, you’ll need to link it again on your UPI apps
+All of them support UPI payments.
 Will I need a separate UPI PIN for my ICICI Bank RuPay Credit Card for payments?
 Yes, the UPI PIN requirement may differ depending on the platform used for linking your ICICI Bank RuPay Credit Card.
 On ICICI Bank iMobile App (Non-Logged In Section): No separate UPI PIN is required. Your MPIN will be used for authentication.

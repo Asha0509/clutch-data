@@ -1,6 +1,6 @@
 https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf
 
-Updated on 16th December’26
+Updated on 21th December’26
 PART I KEY FACT STATEMENT CUM MOST IMPORTANT TERMS & CONDITIONS FOR CREDIT
 CARDS
 Table of Contents
@@ -59,7 +59,7 @@ e
 G) Grievance Redressal and Compensation Framework ..................................................................... 20
 ta
 D
-i. Grievance redressal and escalation process: ................................................................................................... 20 4
+i. Grievance redressal and escalation process: ................................................................................................... 20 5
 2
 ii. Timeline for redressal of grievances: ............................................................................................................... 20
 .4
@@ -75,7 +75,7 @@ H) Disclosure ..................................................................
 I) Reward Points and Cashpoints ......................................................................................................... 21
 J) Other Important Information .............................................................................................................. 26
 Page 1 of 50 Back to Table of Content
-Updated on 16th December’26
+Updated on 21th December’26
 K) Lounge Access ................................................................................................................................... 27
 Complimentary Lounge Access Within India for BizBlack Metal Card and BizPower: ........................ 28
 L) Goods and Services Tax (GST) ......................................................................................................... 28
@@ -131,7 +131,7 @@ d
 HDFC Bank waiver on minimum e
 ta
 transaction of ₹400 & D
-4
+5
 maximum transaction 2
 .4
 of ₹5000. Maximum n
@@ -143,7 +143,7 @@ statement cycle V
 6E Rewards Indigo ₹ 1,500 NA Fuel Surcharge waiver 2.50%
 XL (****) Not Applicable
 Page 2 of 50 Back to Table of Content
-Updated on 16th December’26
+Updated on 21th December’26
 Regalia First, ₹ 1,000 ₹1 Lakh / Annum 1% fuel surcharge 3.50%
 Business Regalia waiver on minimum
 First ## transaction of ₹400 &
@@ -198,7 +198,7 @@ e
 waiver of ₹500 per
 ta
 D
-statement cycle 4
+statement cycle 5
 2
 .4
 1% fuel surcharge
@@ -213,7 +213,7 @@ of ₹5000. Maximum
 waiver of ₹250 per
 statement cycle
 Page 3 of 50 Back to Table of Content
-Updated on 16th December’26
+Updated on 21th December’26
 Millennia ₹1 Lakh / Annum 1% fuel surcharge
 waiver on minimum
 transaction of ₹400 &
@@ -277,7 +277,7 @@ d
 Paytm HDFC Bank ₹60,000 within 1% fuel surcharge e
 ta
 Select Business 90 days for 1st waiver on minimum D
-4
+5
 year transaction of ₹400 & 2
 .4
 membership fee maximum transaction n
@@ -289,7 +289,7 @@ Annum for waiver of ₹250 per V
 annual fee statement cycle
 Best Price Save Max ₹75,000 / Annum
 Page 4 of 50 Back to Table of Content
-Updated on 16th December’26
+Updated on 21th December’26
 Pine Labs HDFC ₹75,000 within
 Bank Pro 90 days for 1st 1% fuel surcharge
 year waiver on minimum
@@ -353,7 +353,7 @@ e
 Bank 90 days for 1st
 ta
 D
-year 4
+year 5
 2
 membership fee
 n
@@ -367,7 +367,7 @@ renewal fee
 Retailio HDFC Bank ₹50,000 / Annum
 Flipkart Wholesale ₹3 lakh / Annum
 Page 5 of 50 Back to Table of Content
-Updated on 16th December’26
+Updated on 21th December’26
 Tata Neu Plus HDFC ₹1 lakh / Annum
 Bank
 Shoppers Stop ₹ 299
@@ -432,7 +432,7 @@ D
 PhonePe HDFC ₹ 499 +
 (spends
 transaction of ₹400 &
-4
+5
 2
 Bank Uno Credit Applicable maximum transaction 3.5% .4
 Card taxes
@@ -447,7 +447,7 @@ No waiver on
 Joining Fee.
 #FCC charges on Times Titanium to change from 2% to 3.5% (w.e.f 10th Feb’2024)
 Page 6 of 50 Back to Table of Content
-Updated on 16th December’26
+Updated on 21th December’26
 ## FCC charges changing to 3.5% w.e.f 1st August’24
 * Exclude transactions - Cash on Call, Balance Transfer, Cash Withdrawal
 ** Fuel Surcharge waiver: Fuel Surcharge Waiver will be capped at 1% of the eligible fuel
@@ -502,7 +502,7 @@ d
 carry a finance charge equal to charges on any new charges or fees, as it may deem e ta
 revolving credit (Refer schedule of charges) from D
 appropriate, with due intimation to the customer.
-4
+5
 the date of withdrawal until the date of full 2
 For interest rates, pre-closure, and cancellation .4
 payment. The finance charge is subject to n
@@ -585,7 +585,7 @@ i. Duplicate physical statement charges: ₹10 e
 ₹101 to ₹500 ₹100/- ta
 per duplicate physical statement D
 ₹501 to ₹1,000 ₹500/-
-3
+5
 2
 ₹1,001 to ₹5,000 ₹600/- j. Insta Loan, Jumbo Loan, and Smart EMI: .4
 n
@@ -657,7 +657,7 @@ d
 e
 person per visit. these fees, so you must pay them ta
 D
-n. V2P SmartHub Vyapar charge: Flat interest u. Global Value Program - Annual Membership 3
+n. V2P SmartHub Vyapar charge: Flat interest u. Global Value Program - Annual Membership 5
 2
 of 1% + GST on the transaction amount will be Fees of Rs. 199+GST will be charged for .4
 n
@@ -735,7 +735,7 @@ status due to non-payment, applicable finance
 e ta
 D
 2nd May will have a credit period of 27 days
-charges will be levied till the receipt of complete 2 3
+charges will be levied till the receipt of complete 2 5
 v. Finance charges for both revolving credit .4
 and cash advances: payment towards the card outstanding. n o
 is
@@ -807,7 +807,7 @@ will reflect as the component of the total amount d
 3.75% per month (i.e., 45% per annum) * No of e
 payable by you. ta
 days) / 365. Therefore, D
-Interest calculated = (outstanding amount* e. Interest on ₹15,000 @ 3.75% per month (i.e., .4 2 3
+Interest calculated = (outstanding amount* e. Interest on ₹15,000 @ 3.75% per month (i.e., .4 2 5
 3.75% per month (i.e., 45% per annum) * No of
 45% per annum) from 10 Apr to 14 May (i.e. for n
 o
@@ -891,7 +891,7 @@ d
 A 1,18,692.00 Final MAD 5899.71 e
 Outstanding Balance ta
 OVL amount (Total Amount due – Credit Limit) = D
-B Finance Charges 8,390.96 3
+B Finance Charges 8,390.96 5
 ₹5,899.71, which is greater than the Computed 2
 .4
 C Fees and Charges 1689.35 MAD of ₹3778.65; MAD = OVL (₹5899.71) n
@@ -988,7 +988,7 @@ e
 (excluding Infinia (Metal edition)) (w.e.f 1st
 billing cycle at least once, as per their ta
 D
-August’24) convenience, by reaching out through phone 3
+August’24) convenience, by reaching out through phone 5
 2
 banking, .4
 Late Payment n
@@ -1081,7 +1081,7 @@ Minimum Amount Due (MAD) post failure to e ta
 Such payment should be made before the D
 Payment Due Date. Clear funds need to be
 recover Total Amount Due (TAD) shall lead to
-2 3
+2 5
 levy of the autopay return charges on the net .4
 credited to HDFC Bank Card account on or
 payable amount remaining due and outstanding n o
@@ -1167,7 +1167,7 @@ d
 charge on temporary basis pending investigation. date by which clear funds must be credited to the e
 ta
 If on completion of subsequent investigations, credit card, however 3 grace days are provided D
-3
+5
 the liability of such charges is to the to accommodate for processing time of 2
 .4
 Cardmembers account, the charge will be payments. The Bank shall report a credit card n
@@ -1252,7 +1252,7 @@ customer, a temporary credit equivalent to the control regulations, law of the l
 amount disputed by customer will be provided to Regulatory authorities as applicable from time to d e
 ta
 the Credit Card account of the customer. time, the card will not be used for transactions D
-3
+5
 An additional surcharge may be applied by the involving Forex trading, lottery, betting, gambling, 2
 .4
 merchant to the swiped amount. For complete dating, Bitcoins, Virtual currency which I/We n
@@ -1343,7 +1343,7 @@ withdrawal of features/ benefits as well as
 ta
 D
 credit card account even after closure of
-complete termination of the Credit Card. If any 3
+complete termination of the Credit Card. If any 5
 2
 card, Subject to Outstanding payable on card.
 such action is taken by the Bank onus will be on
@@ -1427,7 +1427,7 @@ Card control > Services > ta
 D
 30 (thirty) days, the card account shall be closed
 Security > Hotlist
-3
+5
 2
 by the Bank, subject to payment of all dues by
 EVA Visit www.hdfc.bank.in > Click
@@ -1523,7 +1523,7 @@ If customer suspects any unauthorised e
 acted fraudulently the Cardmember will be liable
 ta
 transaction, customer should inform the bank D
-for all losses. If the Cardmember acts without 3
+for all losses. If the Cardmember acts without 5
 reasonable care, the Cardmember may be liable
 through channels mentioned in Section E(ii) & .4 2
 E(iii) for blocking of card to avoid further n
@@ -1619,7 +1619,7 @@ erroneous by customers, which require specific e
 received a satisfactory response for your queries reference to a merchant establishment will be
 ta
 D
-with other channels. Please write to Mr. handled as per chargeback rules laid down by .4 2 3
+with other channels. Please write to Mr. handled as per chargeback rules laid down by .4 2 5
 Shanmugasundar R (Grievance Redressal
 card networks (VISA / MasterCard / Diners / n
 o
@@ -1705,7 +1705,7 @@ e
 card is overdue, with due intimation to the Diners Black Metal and Biz Black Cards, Reward
 ta
 D
-Points are earned on transactions amounts in 3
+Points are earned on transactions amounts in 5
 cardholder. The Bank hereby informs the 2
 Cardmember that fresh/ update on cardholder’s
 multiple of ₹150, residual amounts or
@@ -1782,7 +1782,7 @@ First/Diners Black/ Diners outstanding balance in card statement. However, –
 d
 Clubmiles/ Diners Swiggy Money earned for statements generated e ta
 Premium/ Diners prior to 21st June’24 will be redeemable on D
-3
+5
 Privilege/ Diners Swiggy app. Swiggy One Membership shall be .4 2
 Rewardz/ Equitas governed by terms and conditions available at n o
 Elegance Card/ Equitas https://www.swiggy.com/terms-and-conditions.
@@ -1862,7 +1862,7 @@ d
 e
 Important notice for Customers who have been the cashback. ta
 D
-card members on or before 30th June 2015: Note – For statements generated post 21st 3
+card members on or before 30th June 2015: Note – For statements generated post 21st 5
 2
 W.e.f. 18th March 2020, when you receive a new June’24, cashback earned using Swiggy HDFC .4
 n
@@ -1929,7 +1929,7 @@ g. With effect from 1st Jan 2023, Reward Points d
 Education payments made through third- e
 redemption for flights & hotels bookings are ta
 party apps like (but not limited to) CRED, D
-capped per calendar month at 1,50,000 reward 3
+capped per calendar month at 1,50,000 reward 5
 Cheq, MobiKwik, etc will not earn Reward 2
 points for Infinia, 75,000 reward points for Diners
 .4
@@ -2015,7 +2015,7 @@ branded and Business cards on the bank's d
 the last statemented balance / billed outstanding, e ta
 website.This condition applies for transactions D
 then the excess amount post adjustment against
-3
+5
 done on HDFC Bank Smartbuy. This is in effect 2
 last statement balance / billed outstanding will be .4
 refunded to your account, provided the said
@@ -2113,7 +2113,7 @@ ta
 D
 earned in a statement cycle for Infinia/infinia
 • (*) applicable only on the spend categories
-2 3
+2 5
 that does not have an existing Fair Usage .4
 Metal is 2,00,000. Policy n o
 • The maximum reward points that can be is
@@ -2129,28 +2129,33 @@ Diners Privilege, Diners ClubMiles, Diners Saver Credit Card and it will be a vi
 Premium Card is 50,000. only card. The virtual card details will be
 Page 26 of 50 Back to
 Table of Content
-available in the MyCards platform. quarterly spends criteria. April - June'26
-Customers can call on the IVR number spends will be considered for availing lounge
-(1860 266 0333) to set the PIN of their access from July 1st, 2026.
-virtual card. • Diners Privilege Credit Card customers can
-Capital Account transactions outside avail lounge access by downloading
-India such as “Opening of an account vouchers from SmartBuy on meeting
-with a bank outside India, Investment, quarterly spends criteria. April - June'26
-setting up of an entity and purchase of spends will be considered for availing lounge
-Immovable Property” are not allowed/ access from July 1st, 2026.
-permitted using HDFC Bank’s Credit • Bank offers complimentary lounge access
-Card.” through an aggregator and does not take
-b) Over Limit Credit Facility & Add- on card any responsibility towards denial of service
-facility will not be provided for Micro or quality of service offered at the lounge.
-Enterprise Card. Airport Lounge Access outside India:
-c) Eligibility for all EMI products on Credit • Infinia, Infinia (Metal Edition):
-card (Insta Loan, SmartEMI and Complimentary priority pass membership for
-EasyEMI, etc;) is subject to HDFC Primary and add-on card holders with
-Bank’s current policies and applicable unlimited lounge access for priority pass
-regulatory requirements. Your eligibility card holder.
-may change if you have overdue • Regalia Gold, Regalia, Regalia Activ,
-payments or exceed your credit limit Business Regalia and Biz
-(Over Limit Credit). Power: Complimentary Priority Pass
+available in the MyCards platform. meeting spends criteria. This voucher is to
+Customers can call on the IVR number be presented at the lounge to avail access.
+(1860 266 0333) to set the PIN of their • Regalia Gold / Biz Power Credit Card
+virtual card. customers can avail lounge access by
+Capital Account transactions outside swiping their credit cards on meeting
+India such as “Opening of an account quarterly spends criteria. April - June'26
+with a bank outside India, Investment, spends will be considered for availing lounge
+setting up of an entity and purchase of access from July 1st, 2026.
+Immovable Property” are not allowed/ • Diners Privilege Credit Card customers can
+permitted using HDFC Bank’s Credit avail lounge access by downloading
+Card.” vouchers from SmartBuy on meeting
+b) Over Limit Credit Facility & Add- on card quarterly spends criteria. April - June'26
+facility will not be provided for Micro spends will be considered for availing lounge
+Enterprise Card. access from July 1st, 2026.
+c) Eligibility for all EMI products on Credit • Bank offers complimentary lounge access
+card (Insta Loan, SmartEMI and through an aggregator and does not take
+EasyEMI, etc;) is subject to HDFC any responsibility towards denial of service
+Bank’s current policies and applicable or quality of service offered at the lounge.
+regulatory requirements. Over limit credit Airport Lounge Access outside India:
+card transaction do not qualify for any • Infinia, Infinia (Metal Edition):
+sorts of EMI facility. In case such over Complimentary priority pass membership for
+limit transaction is processed for EMI, the Primary and add-on card holders with
+EMI facility which could have been unlimited lounge access for priority pass
+otherwise accorded to the Cardholder in card holder.
+respect of such transaction shall be liable • Regalia Gold, Regalia, Regalia Activ,
+to reversed and the transaction shall be Business Regalia and Biz
+considered as full swipe transaction only. Power: Complimentary Priority Pass
 d) Transactions will be declined for below membership for Primary and Add-on card
 MCC’s transactions performed in Micro holders is offered if customer requests for
 Enterprise card. the same via phone banking. Minimum 4
@@ -2160,215 +2165,222 @@ MCC codes - • Diners Club Credit Cardholders can use
 5094/5723/5813/5816/5921/5944/5947/5 their credit card to avail lounge access
 967/6051/6211/6540/7011/7012/7273/78 outside India
 00/7801/7996/8299/8211/8220/8651/922 • Diners Privilege Credit Card customers can
-3 avail international lounge access by
-K) Lounge Access downloading vouchers from SmartBuy on
-Airport Lounge Access within India: meeting quarterly spends criteria. April -
-• Infinia, Infinia (Metal Edition), Diners Black, June'26 spends will be considered for
-Diners Black Metal, Biz Black, Regalia availing lounge access from July 1st, 2026.
-Activ, Biz Black customers can avail lounge • Charging of Lounge Access using Priority 2 6
+3 avail international lounge access by 6
+2
 0
-access by swiping their credit card at the Pass
+K) Lounge Access downloading vouchers from SmartBuy on
 r
 2
 e
-lounge terminal. • Priority Pass - Charge of $27 + taxes, will be b
+Airport Lounge Access within India: meeting quarterly spends criteria. April -
 m
-• Rs. 2 will be debited from the card and later applicable on all the lounge visits exceeding c e
+b
+• Infinia, Infinia (Metal Edition), Diners Black, June'26 spends will be considered for c e
 e
-reversed as confirmation that lounge access the complimentary limit. D
+Diners Black Metal, Biz Black, Regalia availing lounge access from July 1st, 2026. D
 –
-is availed. Lounge Access once availed • Infinia, Infinia (Metal Edition): d
+Activ, Biz Black customers can avail lounge • Charging of Lounge Access using Priority d
 e
-cannot be cancelled. Complimentary priority pass membership for ta
+access by swiping their credit card at the Pass ta
 D
-• Regalia, Business Regalia, Millennia Credit Primary and add-on card holders with 3
+lounge terminal. • Priority Pass - Charge of $27 + taxes, will be 5
 2
-Cards offer domestic lounge access via unlimited lounge access for priority pass .4
+• Rs. 2 will be debited from the card and later applicable on all the lounge visits exceeding .4
 n
-vouchers and on meeting spends criteria. card holder. o is
-This service is offered as a voucher. • Diners Club Credit Card - All visits r e
+reversed as confirmation that lounge access the complimentary limit. o is
+is availed. Lounge Access once availed • Infinia, Infinia (Metal Edition): r e
 V
+cannot be cancelled. Complimentary priority pass membership for
+• Regalia, Business Regalia, Millennia Credit Primary and add-on card holders with
+Cards offer domestic lounge access via unlimited lounge access for priority pass
+vouchers and on meeting spends criteria. card holder.
+This service is offered as a voucher. • Diners Club Credit Card - All visits
 Customer is expected to visit the respective exceeding the complimentary limit will be
 portal to download lounge voucher on charged at the prevailing lounge rate
-meeting spends criteria. This voucher is to inclusive of taxes. Card validation charges
-be presented at the lounge to avail access. for the lounge will be levied and not
-• Regalia Gold / Biz Power Credit Card reversed.
-customers can avail lounge access by • Regalia Gold, Regalia, Regalia Activ,
-swiping their credit cards on meeting Business Regalia and Biz Power: ll visits
 Page 27 of 50 Back to
 Table of Content
-exceeding the complimentary limit will be POP and POS are in the same state then
-charged at the prevailing lounge rate applicable GST would be CGST and SGST /
-inclusive of taxes. Card validation charges UTGST else, IGST. GST For FEE & Charges /
-for the lounge will be levied and not Interest transactions Billed on statement date will
-reversed. reflect in next month statement. GST levied will
-• Please ensure the safety of your Priority not be reversed on Any dispute on Fee &
-Pass to avoid misuse. The priority pass is Charges / interest.
-not transferable. Bank has the right to M) TDS on withdrawals above Rs 1 crore:
-withdraw the Priority Pass membership, or TDS@2% is applicable on aggregate cash
-any other benefit associated with your credit withdrawals exceeding Rs 1 Cr from accounts
-card if your card is closed or remains and cards, in a FY. Visit www.hdfc.bank.in for
-inactive for more than 90 days. These details.
-charges will be billed on your subsequent In line with RBI mandate, basis the nature and
-statement within 90 days of date of visit and purpose of the transactions carried out on your
-this transaction will not accrue Reward credit card, customers are advised not to make
-Points. Currency conversion rate is any payments to the credit card through FCRA
-applicable as on the date of settlement / accounts. In case, if any payments are observed
-charging. through these accounts, customer may receive a
-Complimentary Lounge Access Within India notice from the Ministry of Home Affairs seeking
-for BizBlack Metal Card and BizPower: explanation for such payments.
-Biz Black Metal Card: Unlimited monthly lounge Please select APR calculator from Membership
-access eligible on making min one transaction kit tab in the below link:
-of any amount in previous month (excluding first https://www.hdfc.bank.in/calculators/apr-
-month of card issuance) calculator
-Biz Power: Two complimentary lounge access
+inclusive of taxes. Card validation charges applicable GST would be dependent on place of
+for the lounge will be levied and not provision (POP) and place of supply (POS). If
+reversed. POP and POS are in the same state then
+• Regalia Gold, Regalia, Regalia Activ, applicable GST would be CGST and SGST /
+Business Regalia and Biz Power: ll visits UTGST else, IGST. GST For FEE & Charges /
+exceeding the complimentary limit will be Interest transactions Billed on statement date will
+charged at the prevailing lounge rate reflect in next month statement. GST levied will
+inclusive of taxes. Card validation charges not be reversed on Any dispute on Fee &
+for the lounge will be levied and not Charges / interest.
+reversed. M) TDS on withdrawals above Rs 1 crore:
+• Please ensure the safety of your Priority TDS@2% is applicable on aggregate cash
+Pass to avoid misuse. The priority pass is withdrawals exceeding Rs 1 Cr from accounts
+not transferable. Bank has the right to and cards, in a FY. Visit www.hdfc.bank.in for
+withdraw the Priority Pass membership, or details.
+any other benefit associated with your credit In line with RBI mandate, basis the nature and
+card if your card is closed or remains purpose of the transactions carried out on your
+inactive for more than 90 days. These credit card, customers are advised not to make
+charges will be billed on your subsequent any payments to the credit card through FCRA
+statement within 90 days of date of visit and accounts. In case, if any payments are observed
+this transaction will not accrue Reward through these accounts, customer may receive a
+Points. Currency conversion rate is notice from the Ministry of Home Affairs seeking
+applicable as on the date of settlement / explanation for such payments.
+charging. Please select APR calculator from Membership
+Complimentary Lounge Access Within India kit tab in the below link:
+for BizBlack Metal Card and BizPower: https://www.hdfc.bank.in/calculators/apr-
+Biz Black Metal Card: Unlimited monthly lounge calculator
+access eligible on making min one transaction
 N) Most Important Terms and Conditions in
-per quarter on min spends of Rs.75,000 in
+of any amount in previous month (excluding first
 Regional Languages
-previous calendar quarter
+month of card issuance)
 Please Visit www.hdfc.bank.in for information on
-PhonePe HDFC Bank Ultimo Credit Card – two
+Biz Power: Two complimentary lounge access
 MITC in regional languages, Options available
-complimentary domestic lounge access every
+per quarter on min spends of Rs.75,000 in
 1) Hindi 2) Kannada 3) Malayalam 4) Telugu 5)
-calendar quarter, additional two complimentary
+previous calendar quarter
 Tamil 6) Bengali 7) Marathi 8) Gujarati 9) Punjabi
-domestic lounge access (excluding first quarter
+PhonePe HDFC Bank Ultimo Credit Card – two
 10) Oriya 11) Assamese
-of card issuance) on min sp
-ends of Rs.75,000 in previous calendar quarter. The Cardmember hereby acknowledges that the
-Following spends will not be eligible for lounge Most Important Terms and Conditions available
-access- in regional languages at www.hdfc.bank.in is the
-• Cash advances representative text of the English version of the
-• Credit card fees or any charges Most Important Terms and Conditions. 6
+complimentary domestic lounge access every
+calendar quarter, additional two complimentary The Cardmember hereby acknowledges that the
+domestic lounge access (excluding first quarter Most Important Terms and Conditions available
+of card issuance) on min sp in regional languages at www.hdfc.bank.in is the 6
 2
 0
-• All EMI spends (Easy EMI, Smart EMI/ Dial an The Cardmember agrees and acknowledges that 2
+ends of Rs.75,000 in previous calendar quarter. representative text of the English version of the 2
 r
-e
-EMI etc) in the event of any inconsistency between the b
+Following spends will not be eligible for lounge Most Important Terms and Conditions. e b
 m
-L) Goods and Services Tax (GST): Applicable texts in English and regional languages of the c e
+access- The Cardmember agrees and acknowledges that e
+c
 e
-on all Fees, Interest, and other Charges. The Most Important Terms and Conditions, the text in D
+• Cash advances in the event of any inconsistency between the D
 –
-applicable GST would be dependent on place of English shall prevail and shall be binding on the d
+• Credit card fees or any charges texts in English and regional languages of the
+d
 e
-provision (POP) and place of supply (POS). If Cardmember ta
+• All EMI spends (Easy EMI, Smart EMI/ Dial an Most Important Terms and Conditions, the text in ta
 D
-Customer Compensation Policy is displayed on the bank website under Our Corporate 2 3
-.4
-Commitment > Citizens Charter > Customer Compensation Policy > Credit Cards
+EMI etc) English shall prevail and shall be binding on the 5
+2
+L) Goods and Services Tax (GST): Applicable Cardmember .4
 n
-o
-For any sales queries on mis-selling / harassment / complaints, please write to is
+on all Fees, Interest, and other Charges. The o is
 r
 e
-cardsalescomplaint@hdfc.bank.in or call at 044 – 61084900 V
+Customer Compensation Policy is displayed on the bank website under Our Corporate V
+Commitment > Citizens Charter > Customer Compensation Policy > Credit Cards
+For any sales queries on mis-selling / harassment / complaints, please write to
+cardsalescomplaint@hdfc.bank.in or call at 044 – 61084900
 For Credit Card services like Checking Your Reward Points/CashPoints, Converting Eligible
 Spends to EMI and Reporting Credit Card Disputes through SMS, please send an SMS to
 7308080808.
+Page 28 of 50 Back to
+Table of Content
 There are no pre-defined keywords and you can type your own query to use this facility.
 PHONEBANKING NUMBERS
 1800 1600 / 1800 2600 If you are not in India: +91 22 61606160
-Page 28 of 50 Back to
-Table of Content
 If you don’t wish to be called about our products and services, kindly login to our website:
 www.hdfc.bank.in and register yourself in our Don’t call Registration option. Card account levied with
 late payment charges in the latest generated statement will be exempted from the cash processing
 fee.
-Assuming that nothing is paid or there is partial
-O) Additional Schedule - Income
-payment (₹Y) of dues during February month, the
-Recognition, Asset Classification and
-overdue as on 01.03.21 will be ₹X-Y.
-Provisioning pertaining to Advances-
-Clarifications (IRACP) Additionally, an amount of ₹Z becomes due as on
-01.03.21, Now any payment/ partial payment into
-With reference to the Credit Card application
-the account on or after 01.03.21 will be first
-submitted by me/by us, l/we confirm having
-utilized to pay off the partial due of 01.02.21 (₹X
-understood the following concepts and illustrative
-- ₹Y) If there is more recovery than the ₹X - ₹Y.
-examples (as detailed below) related to due
-then. After recovering dues of 01.02.21, the
-dates, classification of my/our Card/loan
-remaining amount will be treated as recovery
-accounts as Special Mention Account (SMA)/
-towards due of 01.03.21.
-Non-Performing Asset (NPA) in the course of the
-conduct of the accounts. Age of oldest Dues: The age of oldest dues is
-reckoned in days from the date on which the
-Also understand that loan account referred
-oldest payment is due and continues to remain
-herein shall be applicable to both the credit card
-unpaid in the aforesaid illustration, if the Dues
-and/or any other additional loan that may avail
-relating to 1st Feb’21 remain unpaid till 01.03.21,
-from the bank based on the credit card if the
-the age of the oldest dues is reckoned as 29 days
-application is approved.
-on 02.03.21.
-(The additional loans would be applicable for
-Classification as Special Mention Account
-cards issued to individual only & subject to
-(SMA) and Non-Performing Asset (NPA)
-certain eligibility criteria and includes loans given
-Lending institutions will recognize the incipient
-within the credit card sanctioned limit or as a
-stress in loan accounts, immediately on Default,
-separate facility based on credit card)
-by classifying them as Special Mention Accounts
-Concepts / Clarifications / Illustrative
-(SMA) The basis of classification of SMA / NPA
-Examples
-Category shall be as follows:
-Dues: mean, the principal/ interest/ any charges
-levied on the loan account which are payable Outstanding in the Credit card account or
-within the period stipulated as per the terms of Additional Loan thereon (For credit card
-sanction of the credit facility/payment due date dues referred hereinto is the Minimum
-mentioned in the monthly statement. Amount Due as mentioned in the card
-statement)
-Overdue: Means, the principal interest/ any
-charges levied on the loan account which are Basis for classification - Principal
-SMA Sub- 6
-payable but have not been paid within the period or interest payment or any other 2
-categories 0
-2
-stipulated as per the terms of sanction of the amount wholly or partly overdue
-r
-e
-credit facility. In other words, any amount due to SMA-0 Up to 30 days m b
-e
-the bank under any credit facility is 'overdue' if it SMA-1 > 30 days and up to 60 days c e
-D
-is not paid on the due date fixed by the bank.
-SMA-2 > 60 days and up to 90 days –
-Appropriation of payments: Payments d e
-received against the Cardmember’s card Non-performing Asset: Non-Performing Asset
-ta
-D
-outstanding will be adjusted against all pre- (NPA) is a loan or an advance where: A term loan 2 3
-closure, GST, fees and charges, EMI, cash where interest and/ or instalment of principal n
-.4
-o
-advances and retail purchases in that order. remains overdue for a period of more than 90 is
-r
-If in any loan account as on 01.02.21 there are days, A credit card account will be treated as e V
-non-performing asset if the minimum amount
-no over dues and an amount of ₹X is due for
-due, as mentioned in the statement, is not paid
-payment towards principal instalment / interest /
-fully within 90 days from the payment due date
-charges, any payment being credited on or after
-mentioned in the statement.
 01.02.21 in the loan account will be used to pay
-off the dues outstanding on 01.02.21. Illustrative movement of an account to SMA
-category to NPA category based on delay 1 non-
-payment of dues and subsequent upgradation to
+O) Additional Schedule - Income
+off the dues outstanding on 01.02.21.
+Recognition, Asset Classification and
+Assuming that nothing is paid or there is partial
+Provisioning pertaining to Advances-
+payment (₹Y) of dues during February month, the
+Clarifications (IRACP)
+overdue as on 01.03.21 will be ₹X-Y.
+With reference to the Credit Card application
+Additionally, an amount of ₹Z becomes due as on
+submitted by me/by us, l/we confirm having
+01.03.21, Now any payment/ partial payment into
+understood the following concepts and illustrative
+the account on or after 01.03.21 will be first
+examples (as detailed below) related to due
+utilized to pay off the partial due of 01.02.21 (₹X
+dates, classification of my/our Card/loan
+- ₹Y) If there is more recovery than the ₹X - ₹Y.
+accounts as Special Mention Account (SMA)/
+then. After recovering dues of 01.02.21, the
+Non-Performing Asset (NPA) in the course of the
+remaining amount will be treated as recovery
+conduct of the accounts.
+towards due of 01.03.21.
+Also understand that loan account referred
+Age of oldest Dues: The age of oldest dues is
+herein shall be applicable to both the credit card
+reckoned in days from the date on which the
+and/or any other additional loan that may avail
+oldest payment is due and continues to remain
+from the bank based on the credit card if the
+unpaid in the aforesaid illustration, if the Dues
+application is approved.
+relating to 1st Feb’21 remain unpaid till 01.03.21,
+(The additional loans would be applicable for
+the age of the oldest dues is reckoned as 29 days
+cards issued to individual only & subject to
+on 02.03.21.
+certain eligibility criteria and includes loans given
+Classification as Special Mention Account
+within the credit card sanctioned limit or as a
+(SMA) and Non-Performing Asset (NPA)
+separate facility based on credit card)
+Lending institutions will recognize the incipient
+Concepts / Clarifications / Illustrative
+stress in loan accounts, immediately on Default,
+Examples
+by classifying them as Special Mention Accounts
+Dues: mean, the principal/ interest/ any charges
+(SMA) The basis of classification of SMA / NPA
+levied on the loan account which are payable
+Category shall be as follows:
+within the period stipulated as per the terms of
+sanction of the credit facility/payment due date Outstanding in the Credit card account or 6
+2
+mentioned in the monthly statement. Additional Loan thereon (For credit card 0 2
+dues referred hereinto is the Minimum r e
+Overdue: Means, the principal interest/ any b
+m
+Amount Due as mentioned in the card
+charges levied on the loan account which are e
+c
+statement) e
+payable but have not been paid within the period D
+stipulated as per the terms of sanction of the
+SMA Sub-
+Basis for classification - Principal
+d e
+–
+credit facility. In other words, any amount due to or interest payment or any other ta
+categories D
+the bank under any credit facility is 'overdue' if it amount wholly or partly overdue 5
+2
+is not paid on the due date fixed by the bank. SMA-0 Up to 30 days .4
+n
+Appropriation of payments: Payments SMA-1 > 30 days and up to 60 days o is
+r
+received against the Cardmember’s card e
+SMA-2 > 60 days and up to 90 days V
+outstanding will be adjusted against all pre-
+closure, GST, fees and charges, EMI, cash Non-performing Asset: Non-Performing Asset
+advances and retail purchases in that order. (NPA) is a loan or an advance where: A term loan
+where interest and/ or instalment of principal
+If in any loan account as on 01.02.21 there are
+remains overdue for a period of more than 90
+no over dues and an amount of ₹X is due for
+days, A credit card account will be treated as
+payment towards principal instalment / interest /
+non-performing asset if the minimum amount
+charges, any payment being credited on or after
 Page 29 of 50 Back to
 Table of Content
+due, as mentioned in the statement, is not paid
+fully within 90 days from the payment due date
+mentioned in the statement.
+Illustrative movement of an account to SMA
+category to NPA category based on delay 1 non-
+payment of dues and subsequent upgradation to
 Standard category during End of Day (EOD)
 process (considering February as a non-leap
 year month): Dues referred hereinto is the
@@ -2414,7 +2426,7 @@ d
 e
 ta
 D
-3
+5
 2
 .4
 n
@@ -2493,7 +2505,7 @@ paid entire dues of 01.09.22 & Account STD from
 e
 Over dues ta
 D
-l/we also understand that the aforesaid few examples are illustrative and not exhaustive in nature covering 3
+l/we also understand that the aforesaid few examples are illustrative and not exhaustive in nature covering 5
 2
 common scenarios, and that, the IRACP norms and clarifications provided by RBI on the subjects referred
 n
@@ -2558,7 +2570,7 @@ d
 H) Disclosure ............................................................................................................................................. 11 e
 ta
 I) Reward Points ...................................................................................................................................... 12 D
-J) Goods and Services Tax (GST) .......................................................................................................... 13 2 3
+J) Goods and Services Tax (GST) .......................................................................................................... 13 2 5
 K) Tap and Pay ........................................................................................................................................ 13
 n
 .4
@@ -2592,7 +2604,7 @@ d
 e
 ta
 D
-3
+5
 2
 .4
 n

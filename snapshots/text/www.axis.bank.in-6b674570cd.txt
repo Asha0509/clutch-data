@@ -14,23 +14,25 @@ conditions of the Cardholder Agreement of the Bank.
 A) Schedule of Charges
 1. JOINING, ANNUAL and ADD-ON CARD FEE
 Joining
-Annual Fee
-Fee (INR)
-Credit Card 2nd year Add-on
-(Will be levied
-Type onwards Card
-after card
-(INR)*
-activation)*
+Fee (INR) Annual Fee
+Credit Card Add-on
+(Will be levied 2nd year
+Type Card
+after card onwards (INR)
+activation)
 AXIS BANK
 INFINITE Credit Nil Nil Nil
 Card
 AXIS BANK
 BUZZ Credit 750 750 Nil
 Card
-INDIAN OIL
-AXIS BANK 500 500 Nil
-Credit Card
+500 (Waived
+off on spends
+INDIAN OIL of INR
+AXIS BANK 500 3,50,000 in the Nil
+Credit Card preceding card
+anniversary
+year)
 FLIPKART AXIS
 BANK SUPER
 500 500 Nil
@@ -46,12 +48,12 @@ Card
 preceding card
 anniversary
 year)
+Axis Bank|Public
 AXIS BANK
 FREECHARGE 250 250 Nil
 Credit Card
-Axis Bank|Public
 500
-(Waived on
+(Waived off on
 AIRTEL AXIS spends of INR
 BANK Credit 500 2,00,000 in the Nil
 Card preceding card
@@ -99,12 +101,12 @@ year)
 SPICEJET AXIS
 BANK VOYAGE 750 750 Nil
 Credit Card
+Axis Bank|Public
 SPICEJET AXIS
 BANK VOYAGE
 2,000 2,000 Nil
 BLACK Credit
 Card
-Axis Bank|Public
 3,000 (Nil for
 Burgundy
 account
@@ -130,12 +132,12 @@ basis to clients basis to clients
 maintaining a maintaining a
 Total Total
 Relationship Relationship
-Value (TRV)** Value (TRV)**
 BURGUNDY
-of INR 5 crore of INR 5 crore
+Value (TRV)** Value (TRV)**
 PRIVATE - The Nil
-or above in the or above in the
+of INR 5 crore of INR 5 crore
 One Card
+or above in the or above in the
 month month
 preceding the preceding the
 fee levy. If the fee levy. If the
@@ -145,14 +147,14 @@ maintained, a maintained, a
 joining and joining and
 annual fee of annual fee of
 INR 1,00,000 INR 1,00,000
+Axis Bank|Public
 will be will be
 applicable.) applicable.)
-RESERVE 50,000
-Credit Card 50,000 (Waived on Nil
+50,000
+(Waived on
 eligible
-Axis Bank|Public
-spends* of INR
-35,00,000 in
+RESERVE spends* of INR
+Credit Card 50,000 35,00,000 in Nil
 the preceding
 card
 anniversary
@@ -187,18 +189,18 @@ anniversary
 year)
 AXIS BANK
 VISTARA
-10,000 10,000 Nil
+10,000 0 Nil
 INFINITE Credit
 Card
 AXIS BANK
+3,000 0 Nil
 VISTARA
-3,000 3,000 Nil
+Axis Bank|Public
 SIGNATURE
 Credit Card
 AXIS BANK
-VISTARA 1,500 1,500 Nil
+VISTARA 1,500 0 Nil
 Credit Card
-Axis Bank|Public
 1,500 (Waived
 on spends of
 PRIVILEGE INR 5 lakhs in
@@ -242,12 +244,12 @@ anniversary
 year)
 MY WINGS
 Credit Card 1,200 500 Nil
+Axis Bank|Public
 250 (Fee for
 MY CHOICE an Image Card Nil
 250
 Credit Card is an additional
 INR 150)
-Axis Bank|Public
 MY ZONE
 Credit Card 500 500 Nil
 200 (Waived
@@ -290,16 +292,17 @@ SIGNATURE Nil in the Nil
 Credit Card preceding card
 anniversary
 year)
+Axis Bank|Public
 1,000 (Waived
 on spends of
 INR 2,00,000
-REWARDS in the
-1000 Nil
-Credit Card preceding card
+in the
+preceding card
 anniversary
 year*)
-Axis Bank|Public
-* Applicable for
+REWARDS
+1000 * Applicable for Nil
+Credit Card
 customers who
 have applied
 for and been
@@ -331,6 +334,7 @@ in the
 Card
 preceding
 year)
+Axis Bank|Public
 1,000 (Waived
 IndianOil Axis on spends of
 Bank Premium 1,000 INR 30,000 in Nil
@@ -338,14 +342,13 @@ Credit Card the preceding
 year)
 3,000 (Nil^ for 3,000 (Nil^ for
 customers with customers with
-Axis Bank
 a Burgundy a Burgundy
-HORIZON Nil
+Axis Bank
 Savings Savings
-Credit Card
+HORIZON Nil
 Account Account
+Credit Card
 opened on or opened on or
-Axis Bank|Public
 after 1st July after 1st July
 2026) 2026)
 1,000 (Waived
@@ -353,42 +356,38 @@ on eligible
 spends of INR
 4,00,000 in the
 preceding
-year. For
-Axis Bank existing
-Cashback 1,000 Cashback Nil
-Credit Card credit card
-customers this
-waiver is not
-applicable and
-fee is as
-communicated
-on onboarding)
+year*)
+Axis Bank
+Cashback 1,000 * Applicable for Nil
+Credit Card customers
+onboarded
+through any of
+Axis Bank’s
+channels on or
+after 1st June
+2024
 IKEA Family
 Credit Card by Nil Nil Nil
 Axis Bank
 Axis Bank
 OLYMPUS 20,000 20,000 Nil
 Credit Card
-1 card
-complimentary
 5,00,000 3,00,000
+Axis Bank 1 card
 (for cards (for cards
-For each
+PRIMUS Credit complimentary
 issued after 31 issued after 31
-subsequent
-Axis Bank Jul 2024) Jul 2024)
-add-on card
-PRIMUS Credit
-(upto 4):
-Card 1,80,000 1,80,000
-25,000 (for
-(for cards (for cards
-cards issued
-issued until 31 issued until 31
-after 31 Jul
+Card
 Jul 2024) Jul 2024)
-2024)
 Axis Bank|Public
+For each
+1,80,000 1,80,000 subsequent
+(for cards (for cards add-on card
+issued until 31 issued until 31 (upto 4):
+Jul 2024) Jul 2024) 25,000 (for
+cards issued
+after 31 Jul
+2024)
 15,000 (for
 cards issued
 until 31 Jul
@@ -412,16 +411,42 @@ BANK Credit NIL NIL NIL
 Card
 ‘Anniversary Year’ refers to the period of 12 months from the date
 of issuance of the card and every 12-month period thereafter.
+Axis Bank|Public
 The bank may choose to run promotional offers from time to time,
 such offers will be governed by the promotional T&Cs
 communicated at the time of application.
-*For Select, Reserve, Magnus and Magnus for Burgundy Credit
-Card, Effective 1 Sep 2023, spends threshold for Annual Fee
-reversal will exclude transactions identified through merchant
-category codes falling under the following categories: Rent, Wallet,
+The following activities are considered for a card to be active within
+30 days of issuance: Transactions initiated by the customer,
+Balance active customer excluding customers with only annual fee
+& credit balance, PIN modification, Limit change, Manage usage
+change, Payments made on the card, UPI PIN set, Token
+registration transaction, SMS / Email / Communication based
+activation initiated through a web page, Activation initiated through
+Phone Banking via Saksham - OTP validation on IVR, and Any
+specific activation request / consent obtained from the customer.
+The above channels are subject to change from time to time based
+on various factors.
+Annual Fee Waiver Criteria
+Cashback Credit Card - The spend threshold for annual fee
+reversal will exclude transactions identified under Rent, Wallet and
+Gift Card.
+Flipkart Credit Card - The spend threshold for annual fee reversal
+will exclude transactions identified under Rent and Wallet.
+Select Credit Card - The spend threshold for annual fee reversal
+will exclude transactions identified under Insurance, Utilities,
+Telecom, Rent, Wallet, Educational Services, Government
+Institutions, Gold/Jewellery, Gift Card and Fuel.
+Reserve Credit Card - The spend threshold for annual fee reversal
+will exclude transactions identified under Rent, Wallet, Gift Card,
+Utilities & Telecom, Government Institutions, Cash Withdrawals,
+Insurance, Gold & Jewellery, Fuel, Bridge Fees, Road Fees & Tolls,
+Reversals and Fees & Charges.
+Magnus/Magnus for Burgundy Card - The spend threshold for
+annual fee reversal will exclude transactions identified under Rent,
+Wallet, Gift Card, Priority Pass, EMI, Government Institutions,
+Utility, Telecom, Utility & Telecom, Insurance, Gold & Jewellery,
+Cash Withdrawals, Reversals, Fees & Charges and Fuel.
 Axis Bank|Public
-Utilities, Government Institutions, EMI conversions, Cash
-withdrawals, reversals and fee and charges.
 Additionally, effective 20 Apr 2024, spends threshold for Annual
 Fee reversal will also exclude transactions identified through
 Merchant Category Codes falling under the following categories:
@@ -451,11 +476,11 @@ considered in TRV. For more details, please visit Burgundy Private
 Partner - Fees & Charges - Axis Bank.
 FINANCE / INTEREST CHARGE (Effective 20th Dec 2024)
 Overdue Interest
-Axis Bank Interest on Cash
+Interest on Cash
 on Extended
-Card Variant Advances
+Axis Bank Advances
 Credit
-Axis Bank|Public
+Card Variant
 Monthly Annual Monthly Annual
 Rate Rate Rate Rate
 1.5% 19.56% 1.5% 19.56%
@@ -463,6 +488,7 @@ BURGUNDY PRIVATE
 per per per per
 Credit Card
 month annum month annum
+Axis Bank|Public
 PRIDE PLATINUM Credit
 3.75% 55.55% 3.75% 55.55%
 Card, PRIDE
@@ -484,10 +510,13 @@ VISTARA SIGNATURE
 Credit Card /
 AXIS BANK VISTARA
 Credit Card / PLATINUM
-Credit Card / TITANIUM 3.75% 55.55% 3.75% 55.55%
-Credit Card / NEO Credit per per per per
-Card / AXIS BANK BUZZ month annum month annum
+Credit Card / TITANIUM
+Credit Card / NEO Credit
+3.75% 55.55% 3.75% 55.55%
+Card / AXIS BANK BUZZ
+per per per per
 Credit Card / VISA GOLD
+month annum month annum
 Credit Card / VISA
 SILVER Credit Card /
 INDIAN OIL AXIS BANK
@@ -502,10 +531,10 @@ SHOPPERS STOP
 Credit Card / INDIANOIL
 AXIS BANK PREMIUM
 Credit Card / AXIS BANK
-Axis Bank|Public
 HORIZON Credit Card/
 Axis Bank CASHBACK
 Credit Card
+Axis Bank|Public
 RESERVE Credit Card /
 MAGNUS Credit Card / 3.0% 42.58% 3.0% 42.58%
 MAGNUS FOR per per per per
@@ -544,17 +573,20 @@ Premium Credit Card /
 SCAPIA AXIS BANK
 Credit Card / All other
 credit cards
-Axis Bank|Public
 SECURED GOLD Credit
+3.4% 49.36% 3.4% 49.36%
 Card / SECURED
+per per per per
 SILVER Credit Card /
+month annum month annum
 PLATINUM SECURED
+Axis Bank|Public
 Credit Card / INSTA
 EASY Credit Card / MY
 ZONE EASY Credit Card
-/ PRIVILEGE EASY 3.4% 49.36% 3.4% 49.36%
-Credit Card / AXIS BANK per per per per
-FLIPKART SECURED month annum month annum
+/ PRIVILEGE EASY
+Credit Card / AXIS BANK
+FLIPKART SECURED
 Credit Card / INDIAN OIL
 AXIS BANK EASY Credit
 Card / AXIS Bank Easy
@@ -583,11 +615,11 @@ date of the withdrawal until the date of payment.
 • Interest is not charged on fees, charges, or applicable
 GST. However, interest will continue to apply on
 customer‑initiated spends, previously charged interest,
-Axis Bank|Public
 and EMIs (excluding EMIs for Over‑the‑Limit Instant Loan
 on Credit Card from 30th May 2026).
 • The Finance Charges as above will be applicable till the
 date of payment, including the date of payment.
+Axis Bank|Public
 • For Burgundy Private - The One Card, no interest is
 levied on cash withdrawals until the payment due date.
 2) OTHER FEES and CHARGES
@@ -625,13 +657,11 @@ between INR 10,001 and INR
 50,000
 INR 1,300 if total payment due is
 greater than INR 50,000
-Axis Bank|Public
 Additional INR 100 on missing
-payment of Minimum Amount Due
-(MAD) by the due date for two
-Recurring Late Payment Fee
+Recurring Late Payment Fee payment of Minimum Amount Due
+for all other Credit Cards (MAD) by the due date for two
 consecutive cycles. This charge
-for all other Credit Cards
+Axis Bank|Public
 will continue to be applicable for
 every payment cycle until the MAD
 is cleared
@@ -663,21 +693,23 @@ Tickets
 (Refunded for fuel transactions
 Between INR 400 to INR 4,000.
 Maximum benefits up to INR 400
-per Statement Cycle; AXIS BANK
-SUPERMONEY RuPay Credit
-Card, Axis Bank My Zone Credit
+per Statement Cycle; PRIDE
+SIGNATURE Credit Card,
+PRIVILEGE Credit Card,
+FLIPKART AXIS BANK Credit
+Card, AXIS BANK SUPERMONEY
 Fuel Transaction Surcharge
-Card, Select Credit Card, Axis
-Bank My Zone Easy Credit Card,
-Axis Bank My Zone Instant Credit
-Card, Fibe Axis Bank Credit Card,
-Reserve Credit Card, Magnus
-Credit Card, Magnus for Burgundy
-Credit Card, Burgundy Private
+RuPay Credit Card, Axis Bank My
+Zone Credit Card, Select Credit
+Card, Axis Bank My Zone Easy
+Credit Card, Axis Bank My Zone
+Instant Credit Card, Fibe Axis Bank
+Credit Card, Reserve Credit Card,
+Magnus Credit Card, Magnus for
+Burgundy Credit Card, Burgundy
+Private Credit Card, up to INR 500
 Axis Bank|Public
-Credit Card, up to INR 500 for ACE
-Credit Card; Axis Bank Pride
-Signature Credit Card, SAMSUNG
+for ACE Credit Card, SAMSUNG
 AXIS BANK SIGNATURE Credit
 Card and AIRTEL AXIS BANK
 Credit Card; up to INR 250 for
@@ -1197,7 +1229,7 @@ suggest that whenever your cash flows allow, pay back the entire
 outstanding or an amount substantially more than your Minimum
 Amount Due.
 Axis Bank|Public
-Terms and Conditions – EMI/Loan Foreclosure
+Terms and Conditions – EMI/Loan
 Please refer to the following detailed Terms and Conditions:
 • Loan on Credit Card - https://www.axis.bank.in/important-
 links/credit-card/card-services
@@ -1467,8 +1499,9 @@ lending platform, cash withdrawal at merchant, cash
 withdrawal at ATM, ERUPI, IPO, Foreign Inward
 Remittances, Mutual Funds and any other categories as
 restricted by the Axis Bank / RBI are not allowed
-8. Over and above Credit Card limits provided to customer
-by Axis Bank, existing UPI transaction limits will also apply
+8. The limits for RuPay Credit Cards on UPI are maintained
+separately at the credit card level. However, the cooling
+period limits continue to apply across UPI.
 9. Any fee, finance charges, surcharges or mark-ups
 applicable on Credit Card transactions will be applicable on
 CC on UPI transactions too
@@ -1783,13 +1816,22 @@ does not wish to renew the card.
 The card cancellation will also lead to the foreclosure of
 EMI/ILCCs availed by the card holder and applicable Foreclosure
 charges with GST will get levied.
+Any Auto-Debit / Standing Instruction (SI) linked to any Axis Bank
+account shall stand cancelled upon the closure, freezing,
+deactivation, or suspension of such account. In the event that the
+account is subsequently reinstated or reactivated, the Auto-Debit /
+Standing Instruction shall not be automatically revived, and the
+cardholder must submit a fresh request to register the facility. The
+cardholder shall remain responsible for the timely payment of all
+credit card dues through alternate payment modes until such
+registration is completed.
+Axis Bank|Public
 For terms and conditions on credit card renewal, please visit -
 https://www.axis.bank.in/ncmitc
 The card cancellation will also lead to the foreclosure of EMI/Instant
 Loans availed by the card holder and applicable Foreclosure
 charges with GST will get levied
 H) Loss / Theft / Misuse of Cards
-Axis Bank|Public
 You must notify the Bank immediately on phone if the Card is
 lost, stolen, if someone else knows your PIN or other security
 information or if it being used without your permission. (Refer
@@ -1804,7 +1846,7 @@ issues/Cards-Credit-BlockReplaceCreditCard-1.aspx
 The lost card option is provided as option – 0 on the following
 numbers: 1800 4030 and 1800 8911 (Both Toll-Free). Domestic
 customers calling the bank from outside of India can call us on
-022 6798 7700.
++91 6802 6802 (Chargeable).
 A Police Complaint / First Information Report (FIR) must be
 lodged immediately with the nearest police station, a copy of
 which must be submitted to the Bank. In case of misuse, the
@@ -1814,6 +1856,7 @@ Conditions. The Cardholder will be solely liable for any misuse
 of Cards for ATM or PIN/Password/OTP/mPIN/CVV based
 transactions.
 I) Communication regarding safe-keeping of PIN
+Axis Bank|Public
 The Personal Identification Number (PIN) issued to the
 Cardholder for use with the Card or any number chosen by the
 Cardholder as a PIN should be known only to the Cardholder. It
@@ -1823,7 +1866,6 @@ should not be kept in any form, place or manner that may
 facilitate its use by a third party. The PIN should not be disclosed
 to any third party, either to staff of the Bank or to Merchant
 Establishments, under any circumstance or by any means,
-Axis Bank|Public
 whether voluntary or otherwise. The Bank shall exercise care
 while issuing the Cardholder’s PIN except to the Cardholder.
 Insurance Cover for Cardholders
@@ -1850,6 +1892,7 @@ and PIN/Password/OTP/mPIN/CVV based transactions.
 Purchase Protection: Protection against fire or burglary within
 90 days of purchases made on the credit card, needs to be
 mandatorily supported with an FIR. Gross negligence on the part
+Axis Bank|Public
 of the customer leading to a loss will not be covered. Jewellery
 and other perishable products are not covered.
 Price Protection: The cover will reimburse for the difference
@@ -1859,7 +1902,6 @@ make, model name and/or number). Cover will be applicable
 only for amazon, Flipkart or reputed Online Purchase Site for
 any item with an original purchase price above INR 2500. The
 lower price must be on the same e-commerce company, the
-Axis Bank|Public
 printed advertisement must be published within 3 days of the
 purchase and claim intimation must be within 7 days of printed
 advertisement. (Contact the Bank for items covered under this
@@ -1888,6 +1930,7 @@ Loss of Travel Documents: Covers costs incurred in procuring
 a passport, including the application fee for lost passport / other
 travel documents while travelling overseas. Valid only in case of
 flight ticket purchased with Axis Bank credit card.
+Axis Bank|Public
 For details on RuPay Insurance Program – Platinum & Select
 Cards, including coverage, eligibility, claim process, and
 required documentation, please visit Credit Card Protection
@@ -1896,7 +1939,6 @@ section.
 Insurance benefits, wherever applicable on the credit card
 variant, shall be available only during the validity period of the
 respective Group Insurance Policy arranged by Axis Bank with
-Axis Bank|Public
 its empanelled insurance partner. The benefits become effective
 from the applicable policy commencement date or card
 activation whichever is later and remain subject to the terms,
@@ -1923,6 +1965,7 @@ months, or in settlement cases, finance charges and applicable
 taxes will be levied in addition to the billed statement dues until
 the entire outstanding balance is cleared. For details of the exact
 outstanding amount, please check with Bank.
+Axis Bank|Public
 4) The Bank shall report a credit card account as 'past due' to credit
 information companies (CICs) and levy late payment charges
 when a credit card account remains 'past due' for more than 3
@@ -1932,7 +1975,6 @@ mentioned in the credit card Statement.
 5) In the event that the Cardholder commits an instance of default,
 the Bank at its sole discretion, will be entitled to:
 a. Withdraw all credit card facilities to the Cardholder.
-Axis Bank|Public
 b. Ask the Cardholder to immediately pay all outstanding
 balance on his Card.
 c. Exercise the Bank’s right to lien and set - off the amount
@@ -1959,6 +2001,7 @@ instances wherein the account has been written off, the CICs will
 be updated as settled & write off respectively.
 8) Recovery of dues in case of death / permanent in capacitance of
 the Cardholder: The complete outstanding balance (including
+Axis Bank|Public
 unbilled transactions) will become immediately due and payable
 to Axis Bank. Axis Bank will be entitled to recover the total
 outstanding from the estate of the Cardholder. The Bank will also
@@ -1968,7 +2011,6 @@ be entitled to recover the total outstanding from monies / deposits
 balance, the card will not get updated to CICs as 'Closed'. Only
 those credit cards which are closed with Nil balance will be
 reported to CICs as 'Closed'
-Axis Bank|Public
 L) Disclosure
 The sanctioned amount for an OTL (Over-the-Limit) loan will be
 reported to the credit bureau as a separate credit facility. In case
@@ -1995,6 +2037,7 @@ shall be made only after the dispute is settled. The customers
 are still required to pay at least the Minimum Amount Due (MAD)
 as stated in the billing statement until the resolution of the
 dispute. Failure to pay the MAD by due date will result in account
+Axis Bank|Public
 being treated as past due and be reported to CICs accordingly.
 The Cardholder acknowledges that Axis Bank is authorised to
 share information relating to the Cardholder / Add - on
@@ -2006,7 +2049,6 @@ from time to time. Accordingly, the consent from Add - on
 Cardholder(s) to disclose information to such credit Bureaus.
 Such entities may further make available processed information
 or data or products thereof to banks / financial institutions and
-Axis Bank|Public
 other credit grantors Credit Bureaus include Credit Bureaus,
 Credit Reference Agencies, Credit Information Companies or
 any other entity formed and authorised by RBI for the purpose
@@ -2035,6 +2077,7 @@ Voyage Black Credit Card, SpiceJet Axis Bank Voyage Credit
 Card and Axis Bank Shoppers Stop Credit Card. The co- brand
 partners are Miles and More, Vistara Airlines, Samsung,
 SpiceJet and Shoppers Stop.
+Axis Bank|Public
 Axis Bank offers credit cards with variety of features and
 benefits. For provision of the same, Axis Bank employs various
 service providers on contractual basis to provide product
@@ -2047,7 +2090,6 @@ and disclose Cardholder’s personal data including personal
 information and sensitive personal information (“Personal Data”)
 with the authorized service providers of Axis Bank, for the
 purpose of enrolment, card feature fulfilment, marketing,
-Axis Bank|Public
 promotional activities, and benefit redemption. The Cardholder
 understands and agrees that such consent shall hold valid for all
 applicable Credit Cards like Axis Bank Neo Credit Card, Axis
@@ -2077,6 +2119,7 @@ authorized service providers and/or the tie-up insurance
 companies in accordance with the applicable data protection
 laws and regulations. Axis Bank and its authorized service
 providers/the tie-up insurance companies shall implement
+Axis Bank|Public
 reasonable security measures to safeguard Personal Data while
 sharing the Personal Data for the Purpose.
 iii. Axis Bank confirms that it shall ensure that the frequency of
@@ -2087,7 +2130,6 @@ inconvenience.
 iv. Axis Bank reserves the right to modify these terms and
 conditions. Any changes will be communicated to the
 Cardholder through appropriate channels.
-Axis Bank|Public
 For approved applications, the credit cards are generally
 delivered within 3 to 15 working days, depending on the delivery
 location and service network coverage.
@@ -2114,6 +2156,7 @@ person so appointed, to act as an arbitrator, the Lender / Bank
 may appoint a new arbitrator to be a sole arbitrator. The
 arbitrator shall not be required to give any reasons for the award
 and the award of the arbitrator shall be final and binding on all
+Axis Bank|Public
 parties concerned. The Arbitration proceedings shall be held in
 Mumbai only.
 N) Prohibition Clause
@@ -2123,7 +2166,6 @@ tickets, banned or proscribed magazines, participation in
 sweepstakes, payment for call back services, and / or such
 items / activities for which no drawl of foreign exchange is
 permitted.
-Axis Bank|Public
 O) FEMA (Foreign Exchange Management Act)
 i) Usage of the Card for transacting outside India must be made
 in accordance with applicable law, including the Exchange
@@ -2145,6 +2187,7 @@ account
 1) The Bank will not offer facility of electronic transactions, other
 than ATM cash withdrawals, to customers who do not provide valid
 mobile numbers to the Bank.
+Axis Bank|Public
 2)The Customer shall inform the Bank in writing within seven (7)
 days, if any discrepancies exist in the Transactions / particulars of
 the Balance on any statement / records that is made available to
@@ -2153,7 +2196,6 @@ the customer.
 seven (7) working days, the customers’ liability shall be determined
 as per the Banks’ Board approved policy which is available in Banks
 website.
-Axis Bank|Public
 4) All records of your instructions and such other details (including
 but not limited to payments made or received) maintained by the
 Bank, in electronic or documentary form pursuant to the Terms and
@@ -2170,7 +2212,25 @@ fraud will be driven as per the guidelines given in RBI Circular on
 Electronic Banking transactions” Any changes in the regulations as
 amended from time to time will be applicable and binding at that
 point of time.
-6) For Customer Care / Customer redressed contact details, kindly
+6) The Customer availing Electronic Banking Transaction (EBT)
+facilities, other than ATM cash withdrawals, shall mandatorily
+provide and a valid registered mobile number and wherever
+available, an email address with the Bank.
+7) The customer shall report any fraudulent Electronic Banking
+Transaction to the Bank and also lodge a complaint through
+National Cyber Crime Reporting Portal or National Cyber Crime
+Helpline (1930) at the earliest but not later than five calendar (5)
+days from the date of occurrence of the transaction. The longer the
+time taken to notify the Bank, the higher will be the risk of loss to
+customer and also to the Bank.
+Axis Bank|Public
+8) In the event of a fraudulent Electronic Banking Transaction (EBT)
+arising due to (a) any negligence or deficiency on the part of the
+Bank, (b) a third-party breach, or (c) any negligence on the part of
+the customer, the customer's liability and compensation shall be
+determined in accordance with the Bank's extant policy. (Customer
+Protection Policy & Customer Compensation Policy | Axis Bank)
+9) For Customer Care / Customer redressed contact details, kindly
 refer our website www.axis.bank.in/support
 Q) Secured Credit Cards
 1) The fixed deposit shall act as continuing security for ultimate
@@ -2188,7 +2248,6 @@ branches.
 3) The Bank has the right to remove lien from the Fixed Deposit
 linked to secured credit card on the basis of customer’s eligibility at
 its sole discretion.
-Axis Bank|Public
 R) Classification as Special Mention Account (SMA) and Non-
 Performing Asset (NPA)
 On accordance with the provisions of the Regulatory Guidelines the
@@ -2197,6 +2256,7 @@ accounts, immediately on default, by classifying them as special
 mention accounts (SMA). The classification of borrower accounts
 as SMA as well as NPA shall be done as part of day-end process
 for the relevant date and the SMA or NPA classification date shall
+Axis Bank|Public
 be the calendar date for which the day end process is run.
 Accordingly, the date of SMA/NPA shall reflect the assent
 classification status of the account at the day-end of that calendar
@@ -2220,8 +2280,34 @@ Borrower/Card Holder, with the Bank, also shall be classified as
 NPA and it shall entitle the Bank to recall all such loans/ credit card
 /facilities availed from the Bank, irrespective of regular payment in
 such accounts.
+S) Do Not Call Registry
+We (Axis Bank Limited, agents, representatives) would like to keep
+our customers updated on the latest marketing offers. We do
+respect your privacy, and appreciate that some of you may not want
+to receive such information from us. To avoid receiving unsolicited
+commercial calls, please contact your telephone service provider to
+register with the National Do Not Call Register maintained by the
+Telecom Regulatory Authority of India (TRAI).
+To register against commercial messages or calls
 Axis Bank|Public
-S) Most Important Terms and Conditions in Regional
+• Call 1909 (toll free) from your landline or mobile and select
+your preferences
+• Register through SMS by sending START DND or START 0
+to 1909
+To De-register
+• Call 1909 (toll free) or send SMS: STOP DND to 1909
+Please click here to update your internal DNC preference
+(registration or de-registration) with the bank.
+You can also update your internal DNC preference through the
+following channels:
+• Internet Banking – Log in to INTERNET BANKING > Click
+on ‘Services’ > Click on ‘Do Not Call’ in ‘Other’ section
+• Mobile Banking – Log in to AXIS MOBILE > Click on ‘More’
+> Click on Other services > Click on ‘Others’ > Select ‘Do
+Not Call’
+• Phone Banking – Call on 1800 4030
+• Your nearest Axis Bank branch
+T) Most Important Terms and Conditions in Regional
 Languages
 Please visit https://www.axis.bank.in/important-links/credit-
 card/terms-and-conditions for information on Most Important Terms
@@ -2235,6 +2321,7 @@ of the Most Important Terms and Conditions.
 The Card holder agrees and acknowledges that in the event of any
 inconsistency/discrepancy between the text provided in English
 and regional languages of the Most Important Terms and
+Axis Bank|Public
 Conditions, the English version of the same shall prevail and shall
 be binding on the Card holder.
 Links for MITC available in regional languages:
@@ -2253,7 +2340,6 @@ conditions-for-axis-bank-credit-cards-gujarati.pdf
 Malayalam - https://www.axis.bank.in/docs/default-source/default-
 document-library/credit-cards/mitc/most-important-terms-and-
 conditions-for-axis-bank-credit-cards-malayalam.pdf
-Axis Bank|Public
 Tamil - https://www.axis.bank.in/docs/default-source/default-
 document-library/credit-cards/mitc/most-important-terms-and-
 conditions-for-axis-bank-credit-cards-tamil.pdf
@@ -2263,6 +2349,7 @@ conditions-for-axis-bank-credit-cards-telugu.pdf
 Kannada - https://www.axis.bank.in/docs/default-source/default-
 document-library/credit-cards/mitc/most-important-terms-and-
 conditions-for-axis-bank-credit-cards-kannada.pdf
+Axis Bank|Public
 DISCLAIMER:
 The Bank, its employees, agents or contractors shall not be liable
 for, and in respect of any loss or damage whether direct, indirect or
@@ -2289,7 +2376,6 @@ completed application and required documents.
 • Axis Bank will never ask for card CVV, PIN, OTP or Internet
 password to offer any deals, gifts, vouchers, redemption of reward
 points, activation or cancellation of card. Kindly ignore such
-Axis Bank|Public
 requests on call/email. Confirm Axis Bank contact numbers on the
 official website before any correspondence.
 • Please ensure authenticity of the website and/or portal before
@@ -2301,7 +2387,6 @@ or benefit of a third party
 • In case of merchant refunds / disputes for international
 transactions, any rate difference arising out of currency fluctuation
 would be borne by the customer
-***End of Document***
 Axis Bank|Public
 Contact Channels
 Customer Services
@@ -2335,6 +2420,10 @@ Contact no.: 8061865200
 Timings: 9:30 am to 5:30 pm Monday to Saturday (except second
 and fourth Saturdays and Bank Holidays).
 Email: nodal.officer@axis.bank.in
+The timeline for redressal of grievances will be in line with the
+grievance redressal policy of the Bank available at
+https://www.axis.bank.in/docs/default-source/default-document-
+library/grievance-redressal/grievance-redressal-policy.pdf
 Any compensation applicable in any grievance will be provided as
 per the compensation policy of the Bank available at
 https://www.axis.bank.in/docs/default-source/default-document-

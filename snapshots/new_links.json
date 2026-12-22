@@ -1,5 +1,35 @@
 {
- "date": "2026-12-21",
- "new": {},
+ "date": "2026-12-22",
+ "new": {
+  "https://www.axis.bank.in/cards/credit-card": [
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-aura-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-freecharge-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-freecharge-plus-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-kwik-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-shoppers-stop-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-vistara-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-vistara-infinite-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-vistara-signature-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/cashback-credit-card ",
+   "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/flipkart-axis-bank-super-elite-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/google-pay-flex-axis-bank-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-platinum-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-rupay-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-signature-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/miles-more-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/pride-platinum-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/pride-signature-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/reserve-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/samsung-axis-bank-infinite-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/samsung-axis-bank-signature-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/scapia-axis-bank-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/spicejet-axis-bank-voyage-black-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/spicejet-axis-bank-voyage-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/supermoney-credit-card"
+  ]
+ },
  "failed": []
 }
