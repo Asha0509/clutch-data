@@ -259,6 +259,22 @@
         },
         "milestones": { "type": "array", "items": { "$ref": "#/$defs/milestone" } },
         "benefits": { "type": "array", "items": { "$ref": "#/$defs/benefit" } },
+        "portals": {
+          "type": "array",
+          "description": "The bank's reward portals for this card (HDFC SmartBuy, Axis Travel Edge...). Their rates are in portals[].earn.",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "url", "source"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "name": { "type": "string" },
+              "url": { "type": "string", "format": "uri" },
+              "source": { "$ref": "#/$defs/source" },
+              "earn": { "type": "array", "description": "Rates only when booked through this portal. Kept here, not in card.earn, so apps that don't know portals ignore them.", "items": { "$ref": "#/$defs/earn" } }
+            }
+          }
+        },
         "point_value_inr": {
           "type": "object",
           "description": "₹ per point by redemption route, e.g. {\"statement_credit\": 0.25}. Absent for cashback cards.",
