@@ -101,6 +101,16 @@
         "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/pdfs/regalia-gold-credit-card-reward-points-t-and-cs.pdf",
         "verified_at": "2026-12-01"
       }
+    },
+    {
+      "id": "smartbuy",
+      "period": "calendar_month",
+      "limit_points": 4000,
+      "source": {
+        "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
+        "verified_at": "2026-12-22"
+      },
+      "counts": "bonus"
     }
   ],
   "min_txn_inr": 200,
@@ -242,6 +252,109 @@
     {
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/reward-points-redemption-through-smartbuy.pdf",
       "verified_at": "2026-12-01"
+    }
+  ],
+  "portals": [
+    {
+      "id": "hdfc-smartbuy",
+      "name": "HDFC SmartBuy",
+      "url": "https://offers.smartbuy.hdfc.bank.in/",
+      "source": {
+        "url": "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home",
+        "verified_at": "2026-12-22"
+      },
+      "earn": [
+        {
+          "match": {
+            "merchants": [
+              "ihcl"
+            ]
+          },
+          "label": "10X points on hotels booked through SmartBuy",
+          "points": 50,
+          "per_inr": 200,
+          "point_value_inr": 0.5,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "air-india",
+              "air-india-express",
+              "indigo",
+              "akasa-air",
+              "spicejet",
+              "makemytrip",
+              "goibibo",
+              "cleartrip",
+              "easemytrip",
+              "yatra"
+            ]
+          },
+          "label": "5X points on flights booked through SmartBuy (10X on hotels)",
+          "points": 25,
+          "per_inr": 200,
+          "point_value_inr": 0.5,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "myntra",
+              "nykaa"
+            ]
+          },
+          "label": "5X points on Myntra and Nykaa through SmartBuy",
+          "points": 25,
+          "per_inr": 200,
+          "point_value_inr": 0.5,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "irctc"
+            ]
+          },
+          "label": "3X points on train tickets through SmartBuy",
+          "points": 15,
+          "per_inr": 200,
+          "point_value_inr": 0.5,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "redbus"
+            ]
+          },
+          "label": "5X points on bus tickets through SmartBuy",
+          "points": 25,
+          "per_inr": 200,
+          "point_value_inr": 0.5,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home",
+            "verified_at": "2026-12-22"
+          }
+        }
+      ]
     }
   ]
 }

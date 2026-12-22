@@ -24,7 +24,9 @@
     "milestones[0].value_inr",
     "portals[0].earn[0].points",
     "portals[0].earn[1].points",
-    "portals[0].earn[2].points"
+    "portals[0].earn[2].points",
+    "portals[0].earn[3].points",
+    "portals[0].earn[4].points"
   ],
   "sbi-elite": [
     "milestones[0].value_inr",
@@ -38,6 +40,15 @@
   "hdfc-infinia": [
     "portals[0].earn[0].points",
     "portals[0].earn[1].points",
-    "portals[0].earn[2].points"
+    "portals[0].earn[2].points",
+    "portals[0].earn[3].points",
+    "portals[0].earn[4].points"
+  ],
+  "hdfc-regalia-gold": [
+    "portals[0].earn[0].points",
+    "portals[0].earn[1].points",
+    "portals[0].earn[2].points",
+    "portals[0].earn[3].points",
+    "portals[0].earn[4].points"
   ]
 }

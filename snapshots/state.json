@@ -62,6 +62,20 @@
   "manual": "Read in the founder's Chrome (page text, JavaScript-rendered)",
   "sha256": "6c5a82dd7968c55138c11e1c8e1184a4a42350db3e2162eeaa552f3b3915cf64"
  },
+ "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules": {
+  "checked_at": "2026-12-22",
+  "file": "text/offers.smartbuy.hdfc.bank.in-905f5c957e.txt",
+  "length": 2652,
+  "manual": "Read in the founder's Chrome (page text, JavaScript-rendered)",
+  "sha256": "39dc8931bf805edeebf5a8ff6af3e084d6a0895c28379af6a59544fcc3aab9a6"
+ },
+ "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home": {
+  "checked_at": "2026-12-22",
+  "file": "text/offers.smartbuy.hdfc.bank.in-41a235d7e9.txt",
+  "length": 564,
+  "manual": "Read in the founder's Chrome (page text, JavaScript-rendered)",
+  "sha256": "62a2a4b4c9b111a6a3b0be8e62acffaa3e8e3885b501e868f46b05cbd77857aa"
+ },
  "https://rbi.org.in/notifications_rss.xml": {
   "checked_at": "2026-12-13",
   "etag": "W/\"dfd9bdef497bdd1:0\"",
@@ -726,6 +740,22 @@
   "length": 16397,
   "sha256": "ec24c499abf12f7a24594d780070ddc24988798f886aefeacbb8211648eea2a8"
  },
+ "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf": {
+  "checked_at": "2026-12-22",
+  "etag": "\"51696-gzip\"",
+  "file": "text/www.hdfc.bank.in-b09afe7028.txt",
+  "last_modified": "Fri, 15 May 2026 09:15:30 GMT",
+  "length": 21696,
+  "sha256": "143bc6636c77207b2c8eb7e1c2268463d436f088b5e7f932bf5297b7ca2b700a"
+ },
+ "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf": {
+  "checked_at": "2026-12-22",
+  "etag": "\"2eef9-gzip\"",
+  "file": "text/www.hdfc.bank.in-de2b438e32.txt",
+  "last_modified": "Tue, 07 Jul 2026 06:13:56 GMT",
+  "length": 4016,
+  "sha256": "06f86de3cc7ab4fff25b19a78eb3581efe4864d2af2b32fc3aa06055bb59585e"
+ },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/faq-millennia.pdf": {
   "checked_at": "2026-12-22",
   "etag": "\"46cfa-gzip\"",
@@ -741,6 +771,14 @@
   "last_modified": "Mon, 20 Jul 2026 11:08:00 GMT",
   "length": 13265,
   "sha256": "890128bc5bed2d54007c679bfec3a93725fa18cc925698232d5a86cf419db313"
+ },
+ "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf": {
+  "checked_at": "2026-12-22",
+  "etag": "\"4136a-gzip\"",
+  "file": "text/www.hdfc.bank.in-91c062db5d.txt",
+  "last_modified": "Fri, 15 May 2026 09:06:26 GMT",
+  "length": 15389,
+  "sha256": "551d6761068fc497a03b803c8620e02487330b1ec2386b9550ac5c16b667642d"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/combined-mitc-02-sept-2026-swiggy.pdf": {
   "checked_at": "2026-12-22",
@@ -800,11 +838,11 @@
  },
  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card": {
   "checked_at": "2026-12-22",
-  "etag": "\"1b6cc7-gzip\"",
+  "etag": "\"1b6c25-gzip\"",
   "file": "text/www.hdfc.bank.in-1a1589ec5e.txt",
-  "last_modified": "Thu, 10 Dec 2026 00:46:54 GMT",
-  "length": 53035,
-  "sha256": "ed4248db1f722056588c4d13b745feea9cbdefbc25ae211b23cb42c8416feb4e"
+  "last_modified": "Mon, 07 Dec 2026 11:34:17 GMT",
+  "length": 52996,
+  "sha256": "f09ff65ec55b0db44764c5fea9a76943b7d8a7c0062164dac56ce95006831460"
  },
  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card/fees-and-charges": {
   "checked_at": "2026-12-22",
@@ -856,9 +894,9 @@
  },
  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card": {
   "checked_at": "2026-12-22",
-  "etag": "\"1bb462-gzip\"",
+  "etag": "\"1bb461-gzip\"",
   "file": "text/www.hdfc.bank.in-26bebfa48d.txt",
-  "last_modified": "Mon, 07 Dec 2026 11:30:20 GMT",
+  "last_modified": "Mon, 07 Dec 2026 11:29:04 GMT",
   "length": 57579,
   "sha256": "97a148ab4ec9d539570e7cc71c3f2515302362150fab41ea693a80abe32a1103"
  },
@@ -880,11 +918,11 @@
  },
  "https://www.hdfc.bank.in/important-messages": {
   "checked_at": "2026-12-22",
-  "etag": "W/\"1e4ba7-gzip\"",
+  "etag": "W/\"1e5022-gzip\"",
   "file": "text/www.hdfc.bank.in-f8d2585868.txt",
-  "last_modified": "Tue, 22 Dec 2026 05:36:34 GMT",
-  "length": 122567,
-  "sha256": "2fa14c24f93463df33f47c7e9f2011c4dc9762cbdcfa44ed4dc378d5c429f4c4"
+  "last_modified": "Tue, 22 Dec 2026 10:51:25 GMT",
+  "length": 122904,
+  "sha256": "9448cc44ed761b5cbf38dcfd20483a896d68347232904af2df8aeb2833817bbb"
  },
  "https://www.hsbc.bank.in/accounts/products/debit-card/": {
   "checked_at": "2026-12-22",

@@ -143,6 +143,7 @@
         "limit_points": { "type": ["number", "null"], "minimum": 0 },
         "limit_spend_inr": { "$ref": "#/$defs/inr", "description": "Cap on eligible spend in the period (the rate applies only up to this much spend)." },
         "over_cap": { "enum": ["base", "none"], "description": "What spend past the cap earns: the card's base rate (default) or nothing." },
+        "counts": { "enum": ["all", "bonus"], "description": "What the cap counts: all the rule's units (default) or only those above the card's base rate (HDFC SmartBuy's accelerated points). Older apps count all, which errs low." },
         "source": { "$ref": "#/$defs/source" }
       }
     },

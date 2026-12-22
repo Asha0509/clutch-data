@@ -43,6 +43,21 @@
       }
     }
   ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983",
+    "6010",
+    "6011",
+    "6051",
+    "6540",
+    "6513",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402"
+  ],
   "surcharges": [
     {
       "mccs": [
@@ -98,7 +113,7 @@
       "name": "HDFC SmartBuy",
       "url": "https://offers.smartbuy.hdfc.bank.in/",
       "source": {
-        "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+        "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
         "verified_at": "2026-12-22"
       },
       "earn": [
@@ -111,18 +126,35 @@
               "akasa-air",
               "spicejet",
               "makemytrip",
+              "goibibo",
               "cleartrip",
               "easemytrip",
               "yatra",
               "ihcl",
-              "myntra"
+              "myntra",
+              "nykaa",
+              "redbus"
             ]
           },
-          "label": "5% cashback on flights, hotels and Myntra through SmartBuy",
+          "label": "5% cashback on flights, hotels, buses, Myntra and Nykaa through SmartBuy",
           "rate_pct": 5,
           "cap_id": "smartbuy",
           "source": {
-            "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "irctc"
+            ]
+          },
+          "label": "1% cashback on train tickets through SmartBuy",
+          "rate_pct": 1,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
             "verified_at": "2026-12-22"
           }
         }
@@ -135,9 +167,15 @@
       "period": "calendar_month",
       "limit_inr": 1000,
       "source": {
-        "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+        "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
         "verified_at": "2026-12-22"
       }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
+      "verified_at": "2026-12-22"
     }
   ]
 }

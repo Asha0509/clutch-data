@@ -12,7 +12,71 @@
       "verified_at": "2026-12-01"
     }
   },
+  "point_value_inr": {
+    "statement_credit": 0.3,
+    "travel": 1
+  },
   "earn": [
+    {
+      "match": {
+        "categories": [
+          "insurance"
+        ]
+      },
+      "label": "5 reward points per ₹150 on insurance (max 10,000 points a month)",
+      "points": 5,
+      "per_inr": 150,
+      "cap_id": "insurance",
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "match": {
+        "categories": [
+          "grocery"
+        ]
+      },
+      "label": "5 reward points per ₹150 on grocery (max 2,000 points a month)",
+      "points": 5,
+      "per_inr": 150,
+      "cap_id": "grocery",
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "match": {
+        "categories": [
+          "utilities"
+        ]
+      },
+      "label": "5 reward points per ₹150 on utility bills (max 2,000 points a month)",
+      "points": 5,
+      "per_inr": 150,
+      "cap_id": "utilities",
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "match": {
+        "categories": [
+          "telecom"
+        ]
+      },
+      "label": "5 reward points per ₹150 on telecom bills (max 2,000 points a month)",
+      "points": 5,
+      "per_inr": 150,
+      "cap_id": "telecom",
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
     {
       "match": {
         "default": true
@@ -25,6 +89,18 @@
         "verified_at": "2026-12-01"
       }
     }
+  ],
+  "reward_excluded_mcc": [
+    "5541",
+    "5542",
+    "5983",
+    "6540",
+    "6513",
+    "9211",
+    "9222",
+    "9311",
+    "9399",
+    "9402"
   ],
   "surcharges": [
     {
@@ -79,6 +155,14 @@
     {
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
       "verified_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+      "verified_at": "2026-12-22"
+    },
+    {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+      "verified_at": "2026-12-22"
     }
   ],
   "portals": [
@@ -87,7 +171,7 @@
       "name": "HDFC SmartBuy",
       "url": "https://offers.smartbuy.hdfc.bank.in/",
       "source": {
-        "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+        "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
         "verified_at": "2026-12-22"
       },
       "earn": [
@@ -103,7 +187,7 @@
           "point_value_inr": 1,
           "cap_id": "smartbuy",
           "source": {
-            "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
             "verified_at": "2026-12-22"
           }
         },
@@ -116,6 +200,7 @@
               "akasa-air",
               "spicejet",
               "makemytrip",
+              "goibibo",
               "cleartrip",
               "easemytrip",
               "yatra"
@@ -127,23 +212,56 @@
           "point_value_inr": 1,
           "cap_id": "smartbuy",
           "source": {
-            "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
             "verified_at": "2026-12-22"
           }
         },
         {
           "match": {
             "merchants": [
-              "myntra"
+              "myntra",
+              "nykaa"
             ]
           },
-          "label": "5X points on Myntra through SmartBuy",
+          "label": "5X points on Myntra and Nykaa through SmartBuy",
           "points": 25,
           "per_inr": 150,
           "point_value_inr": 1,
           "cap_id": "smartbuy",
           "source": {
-            "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "irctc"
+            ]
+          },
+          "label": "3X points on train tickets through SmartBuy",
+          "points": 15,
+          "per_inr": 150,
+          "point_value_inr": 1,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "redbus"
+            ]
+          },
+          "label": "5X points on bus tickets through SmartBuy",
+          "points": 25,
+          "per_inr": 150,
+          "point_value_inr": 1,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
             "verified_at": "2026-12-22"
           }
         }
@@ -156,7 +274,44 @@
       "period": "calendar_month",
       "limit_points": 15000,
       "source": {
-        "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+        "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
+        "verified_at": "2026-12-22"
+      },
+      "counts": "bonus"
+    },
+    {
+      "id": "insurance",
+      "period": "calendar_month",
+      "limit_points": 10000,
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "grocery",
+      "period": "calendar_month",
+      "limit_points": 2000,
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "utilities",
+      "period": "calendar_month",
+      "limit_points": 2000,
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "id": "telecom",
+      "period": "calendar_month",
+      "limit_points": 2000,
+      "source": {
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
         "verified_at": "2026-12-22"
       }
     }

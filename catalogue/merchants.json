@@ -218,6 +218,15 @@
   "category": "grocery"
  },
  {
+  "id": "goibibo",
+  "names": [
+   "Goibibo"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
+ },
+ {
   "id": "google-pay",
   "names": [
    "Google Pay",
@@ -284,6 +293,16 @@
   "upi_handles": [],
   "mcc": null,
   "category": "other"
+ },
+ {
+  "id": "irctc",
+  "names": [
+   "IRCTC",
+   "Indian Railway Catering and Tourism"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
  },
  {
   "id": "makemytrip",
@@ -379,6 +398,15 @@
   "upi_handles": [],
   "mcc": null,
   "category": "dining"
+ },
+ {
+  "id": "redbus",
+  "names": [
+   "redBus"
+  ],
+  "upi_handles": [],
+  "mcc": null,
+  "category": "travel"
  },
  {
   "id": "reliance-digital",

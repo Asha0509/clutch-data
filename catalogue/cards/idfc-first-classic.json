@@ -85,6 +85,98 @@
       }
     }
   ],
+  "surcharges": [
+    {
+      "mccs": [
+        "6513"
+      ],
+      "pct": 1,
+      "label": "1% fee on rent (min ₹249)",
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "mccs": [
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "pct": 1,
+      "label": "1% fee on education fees paid via third-party apps (min ₹249)",
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "mccs": [
+        "4814",
+        "4816",
+        "4899",
+        "4900"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 20000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all utility bills once they pass ₹20,000 in a cycle",
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "mccs": [
+        "5172",
+        "5541",
+        "5542",
+        "5983"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 30000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all fuel once it passes ₹30,000 in a cycle",
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "mccs": [
+        "4111",
+        "4112"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 25000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all railway tickets once they pass ₹25,000 in a cycle",
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+        "verified_at": "2026-12-22"
+      }
+    },
+    {
+      "mccs": [
+        "4784"
+      ],
+      "pct": 1,
+      "period_threshold_inr": 10000,
+      "threshold_period": "statement_cycle",
+      "basis": "all",
+      "label": "1% fee on all tolls/FASTag once they pass ₹10,000 in a cycle",
+      "source": {
+        "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+        "verified_at": "2026-12-22"
+      }
+    }
+  ],
   "fuel_waiver": {
     "pct": 1,
     "min_txn_inr": 200,
