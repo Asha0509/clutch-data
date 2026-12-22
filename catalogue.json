@@ -1,6 +1,6 @@
 {
- "version": "2026.12.22-1",
- "generated_at": "2026-12-22T10:51:28Z",
+ "version": "2026.12.22-2",
+ "generated_at": "2026-12-22T10:52:20Z",
  "mcc_categories": {
   "3000": "travel",
   "4011": "travel",
@@ -6389,6 +6389,51 @@
      }
     }
    ],
+   "surcharges": [
+    {
+     "mccs": [
+      "6513"
+     ],
+     "pct": 1,
+     "max_inr": 4999,
+     "label": "1% fee on rent payments (max ₹4,999)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
+     }
+    },
+    {
+     "mccs": [
+      "5541",
+      "5542",
+      "5983"
+     ],
+     "pct": 1,
+     "min_txn_inr": 15000,
+     "max_inr": 4999,
+     "label": "1% fee on fuel payments above ₹15,000 (max ₹4,999)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
+     },
+     "strictly_above": true
+    },
+    {
+     "mccs": [
+      "4900"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 50000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "max_inr": 4999,
+     "label": "1% fee on all utility bills once the month's total passes ₹50,000 (max ₹4,999 a month)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
+     }
+    }
+   ],
    "source": {
     "url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
     "verified_at": "2026-12-01"
@@ -6677,6 +6722,51 @@
      "source": {
       "url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
       "verified_at": "2026-12-01"
+     }
+    }
+   ],
+   "surcharges": [
+    {
+     "mccs": [
+      "6513"
+     ],
+     "pct": 1,
+     "max_inr": 4999,
+     "label": "1% fee on rent payments (max ₹4,999)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
+     }
+    },
+    {
+     "mccs": [
+      "5541",
+      "5542",
+      "5983"
+     ],
+     "pct": 1,
+     "min_txn_inr": 15000,
+     "max_inr": 4999,
+     "label": "1% fee on fuel payments above ₹15,000 (max ₹4,999)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
+     },
+     "strictly_above": true
+    },
+    {
+     "mccs": [
+      "4900"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 50000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "max_inr": 4999,
+     "label": "1% fee on all utility bills once the month's total passes ₹50,000 (max ₹4,999 a month)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
      }
     }
    ],
@@ -7040,6 +7130,51 @@
      "source": {
       "url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
       "verified_at": "2026-12-01"
+     }
+    }
+   ],
+   "surcharges": [
+    {
+     "mccs": [
+      "6513"
+     ],
+     "pct": 1,
+     "max_inr": 4999,
+     "label": "1% fee on rent payments (max ₹4,999)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
+     }
+    },
+    {
+     "mccs": [
+      "5541",
+      "5542",
+      "5983"
+     ],
+     "pct": 1,
+     "min_txn_inr": 15000,
+     "max_inr": 4999,
+     "label": "1% fee on fuel payments above ₹15,000 (max ₹4,999)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
+     },
+     "strictly_above": true
+    },
+    {
+     "mccs": [
+      "4900"
+     ],
+     "pct": 1,
+     "period_threshold_inr": 50000,
+     "threshold_period": "calendar_month",
+     "basis": "all",
+     "max_inr": 4999,
+     "label": "1% fee on all utility bills once the month's total passes ₹50,000 (max ₹4,999 a month)",
+     "source": {
+      "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "verified_at": "2026-12-22"
      }
     }
    ],
