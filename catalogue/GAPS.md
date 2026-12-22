@@ -188,3 +188,11 @@ Select (24 months, IDFC MITC); Amex Platinum Travel and IndusInd Legend (never, 
 - Open: IDBI says "1 Delight Points=0.25 paisa" (likely ₹0.25, not used until IDBI confirms); ICICI's debit pages give no value per point.
 - Open: IndusInd Platinum RuPay fees: the MITC's columns mix which cards are exempt; needs the bank's card page or a clean PDF. YES EMI and YES Private: no bill rules in our sources.
 - Open: the 5% "other card" SmartBuy rate may come on top of the card's base rate; still counted without it.
+
+## Remaining gaps re-checked (2026-12-22)
+- **Amex Reward Multiplier: closed, nothing to add.** Amex's own notice (RM_Closure_5X.pdf): "Effective 30 September 2026, the Reward Multiplier program will be discontinued." ShopWise e-vouchers give "up to 5X", not a fixed rate, so skipped.
+- **ICICI iShop: rates not added.** The iShop FAQ gives only "up to 6X" (flights, vouchers) and "up to 12X" (hotels), and ICICI says points "have a redemption value determined by the Bank" that varies by item, so Coral has no ₹ per point to value them. The iShop point caps are known (capping.pdf, from 1 Oct 2025: 15,000 a month / 8,000 a day for Coral and other credit cards; 1,100 / 500 for co-branded cards like Amazon Pay) and can go in once a rate and value are stated.
+- **ICICI debit and credit point value: still open.** No ICICI page states one (see above).
+- **IDBI point value: still open.** The credit card FAQ says "1 Delight Points=0.25 paisa"; the Imperium FAQ says "1 Point = Rs 0.25". Ask IDBI.
+- **IndusInd Platinum RuPay bills:** MITC_Premium.pdf now read in full. Rent through apps: no fee on Platinum RuPay (it is in the exempt list). Utilities (above ₹25,000 a cycle), wallet loads (₹20,000), education through apps (₹45,000) and fuel (₹30,000): "1% Fee + GST on the cumulative spends … more than" the limit, which doesn't say whether the fee is on all of it or only the excess, so these stay out, like Legend's.
+- **YES EMI and YES Private bills: still open.** yes.bank.in didn't answer (timeouts); retry the MITC (ybl_mitc_pdf.pdf, yes_private_mitc.pdf).
