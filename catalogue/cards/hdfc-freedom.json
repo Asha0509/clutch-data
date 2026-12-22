@@ -46,5 +46,53 @@
   "source": {
     "url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
     "verified_at": "2026-12-01"
-  }
+  },
+  "portals": [
+    {
+      "id": "hdfc-smartbuy",
+      "name": "HDFC SmartBuy",
+      "url": "https://offers.smartbuy.hdfc.bank.in/",
+      "source": {
+        "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+        "verified_at": "2026-12-22"
+      },
+      "earn": [
+        {
+          "match": {
+            "merchants": [
+              "air-india",
+              "air-india-express",
+              "indigo",
+              "akasa-air",
+              "spicejet",
+              "makemytrip",
+              "cleartrip",
+              "easemytrip",
+              "yatra",
+              "ihcl",
+              "myntra"
+            ]
+          },
+          "label": "5% cashback on flights, hotels and Myntra through SmartBuy",
+          "rate_pct": 5,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+            "verified_at": "2026-12-22"
+          }
+        }
+      ]
+    }
+  ],
+  "caps": [
+    {
+      "id": "smartbuy",
+      "period": "calendar_month",
+      "limit_inr": 1000,
+      "source": {
+        "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+        "verified_at": "2026-12-22"
+      }
+    }
+  ]
 }

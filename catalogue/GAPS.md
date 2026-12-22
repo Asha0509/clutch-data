@@ -166,3 +166,12 @@ Select (24 months, IDFC MITC); Amex Platinum Travel and IndusInd Legend (never, 
 - super.money: only "up to 5%" cashback on merchant UPI, no cap or minimum stated. Skipped (value can't be pinned down).
   Its card partners: Axis Bank SuperMoney (3% on UPI via super.money, 1% other) and Utkarsh superCard (rates only in Utkarsh's MITC PDF); add from the banks' own pages.
 - POP / POP YES Bank card: popclub.co.in didn't resolve; POPcoin's ₹ value isn't stated by the bank. Skipped.
+
+## Reward portals (2026-12-22)
+
+- HDFC SmartBuy rates come from its December 2026 terms (`offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282`, "Expires On: 31-12-2026"), saved by hand in `manual/hdfc/` because the page is built by JavaScript. Re-read it each month.
+- Regalia Gold left out: SmartBuy's table names "Regalia, Diners Privilege, BizPower", not Regalia Gold. Add it if HDFC confirms the card is in that column.
+- Tata Neu cards left out (SmartBuy points them to separate Tata Neu offers).
+- SmartBuy caps count accelerated points only, with base points on top. Clutch counts the whole rate against the cap, so near the cap it slightly under-counts. The "other credit card" 5% is also counted without the card's base rate on top. Both err low.
+- Clutch can't tell a flight from a hotel on MakeMyTrip, Cleartrip, EaseMyTrip or Yatra, so those get the flight rate (the lower one). Goibibo, IRCTC trains and buses aren't in `merchants.json` yet.
+- Not started: ICICI iShop, SBI, Amex Reward Multiplier, other banks' portals.

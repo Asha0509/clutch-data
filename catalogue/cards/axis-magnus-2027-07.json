@@ -131,5 +131,42 @@
       "verified_at": "2026-12-21"
     }
   ],
-  "effective_from": "2027-07-01"
+  "effective_from": "2027-07-01",
+  "portals": [
+    {
+      "id": "axis-travel-edge",
+      "name": "Axis Travel EDGE",
+      "url": "https://traveledge.axis.bank.in/",
+      "source": {
+        "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf",
+        "verified_at": "2026-12-21"
+      },
+      "earn": [
+        {
+          "match": {
+            "merchants": [
+              "makemytrip",
+              "cleartrip",
+              "easemytrip",
+              "yatra",
+              "air-india",
+              "air-india-express",
+              "indigo",
+              "akasa-air",
+              "spicejet",
+              "ihcl"
+            ]
+          },
+          "label": "60 EDGE points per ₹200 on flights and hotels booked through Travel EDGE",
+          "points": 60,
+          "per_inr": 200,
+          "cap_id": "travel-edge",
+          "source": {
+            "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf",
+            "verified_at": "2026-12-21"
+          }
+        }
+      ]
+    }
+  ]
 }

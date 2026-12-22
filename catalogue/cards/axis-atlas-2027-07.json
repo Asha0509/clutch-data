@@ -191,5 +191,36 @@
       "url": "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-atlas-credit-card.pdf",
       "verified_at": "2026-12-01"
     }
+  ],
+  "portals": [
+    {
+      "id": "axis-travel-edge",
+      "name": "Axis Travel EDGE",
+      "url": "https://traveledge.axis.bank.in/",
+      "source": {
+        "url": "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-of-features-of-axis-bank-atlas-credit-card.pdf",
+        "verified_at": "2026-12-01"
+      },
+      "earn": [
+        {
+          "match": {
+            "merchants": [
+              "makemytrip",
+              "cleartrip",
+              "easemytrip",
+              "yatra"
+            ]
+          },
+          "label": "5 EDGE Miles per ₹100 on flights and hotels booked through Travel EDGE",
+          "points": 5,
+          "per_inr": 100,
+          "cap_id": "travel-5x",
+          "source": {
+            "url": "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-of-features-of-axis-bank-atlas-credit-card.pdf",
+            "verified_at": "2026-12-01"
+          }
+        }
+      ]
+    }
   ]
 }

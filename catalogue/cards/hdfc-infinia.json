@@ -35,5 +35,85 @@
       "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
       "verified_at": "2026-12-01"
     }
+  ],
+  "portals": [
+    {
+      "id": "hdfc-smartbuy",
+      "name": "HDFC SmartBuy",
+      "url": "https://offers.smartbuy.hdfc.bank.in/",
+      "source": {
+        "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+        "verified_at": "2026-12-22"
+      },
+      "earn": [
+        {
+          "match": {
+            "merchants": [
+              "ihcl"
+            ]
+          },
+          "label": "10X points on hotels booked through SmartBuy",
+          "points": 50,
+          "per_inr": 150,
+          "point_value_inr": 1,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "air-india",
+              "air-india-express",
+              "indigo",
+              "akasa-air",
+              "spicejet",
+              "makemytrip",
+              "cleartrip",
+              "easemytrip",
+              "yatra"
+            ]
+          },
+          "label": "5X points on flights booked through SmartBuy (10X on hotels)",
+          "points": 25,
+          "per_inr": 150,
+          "point_value_inr": 1,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+            "verified_at": "2026-12-22"
+          }
+        },
+        {
+          "match": {
+            "merchants": [
+              "myntra"
+            ]
+          },
+          "label": "5X points on Myntra through SmartBuy",
+          "points": 25,
+          "per_inr": 150,
+          "point_value_inr": 1,
+          "cap_id": "smartbuy",
+          "source": {
+            "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+            "verified_at": "2026-12-22"
+          }
+        }
+      ]
+    }
+  ],
+  "caps": [
+    {
+      "id": "smartbuy",
+      "period": "calendar_month",
+      "limit_points": 15000,
+      "source": {
+        "url": "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+        "verified_at": "2026-12-22"
+      }
+    }
   ]
 }

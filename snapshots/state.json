@@ -55,6 +55,13 @@
   "length": 16901,
   "sha256": "39aa3a65117f487771777aca8e56b00c4404ca0464675d90787f57be0d248d51"
  },
+ "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282": {
+  "checked_at": "2026-12-22",
+  "file": "text/offers.smartbuy.hdfc.bank.in-7585dea69a.txt",
+  "length": 3067,
+  "manual": "Read in the founder's Chrome (page text, JavaScript-rendered)",
+  "sha256": "6c5a82dd7968c55138c11e1c8e1184a4a42350db3e2162eeaa552f3b3915cf64"
+ },
  "https://rbi.org.in/notifications_rss.xml": {
   "checked_at": "2026-12-13",
   "etag": "W/\"dfd9bdef497bdd1:0\"",
