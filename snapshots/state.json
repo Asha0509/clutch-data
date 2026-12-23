@@ -1,6 +1,6 @@
 {
  "https://av.sc.bank.in/content/docs/in-rewards-most-important-terms-and-conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"ed0ff692b46f21f0826f8a3d3e033844\"",
   "file": "text/av.sc.bank.in-f54c59c1ee.txt",
   "last_modified": "Mon, 06 Apr 2026 04:44:23 GMT",
@@ -8,7 +8,7 @@
   "sha256": "28b5b0598ffd21ba8f8a1ba4cafb3e989c31883df4d40dbc8e8bbcb0de231bb2"
  },
  "https://av.sc.bank.in/content/docs/in-rewardscard-product-terms-and-conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"eba24166c15b95dfb83457c9ebb61f3a\"",
   "file": "text/av.sc.bank.in-06cf0f5695.txt",
   "last_modified": "Mon, 28 Jul 2025 14:39:30 GMT",
@@ -16,7 +16,7 @@
   "sha256": "c4bea85c12305fa6e8e3abb8e9dd3399bddc4cad47cfa90edbd0ab5087c891d3"
  },
  "https://campaign.axis.bank.in/generic/terms-and-conditions-myzone.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"804f8ee9ca1ddd1:0\"",
   "file": "text/campaign.axis.bank.in-f6aeb42422.txt",
   "last_modified": "Mon, 27 Jul 2026 13:22:03 GMT",
@@ -24,7 +24,7 @@
   "sha256": "adc54ed9a5bf4cd42716d8e07820eb27fd81f33165440c9307d72d38cb2ad97b"
  },
  "https://campaign.axis.bank.in/generic/terms-and-conditions-neo.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"556d3bd5871edd1:0\"",
   "file": "text/campaign.axis.bank.in-92dfeced9f.txt",
   "last_modified": "Tue, 28 Jul 2026 11:54:23 GMT",
@@ -32,7 +32,7 @@
   "sha256": "ef272dc0e7197c1eebcc55286c63a4346895df9b974a53d2408d7a4b80a6d133"
  },
  "https://gokiwi.in/cards/yesbank/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"e3m2mic7lzmtv\"",
   "file": "text/gokiwi.in-81555cb344.txt",
   "last_modified": null,
@@ -40,7 +40,7 @@
   "sha256": "63801c59fec083ddd2c51baec0fe7b6f278e6fd0c622ee6a28e117f6f2bcba9f"
  },
  "https://gokiwi.in/rewards-policy-v2/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"12dkh7thp823h8z\"",
   "file": "text/gokiwi.in-063c0e545e.txt",
   "last_modified": null,
@@ -48,7 +48,7 @@
   "sha256": "369ccf71d20ac9742d75bc69fb29fb5c6e6dd85b33c91eb8a6f7c85cfeccf328"
  },
  "https://images.kotak.com/bank/mailers/2026/files/811_GSFC_Jul_26.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"58945-660ee4b2d3200\"",
   "file": "text/images.kotak.com-f363e98b26.txt",
   "last_modified": "Mon, 23 Nov 2026 09:34:00 GMT",
@@ -85,15 +85,15 @@
   "sha256": "c6156d499d545bfecdb8c480ec28b8b920f8ff74e346a1d930f803bb03826058"
  },
  "https://rbi.org.in/pressreleases_rss.xml": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9fdb7c17e091dd1:0\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"228db6aca392dd1:0\"",
   "file": "text/rbi.org.in-52878bf699.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:45:54 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:05:56 GMT",
   "length": 0,
   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
  },
  "https://res.cloudinary.com/scapiacards/raw/upload/v1774342764/spitha_prod_uploads/2026_03/Cardholderagreementv1027_02_26_1774342761664.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"9be26bd7be1f29edd443a794a54f51f5\"",
   "file": "text/res.cloudinary.com-02bb03af99.txt",
   "last_modified": "Tue, 24 Mar 2026 08:59:25 GMT",
@@ -101,7 +101,7 @@
   "sha256": "a765103d5fae9beb31a56af48cc76698284fedc84285bb426904b7e1d33a3c19"
  },
  "https://www.americanexpress.com/content/dam/amex/in/benefits/Membership_Rewards_Terms_Others.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-e21b10bcef.txt",
   "last_modified": "Thu, 19 Nov 2026 07:46:11 GMT",
@@ -109,14 +109,14 @@
   "sha256": "22813c9a0831d906fb8a13e8d1523d104f8acb3075a591116eb26d99af08a5ce"
  },
  "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-5e311dae5e.txt",
   "last_modified": "Thu, 19 Nov 2026 06:38:50 GMT",
   "sha256": "8baa8990556dcc01e42e452612d59a2924c631135ead8046b2c765390fe1a772"
  },
  "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/taj-terms-and-conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-c7ef953981.txt",
   "last_modified": "Thu, 19 Nov 2026 06:09:00 GMT",
@@ -124,15 +124,15 @@
   "sha256": "1a8f676b7da5fa070ff24f099a57b8e0690b8a23cb114f826d8da4acdd8ffbeb"
  },
  "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.delhi-and-hyderabad-duty-free.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-95fec4d94f.txt",
   "last_modified": null,
-  "length": 15285,
-  "sha256": "1f02e7f182e5464aa489fe153ec85ae5e8cd16135a5079563105db0bd62fb6ea"
+  "length": 15082,
+  "sha256": "eaed2afb49fea6c3e1730036882c5ee5c6ef2f5a6a4449cccdda4a8e862c13b1"
  },
  "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.igp.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-01b89574f9.txt",
   "last_modified": null,
@@ -140,7 +140,7 @@
   "sha256": "151a582330ab8836e983f7778b4cf63aea34beb8623986d821adaea87b88e854"
  },
  "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.interflora.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-e931f57ff4.txt",
   "last_modified": null,
@@ -148,7 +148,7 @@
   "sha256": "53942a2fe63c9929195c354c7770fae509ff07c920c2e929156d0baf1780099e"
  },
  "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.shopexpress.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-5d55aa8bd8.txt",
   "last_modified": null,
@@ -156,7 +156,7 @@
   "sha256": "624afb13c74277731a8d645a4680027a8af72ccd8e4fb7df3ef6c1e65e8d91d7"
  },
  "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.united-colors-of-benetton.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-a8cb25b673.txt",
   "last_modified": null,
@@ -164,7 +164,7 @@
   "sha256": "5e091d68aaa8ad0b2339e36f7cc6e1e1a64e001e592acacb5ec0b0558f317ed5"
  },
  "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.william-penn.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-0e6629e023.txt",
   "last_modified": null,
@@ -172,7 +172,7 @@
   "sha256": "4c39d5a1e04220767c6b68686c58861e7a7c80f63c0321325e99eb4611b0a999"
  },
  "https://www.americanexpress.com/in/benefits/platinum-travel-credit-card/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.americanexpress.com-3047fd6c6c.txt",
   "last_modified": null,
@@ -180,23 +180,23 @@
   "sha256": "2e6756f062b721dc6081537c518c4d9e84bb03e78a25f158d805aa6135592a74"
  },
  "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"acd0f-1Prijp+5q7TmQEItR4XnXCeaV38\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"acd0d-X38bUl6BB6/vC9khdHN7hNlIvNU\"",
   "file": "text/www.americanexpress.com-d364459397.txt",
   "last_modified": null,
   "length": 17834,
   "sha256": "9423904918f97034c7f1ede7080a2f7152fd1efabb2d1993281a0d733588905c"
  },
  "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"ad167-G/eca9OaOdpLZ4bSOebVxUxRDV4\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"ad167-C6VyjZ479lRfhB8glz1YiLhh8Cc\"",
   "file": "text/www.americanexpress.com-7f72070231.txt",
   "last_modified": null,
   "length": 19090,
   "sha256": "00f4e5db2aac425a5207046c6550952723a4bcf41b2dca6e7e7eeaf1d10cea6f"
  },
  "https://www.au.bank.in/ausfb-reward-points-ausfb-credit-card-reward-points-usage-tnc_2ndjune23.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DEB0ED152280F3\"",
   "file": "text/www.au.bank.in-b59e0bc07b.txt",
   "last_modified": "Wed, 13 May 2026 12:42:24 GMT",
@@ -204,7 +204,7 @@
   "sha256": "4da491617330e90d2a9f9fa9bfbcdb18532bd0cb1e8dc3ab97c5935fd7dbe22d"
  },
  "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DF4F896856E059\"",
   "file": "text/www.au.bank.in-8c87b903d5.txt",
   "last_modified": "Tue, 01 Dec 2026 08:59:28 GMT",
@@ -212,7 +212,7 @@
   "sha256": "b957a30675268fc6f9cebf7ccd56f5ac49383542ce7b054f0a281f2fcf53eeb1"
  },
  "https://www.au.bank.in/pdf/ca-credit-card/AU-CA-Credit-Card-Reward-Points-Terms-and-Conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DE7B5A7C11B6A1\"",
   "file": "text/www.au.bank.in-80835eb77d.txt",
   "last_modified": "Fri, 06 Mar 2026 08:29:29 GMT",
@@ -220,7 +220,7 @@
   "sha256": "5c63b9772199770f20d755bdba541fd578310a4db08974d25ed069d37362bd45"
  },
  "https://www.au.bank.in/pdf/credit-card/CheQ-Rewards-TnC.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DF4798A80E0520\"",
   "file": "text/www.au.bank.in-e91bda1021.txt",
   "last_modified": "Sat, 21 Nov 2026 06:28:28 GMT",
@@ -228,7 +228,7 @@
   "sha256": "5e30a9825b25f57ea5dd5cc4325349ca7a283e40fc57d481007c9f6757d61e5c"
  },
  "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DF59BF75A2EACF\"",
   "file": "text/www.au.bank.in-9d70c32a57.txt",
   "last_modified": "Mon, 14 Dec 2026 08:51:35 GMT",
@@ -236,7 +236,7 @@
   "sha256": "08944fb82305bf92493e6b487e00c4a1fcfd2fecc924a6a04eb179c8a01222bc"
  },
  "https://www.au.bank.in/pdf/credit-card/credit-card-member-agreement.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DF52C148D0581D\"",
   "file": "text/www.au.bank.in-2f84adbe24.txt",
   "last_modified": "Sat, 05 Dec 2026 11:17:01 GMT",
@@ -244,7 +244,7 @@
   "sha256": "9ff58666e347b6fb4f6d5c09cca47552a903f4c20f1212d767a052daafdb40fc"
  },
  "https://www.au.bank.in/pdf/credit-card/revision-of-ixigo-au-credit-card-usage-tnc.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DE96D3CEDC4D13\"",
   "file": "text/www.au.bank.in-06a8f9feac.txt",
   "last_modified": "Fri, 10 Apr 2026 07:35:58 GMT",
@@ -252,7 +252,7 @@
   "sha256": "bbed32c49a8bb9d198ff4196cc10a53438aa3abc40d85f8d8b581062aea40782"
  },
  "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DF4571FE8D1FDC\"",
   "file": "text/www.au.bank.in-d9987911cb.txt",
   "last_modified": "Wed, 18 Nov 2026 12:46:41 GMT",
@@ -260,7 +260,7 @@
   "sha256": "92f42e0ac9aeb9d6ffcc68ffd1145ef14c997456f05e8097b980de7a10600239"
  },
  "https://www.au.bank.in/pdf/zenith-plus-credit-card/AUBank%20Meet%20Assist%20Terms%20and%20Conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DE6572055058C9\"",
   "file": "text/www.au.bank.in-4e5b067e9a.txt",
   "last_modified": "Fri, 06 Feb 2026 11:22:32 GMT",
@@ -268,7 +268,7 @@
   "sha256": "48f0404d9e018e7d4fa019790903248b209af2f2f62e02617f33871eee2bec4b"
  },
  "https://www.au.bank.in/pdf/zenith-plus-credit-card/Priority%20Pass%20Lounges.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DF2A74C292012C\"",
   "file": "text/www.au.bank.in-a2509fd7f8.txt",
   "last_modified": "Thu, 15 Oct 2026 04:28:27 GMT",
@@ -276,7 +276,7 @@
   "sha256": "fb882a124aa7ff5cc7b20f1f44f1ec403e674e4f78d650ed1d4ad3b6a93699fb"
  },
  "https://www.au.bank.in/pdf/zenith-plus-credit-card/au-zenith-plus-credit-card-golf-booking-terms-and-conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DE6A2CCA5BADD7\"",
   "file": "text/www.au.bank.in-d633854711.txt",
   "last_modified": "Thu, 12 Feb 2026 11:49:33 GMT",
@@ -284,7 +284,7 @@
   "sha256": "aec18cc478958dc59e6521fb9af3374a2133dfdf819bbe717c6f1676dfcbb2aa"
  },
  "https://www.au.bank.in/pdfs/press-release/2026/AU-Small-Finance-Bank-unveils-a-curated-Credit-Cards-portfolio-aligned-with-Indias-evolving-aspirations.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DEAB67DCD3312F\"",
   "file": "text/www.au.bank.in-83e516f6ad.txt",
   "last_modified": "Wed, 06 May 2026 12:06:10 GMT",
@@ -292,7 +292,7 @@
   "sha256": "c520ef7c04405ee6f04b796e16e27b3ba06f0660d1cb7d08369961b0a787c046"
  },
  "https://www.au.bank.in/pdfs/press-release/2026/Press-Release-CheQ-and-AU-Small-Finance-Bank-launch-Indias-First-Co-branded-LED-Credit-Card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DE9B783CD462ED\"",
   "file": "text/www.au.bank.in-449f4c2cce.txt",
   "last_modified": "Thu, 16 Apr 2026 05:23:05 GMT",
@@ -300,7 +300,7 @@
   "sha256": "b6bf4ecd714bcaed117150d45a83245b23483f9935ce85ba7b34bf808cdd138f"
  },
  "https://www.au.bank.in/pdfs/revision-of-ixigo-au-credit-card-usage-tnc_Lounge.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"0x8DE963D466FB759\"",
   "file": "text/www.au.bank.in-87098bb75d.txt",
   "last_modified": "Thu, 09 Apr 2026 13:38:25 GMT",
@@ -455,7 +455,7 @@
   "sha256": "791c7457e20356c40b19fc4e19457aee27acbcc3caa065f88309638cd675a68f"
  },
  "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-54c13424df.txt",
   "last_modified": null,
@@ -463,7 +463,7 @@
   "sha256": "4dd1485dcdf96e3432ba5bcfb32aa37ee12561ef0df170f8a78fdc5941dbeb5c"
  },
  "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-e937011381.txt",
   "last_modified": null,
@@ -471,7 +471,7 @@
   "sha256": "d6c79a004d33562bcd720a472a59023c2b575f11d237451a97a9a79ccb11d27f"
  },
  "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-21be350787.txt",
   "last_modified": null,
@@ -479,7 +479,7 @@
   "sha256": "8490688f8eee4b7abc1e34ea6867a38a274c26382efa317aefe24c9279d7e1e5"
  },
  "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-8b8e9532af.txt",
   "last_modified": null,
@@ -487,7 +487,7 @@
   "sha256": "de635294acc02bf3075683a07ff1b551ea70e84f7c42362e11b123a3aff9ed3c"
  },
  "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-b128bd137f.txt",
   "last_modified": null,
@@ -495,7 +495,7 @@
   "sha256": "971e660b5093e927a99ff41599836b7d7dfab6ca1edc6d0d15e3081b3d901410"
  },
  "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-58686cda12.txt",
   "last_modified": null,
@@ -503,7 +503,7 @@
   "sha256": "b2f898db35385a6c06f8cc03e2cd5d0208ee4a871af41e42225c60e99affc858"
  },
  "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-37085d8fae.txt",
   "last_modified": null,
@@ -511,7 +511,7 @@
   "sha256": "c6b0c79bb5cd6f145c39f5d4e817e7df63759a98fecd44733aecd7762aa57277"
  },
  "https://www.axis.bank.in/cards/credit-card/rewards-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-2250cf2b82.txt",
   "last_modified": null,
@@ -519,7 +519,7 @@
   "sha256": "91ceac56409226282f12ea259a1ae54321afa823045927cf6ad610bf650e64ed"
  },
  "https://www.axis.bank.in/cards/credit-card/rupay-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-341df26e5f.txt",
   "last_modified": null,
@@ -527,14 +527,14 @@
   "sha256": "a49f836a9325a227600e7771dd37dd1133195b3915d5023c961ea8a963d91525"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-ace-credit-card-tncs.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-3633e613ab.txt",
   "last_modified": "Wed, 26 Aug 2026 06:08:16 GMT",
   "sha256": "f4428cbaabbe689e90a4bbde81b12e3f116cf5802ef24d566ad0b4527c434b26"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-neo-power-of-10.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-3091302273.txt",
   "last_modified": "Fri, 23 Oct 2026 09:09:12 GMT",
@@ -542,14 +542,14 @@
   "sha256": "7bec9680a50e0a709f90296ef53c37deec8249de2eb491cd6884f739a4ed10fe"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-e4f28f9a04.txt",
   "last_modified": "Wed, 17 Jun 2026 11:27:56 GMT",
   "sha256": "d7329bccb65982d2556647dfb8153900bd6292146277ec3995dc293ad9f2768a"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card-tnc/terms-and-conditions-for-magnus-credit-card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-898003e105.txt",
   "last_modified": "Mon, 14 Dec 2026 13:45:05 GMT",
@@ -557,7 +557,7 @@
   "sha256": "43894fde54225ae109e57be6e75a00907675434e41d5d5591869e9331e1c4b1a"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/magnus-credit-card-terms-and-conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-5c0dd2911b.txt",
   "last_modified": "Wed, 16 Dec 2026 13:39:36 GMT",
@@ -565,7 +565,7 @@
   "sha256": "1b32999bf94db56dfd119f7d361982f4d336a8638c7f84e47ebc14321f3dfeff"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/neo-edge-rewards-mcc-exclusions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-b0fcc91c3e.txt",
   "last_modified": "Fri, 21 Aug 2026 11:08:45 GMT",
@@ -573,7 +573,7 @@
   "sha256": "74a75fc078560ac87f55b55b1d41c87b5d6de5c59137c2f253d7d31bb3d01f51"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-atlas-credit-card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-74f3e286cd.txt",
   "last_modified": "Mon, 06 Apr 2026 08:55:17 GMT",
@@ -581,7 +581,7 @@
   "sha256": "c8255b4bf2b5c2100175b07714478780248967897331996cd4fa7a56c051d0af"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-myzone-credit-card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-17e9613292.txt",
   "last_modified": "Mon, 14 Dec 2026 13:44:53 GMT",
@@ -589,7 +589,7 @@
   "sha256": "1e3b1eede5acef4561e766448c6083efc1b7b26292d9c1b9c7ae8604ffb5a0c2"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-neo-credit-card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-9be8b42212.txt",
   "last_modified": "Mon, 14 Dec 2026 13:47:33 GMT",
@@ -597,7 +597,7 @@
   "sha256": "b3e357b4e5286f47f03a3bfcac036038baa81e599c54180e1f460a710ccdcf44"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-of-features-of-axis-bank-atlas-credit-card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-7b9ea69c37.txt",
   "last_modified": "Wed, 16 Dec 2026 13:39:36 GMT",
@@ -605,14 +605,14 @@
   "sha256": "97616f550098d6c20059d9fffbc4beaf98797f7e94e1282f3db99825d63cbf1b"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/flipkart-axis-bank-credit-card-preferred-merchants.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-3104230c1f.txt",
   "last_modified": "Mon, 13 Jul 2026 12:25:09 GMT",
   "sha256": "f89c7202242642f7a79c8dbc07088db86025eadad73f9c4881341c92f78d9c8f"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-6b674570cd.txt",
   "last_modified": "Mon, 21 Dec 2026 13:07:27 GMT",
@@ -620,28 +620,28 @@
   "sha256": "e73e9acc4cac897d2c44b845630be9e1a6a82b50ba94f94e6a207287d9c4e38b"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-blinkit-offer-on-axis-bank-cards-mar-27.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-2bfd1a133a.txt",
   "last_modified": "Wed, 30 Sep 2026 14:59:46 GMT",
   "sha256": "1c396297cd9229e8c93bd1097cff25955e4bf315de9dfdd2caa29736d424e4bc"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-cleartrip-offer-on-axis-bank-cards.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-87f8585b88.txt",
   "last_modified": "Thu, 05 Nov 2026 12:52:03 GMT",
   "sha256": "bee1bef527fc5e1f5c764dc471415936fa3ce17359a41410570cf47ff3f63803"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-makemytrip-wednesday-delights-offer-on-axis-bank-cards.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-e1f71ceb4a.txt",
   "last_modified": "Tue, 06 Oct 2026 09:21:42 GMT",
   "sha256": "24568f67f574a2db8cc384094e6d4895cb8fbffa4952c802e31aaed30941f2a9"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-1c6bd655d5.txt",
   "last_modified": "Tue, 01 Dec 2026 10:32:10 GMT",
@@ -649,7 +649,7 @@
   "sha256": "dff66b8359d5a03f66d29c3b09a4cd987b689f85a10c6480d534d0ede2227c2c"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-5bd306c475.txt",
   "last_modified": "Tue, 01 Dec 2026 10:33:18 GMT",
@@ -657,35 +657,35 @@
   "sha256": "37eac79f34ba8ccf19d9fafd7cc065010e1c26d9ae1c76b1f5911732f88b31be"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-swiggy-offer-on-axis-bank-cards-mar-27.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-d727c07df4.txt",
   "last_modified": "Wed, 30 Sep 2026 14:59:53 GMT",
   "sha256": "d9d860195a0ac30ac5c0b6737e4b380893009c7cf5238fb840131d4abcd14e8e"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-tata-cliq-campaign-on-axis-bank-credit-card-on-emi.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-8d7c2ce471.txt",
   "last_modified": "Thu, 26 Nov 2026 14:11:50 GMT",
   "sha256": "4a84e9fb31067d5afe4a6fcb3a30ad78e1724b52b2d75184be0fceccfb88e2d9"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-yatra-gold-offer-on-axis-bank-cards.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-059eca17b4.txt",
   "last_modified": "Wed, 21 Oct 2026 10:12:54 GMT",
   "sha256": "940c3cd25e4d50b5ca43065566d776b54399836b41dcde6bb8950143a99293a9"
  },
  "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-zomato-offer-on-axis-bank-cards-mar-27.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.axis.bank.in-50b8ccb27c.txt",
   "last_modified": "Wed, 30 Sep 2026 14:59:50 GMT",
   "sha256": "62fe2e14192f1fd294e21690bc33ec530db81e26d6b3f59b6603c676230d8859"
  },
  "https://www.getonecard.app/legal/fed_mitc/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "W/\"2866a46cb68b045d6288b6482f8e18a4\"",
   "file": "text/www.getonecard.app-039b7bf5f0.txt",
   "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
@@ -693,7 +693,7 @@
   "sha256": "186a48bc65c35c530c1a71d3e86fecc80430e07428d3cb436e70d297dcec2e84"
  },
  "https://www.getonecard.app/legal/fed_tncs/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "W/\"f93582f13afd5171b04ce039ec4e0689\"",
   "file": "text/www.getonecard.app-23b632c510.txt",
   "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
@@ -701,7 +701,7 @@
   "sha256": "f6b09e43e1d1a31630d90db76a06e2c5757b9e6783dbdb552b1d343057a4b19d"
  },
  "https://www.getonecard.app/legal/kfs_fed/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "W/\"3bf2a96f30d5a461fb7949493efa2fca\"",
   "file": "text/www.getonecard.app-97e8915be7.txt",
   "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
@@ -709,7 +709,7 @@
   "sha256": "bb701c218d5c78df81e41d018056bf88df1411faf44ed565d21a9a4992192fa9"
  },
  "https://www.getonecard.app/metal-credit-card/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "W/\"4e001dc2f22a83c93ae4e6621aa186d2\"",
   "file": "text/www.getonecard.app-a36efc3121.txt",
   "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
@@ -717,7 +717,7 @@
   "sha256": "6575bf0358e879ed2793a96f9ed000e6fff1da7638941cab8a4c87b0b42e27d6"
  },
  "https://www.getonecard.app/metal-credit-card/fees-and-charges/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "W/\"a628ce3c81f5c1e2cdede76345ba7ce9\"",
   "file": "text/www.getonecard.app-8ae77084a4.txt",
   "last_modified": "Thu, 19 Nov 2026 14:09:10 GMT",
@@ -725,7 +725,7 @@
   "sha256": "01b112b0c8982f155173defe4532f0b6d2af561582a83da040aff5eee6fb4f3d"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/common/Credit-Cards/Regalia-Gold-Product-feature-change.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"21fb4-gzip\"",
   "file": "text/www.hdfc.bank.in-830767f713.txt",
   "last_modified": "Wed, 08 Apr 2026 07:24:35 GMT",
@@ -733,7 +733,7 @@
   "sha256": "75be1de066044e3c51116cbe9816cc10ed0cd36392b572a73bb5585cc0fa4591"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/diners-club-black-metal-edition-credit-card/diners-club-metal-tandc.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"3a91a-gzip\"",
   "file": "text/www.hdfc.bank.in-3424795d19.txt",
   "last_modified": "Mon, 01 Jun 2026 09:10:02 GMT",
@@ -741,7 +741,7 @@
   "sha256": "ec24c499abf12f7a24594d780070ddc24988798f886aefeacbb8211648eea2a8"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"51696-gzip\"",
   "file": "text/www.hdfc.bank.in-b09afe7028.txt",
   "last_modified": "Fri, 15 May 2026 09:15:30 GMT",
@@ -749,7 +749,7 @@
   "sha256": "143bc6636c77207b2c8eb7e1c2268463d436f088b5e7f932bf5297b7ca2b700a"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"2eef9-gzip\"",
   "file": "text/www.hdfc.bank.in-de2b438e32.txt",
   "last_modified": "Tue, 07 Jul 2026 06:13:56 GMT",
@@ -757,7 +757,7 @@
   "sha256": "06f86de3cc7ab4fff25b19a78eb3581efe4864d2af2b32fc3aa06055bb59585e"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/faq-millennia.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"46cfa-gzip\"",
   "file": "text/www.hdfc.bank.in-87be420ea8.txt",
   "last_modified": "Tue, 17 Feb 2026 06:26:55 GMT",
@@ -765,7 +765,7 @@
   "sha256": "54768bba86df016877cfe423ccb7f2ea53381b4e253a3a0d1642fd94313e365f"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"56605-gzip\"",
   "file": "text/www.hdfc.bank.in-0e2e65e35e.txt",
   "last_modified": "Mon, 20 Jul 2026 11:08:00 GMT",
@@ -773,7 +773,7 @@
   "sha256": "890128bc5bed2d54007c679bfec3a93725fa18cc925698232d5a86cf419db313"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"4136a-gzip\"",
   "file": "text/www.hdfc.bank.in-91c062db5d.txt",
   "last_modified": "Fri, 15 May 2026 09:06:26 GMT",
@@ -781,7 +781,7 @@
   "sha256": "551d6761068fc497a03b803c8620e02487330b1ec2386b9550ac5c16b667642d"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/combined-mitc-02-sept-2026-swiggy.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"fb607-gzip\"",
   "file": "text/www.hdfc.bank.in-05f92c8d90.txt",
   "last_modified": "Thu, 03 Sep 2026 08:48:35 GMT",
@@ -789,7 +789,7 @@
   "sha256": "dd740a40b7af9eb011dc853fb938dd5fd5e016e45532067e4e8624e9841ef489"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"105d40-gzip\"",
   "file": "text/www.hdfc.bank.in-1ad783384c.txt",
   "last_modified": "Mon, 21 Dec 2026 05:53:35 GMT",
@@ -797,7 +797,7 @@
   "sha256": "4efd6135d6d51b915fb642778039fd09d72e6b18e678203eb3b2004112eb3c06"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/pdfs/regalia-gold-credit-card-reward-points-t-and-cs.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"37a6a-gzip\"",
   "file": "text/www.hdfc.bank.in-4d4ee70e41.txt",
   "last_modified": "Fri, 07 Aug 2026 05:01:46 GMT",
@@ -805,7 +805,7 @@
   "sha256": "c8a095e92493014986c4761e957195f8f07ed1da4d652cc1e9fd03ff394c4442"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/reward-points-redemption-through-smartbuy.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"92d40-gzip\"",
   "file": "text/www.hdfc.bank.in-be8654fd0c.txt",
   "last_modified": "Tue, 21 Jul 2026 13:26:13 GMT",
@@ -813,7 +813,7 @@
   "sha256": "f6776a90130c3e1b3ccdaeab09fc55c71d53f966511705e2743909719e95b1a1"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/terms-and-conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"67aef-gzip\"",
   "file": "text/www.hdfc.bank.in-3b6757b003.txt",
   "last_modified": "Wed, 15 Jul 2026 05:41:17 GMT",
@@ -821,7 +821,7 @@
   "sha256": "0caad889e5b6a30b3e713782620f427d492961fabc08ae4a08d24f452ba29e82"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/terms-and-conditions-swiggy-hdfc-bank-credit-card-18092026.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"83cd6-gzip\"",
   "file": "text/www.hdfc.bank.in-49e5c3eb0d.txt",
   "last_modified": "Wed, 23 Sep 2026 09:54:23 GMT",
@@ -829,7 +829,7 @@
   "sha256": "5d299ccb6a458bf6461fd44f9d23c2575d39e81e03c5660b5824f3c631921909"
  },
  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_tnc.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"66117-gzip\"",
   "file": "text/www.hdfc.bank.in-fac09e6c56.txt",
   "last_modified": "Thu, 22 Oct 2026 11:22:13 GMT",
@@ -837,15 +837,15 @@
   "sha256": "a9f3bedd76d744b270355bb66a177bd8e638171f312857bc72a49e9f5fa709fc"
  },
  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card": {
-  "checked_at": "2026-12-22",
-  "etag": "\"1b6c25-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"1b6cc7-gzip\"",
   "file": "text/www.hdfc.bank.in-1a1589ec5e.txt",
-  "last_modified": "Mon, 07 Dec 2026 11:34:17 GMT",
-  "length": 52996,
-  "sha256": "f09ff65ec55b0db44764c5fea9a76943b7d8a7c0062164dac56ce95006831460"
+  "last_modified": "Thu, 10 Dec 2026 00:46:54 GMT",
+  "length": 53035,
+  "sha256": "ed4248db1f722056588c4d13b745feea9cbdefbc25ae211b23cb42c8416feb4e"
  },
  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card/fees-and-charges": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"18d06f-gzip\"",
   "file": "text/www.hdfc.bank.in-47843ad489.txt",
   "last_modified": "Fri, 18 Dec 2026 00:11:29 GMT",
@@ -853,7 +853,7 @@
   "sha256": "bc11c36629078c5ffe39fe284d1af8003c922583c1699a180a30c70b5fa40ca4"
  },
  "https://www.hdfc.bank.in/credit-cards/freedom-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"1af6a9-gzip\"",
   "file": "text/www.hdfc.bank.in-3f1c09bcf0.txt",
   "last_modified": "Mon, 07 Dec 2026 13:22:36 GMT",
@@ -861,15 +861,15 @@
   "sha256": "28f04e3b921aac5ac34d9cf6b24fbc85cbfeb759c9844884610732b09650fabe"
  },
  "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card": {
-  "checked_at": "2026-12-22",
-  "etag": "\"1b746d-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"1b9f60-gzip\"",
   "file": "text/www.hdfc.bank.in-fb2b98a5df.txt",
-  "last_modified": "Mon, 07 Dec 2026 11:14:01 GMT",
-  "length": 62252,
-  "sha256": "c4a82f095430541c0899356277c3408b8232c192dc7be98cfff753d841088749"
+  "last_modified": "Tue, 22 Dec 2026 22:50:29 GMT",
+  "length": 62402,
+  "sha256": "9f1ba807dc16be57c0514fad266d1d0f76f3eb06ab50c0fdef545f04f3c0f9fe"
  },
  "https://www.hdfc.bank.in/credit-cards/infinia-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"1b0b7b-gzip\"",
   "file": "text/www.hdfc.bank.in-0991fe2feb.txt",
   "last_modified": "Thu, 17 Dec 2026 03:25:00 GMT",
@@ -877,15 +877,15 @@
   "sha256": "f1422462bf141b2fb936f657a299ea41df5f30810500dca64f1eadbc15ff362f"
  },
  "https://www.hdfc.bank.in/credit-cards/millennia-credit-card": {
-  "checked_at": "2026-12-22",
-  "etag": "\"1b7ccb-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"1b7cca-gzip\"",
   "file": "text/www.hdfc.bank.in-4f906bd776.txt",
-  "last_modified": "Thu, 10 Dec 2026 18:39:46 GMT",
+  "last_modified": "Thu, 10 Dec 2026 17:05:40 GMT",
   "length": 53188,
   "sha256": "29f11e837f3ba493dfce90d88ae30a3c613f76c88caf11c4bfcfb09032067678"
  },
  "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"1adeb9-gzip\"",
   "file": "text/www.hdfc.bank.in-d67e518101.txt",
   "last_modified": "Mon, 07 Dec 2026 12:07:48 GMT",
@@ -893,15 +893,15 @@
   "sha256": "1192f71b970b20ce1a5cc036a1c30d846e1f1a20f24f7f9b1f2bd194fc3f45dd"
  },
  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card": {
-  "checked_at": "2026-12-22",
-  "etag": "\"1bb461-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"1bb462-gzip\"",
   "file": "text/www.hdfc.bank.in-26bebfa48d.txt",
-  "last_modified": "Mon, 07 Dec 2026 11:29:04 GMT",
+  "last_modified": "Mon, 07 Dec 2026 11:30:20 GMT",
   "length": 57579,
   "sha256": "97a148ab4ec9d539570e7cc71c3f2515302362150fab41ea693a80abe32a1103"
  },
  "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"1ae0f0-gzip\"",
   "file": "text/www.hdfc.bank.in-8ddbd365c2.txt",
   "last_modified": "Mon, 07 Dec 2026 11:18:26 GMT",
@@ -909,15 +909,15 @@
   "sha256": "0e027c68701e82cb14ce8b9df13432983692e34147e5f5026157d6613251a174"
  },
  "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card": {
-  "checked_at": "2026-12-22",
-  "etag": "\"1b51a2-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"1b7cf8-gzip\"",
   "file": "text/www.hdfc.bank.in-4e95980700.txt",
-  "last_modified": "Mon, 07 Dec 2026 11:38:36 GMT",
-  "length": 61700,
-  "sha256": "e018ca31ad77de7c56c2e4ac3bb51b515e15ed5df090270d7e8de2714bd3811a"
+  "last_modified": "Fri, 18 Dec 2026 23:48:22 GMT",
+  "length": 61850,
+  "sha256": "8ec2e448592a9e784fe75a736a1ebacbfb3a0ae851359a2d1e5ffe99a85ed6ef"
  },
  "https://www.hdfc.bank.in/important-messages": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "W/\"1e5022-gzip\"",
   "file": "text/www.hdfc.bank.in-f8d2585868.txt",
   "last_modified": "Tue, 22 Dec 2026 10:51:25 GMT",
@@ -925,23 +925,23 @@
   "sha256": "9448cc44ed761b5cbf38dcfd20483a896d68347232904af2df8aeb2833817bbb"
  },
  "https://www.hsbc.bank.in/accounts/products/debit-card/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-ab9599495c.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:26:50 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:11:12 GMT",
   "length": 30112,
   "sha256": "87936634f89b28026298726738396471aa7681edebc28fa551340f208aa8f75e"
  },
  "https://www.hsbc.bank.in/accounts/terms/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-5f78109c43.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:36:43 GMT",
+  "last_modified": "Wed, 23 Dec 2026 05:12:30 GMT",
   "length": 131699,
   "sha256": "298d37ba799b6757f07c30925ce70b2ce093c0c96d0703566b7bb8391117cd6f"
  },
  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/accounts/debit-card/guide.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-489b8815e7.txt",
   "last_modified": "Thu, 05 Sep 2024 07:00:18 GMT",
@@ -949,7 +949,7 @@
   "sha256": "7c87c5d55205e09e0f87c57f75393a68707cc9d6aa5a090cab7c15f70cf78bce"
  },
  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-9f30c38c4b.txt",
   "last_modified": "Fri, 11 Dec 2026 13:35:01 GMT",
@@ -957,7 +957,7 @@
   "sha256": "c7970e0adde533e284c43e8e895b0b153f629fb8bd4a4b7a7f0a87301abe3ba1"
  },
  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-881379f978.txt",
   "last_modified": "Wed, 29 Jul 2026 15:46:45 GMT",
@@ -965,7 +965,7 @@
   "sha256": "5dd1e4d7fdd7f73217ddf24904042103d795958bfd2ce00f7ceb0cb534f78b92"
  },
  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum-ser-guide.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-c683f3b04d.txt",
   "last_modified": "Fri, 12 Dec 2025 06:54:00 GMT",
@@ -973,7 +973,7 @@
   "sha256": "5944ae58d1b464178aea42041136a6dcbf01dc0266b072615393686a918b3f39"
  },
  "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-614b3deb05.txt",
   "last_modified": "Fri, 11 Dec 2026 13:44:24 GMT",
@@ -981,23 +981,23 @@
   "sha256": "aafe32225779db68a6e6ff43d77faf4f13cae9afb11d4bb6da2af9db5eca5192"
  },
  "https://www.hsbc.bank.in/credit-cards/products/live-plus/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-eb13172839.txt",
-  "last_modified": "Tue, 22 Dec 2026 05:56:04 GMT",
+  "last_modified": "Wed, 23 Dec 2026 05:09:26 GMT",
   "length": 26355,
   "sha256": "8310c3aea8d49f1dd73ad943067075be909623c2fa2e9943e276bcdfa3fdd063"
  },
  "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.hsbc.bank.in-8e3d21bcf8.txt",
-  "last_modified": "Tue, 22 Dec 2026 05:56:09 GMT",
+  "last_modified": "Wed, 23 Dec 2026 05:09:17 GMT",
   "length": 23193,
   "sha256": "d7456d7e32f984a27ae08b40e0102e6ab9a1cff2b0975217a46b8aee8e4bb7e9"
  },
  "https://www.icici.bank.in/about-us/notice-board": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.icici.bank.in-2cf4a09e95.txt",
   "last_modified": null,
@@ -1005,7 +1005,7 @@
   "sha256": "eb0b79293301e2792567e77daff2d7e2cadf3db357777fea1ab8885dc274170a"
  },
  "https://www.icici.bank.in/campaigns/bonanza/assets/images/Terms_and_Conditions.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"1a3f3a-662e6f42f3ac0\"",
   "file": "text/www.icici.bank.in-14a01d5cd8.txt",
   "last_modified": "Fri, 18 Dec 2026 11:38:59 GMT",
@@ -1013,7 +1013,7 @@
   "sha256": "df8517dabc147e22470e22be274526d32327f6e67a418634d66b677bae812d8e"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/debit-card-approved-t-and-c.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"4e86a-6537e7fb7ca80\"",
   "file": "text/www.icici.bank.in-40918aa3d2.txt",
   "last_modified": "Fri, 05 Jun 2026 09:43:54 GMT",
@@ -1021,7 +1021,7 @@
   "sha256": "70c6465012d7de68a63c977620ea5f26da5318bb084be784dcc5f4302adf19ed"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/notice-board-fees-benefits.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"c5e35-65f96172fb6c0\"",
   "file": "text/www.icici.bank.in-89f7b30671.txt",
   "last_modified": "Fri, 06 Nov 2026 06:54:59 GMT",
@@ -1029,7 +1029,7 @@
   "sha256": "6abce73767723fd3162b90ea9dd15bd1389d7f8184bb46491bf5ed514498b1a9"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/website-notice.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"4aca1-661df13706c00\"",
   "file": "text/www.icici.bank.in-05deb4f2c8.txt",
   "last_modified": "Sat, 05 Dec 2026 08:49:52 GMT",
@@ -1037,7 +1037,7 @@
   "sha256": "1758050d918bd733742c20ebfde656325667de73391575607fbf6752fae8e01e"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"175c31-660234b143000\"",
   "file": "text/www.icici.bank.in-7add5371bc.txt",
   "last_modified": "Fri, 13 Nov 2026 07:22:40 GMT",
@@ -1045,53 +1045,53 @@
   "sha256": "cee7e5e3a7ad926924dba854b3f934fa38eda29d67532c80eeea118407c53ca7"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc-cc-gk-t.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"490ae-656a3e16dee80\"",
   "file": "text/www.icici.bank.in-bc8c5c53a4.txt",
   "last_modified": "Wed, 15 Jul 2026 10:35:22 GMT",
   "sha256": "51527345f3d9b7b091074ead4cbb2a5d50f266f63752b2237c5325a1244b89f6"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf": {
-  "checked_at": "2026-12-22",
-  "etag": "\"b7c8d-662bb47300640\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"106848-663372e18eb00\"",
   "file": "text/www.icici.bank.in-3b6400fbb2.txt",
-  "last_modified": "Wed, 16 Dec 2026 07:32:33 GMT",
-  "length": 167463,
-  "sha256": "c9d09fdb029aa08213143f7ef73524d6216140ff6fb21c55d579b799e98e9cad"
+  "last_modified": "Tue, 22 Dec 2026 11:21:48 GMT",
+  "length": 166454,
+  "sha256": "5405c0ef25fe0d2a90248bdaff5106796ec38d5dc0df34201e99dc6e2cdd1855"
  },
  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/tc-for-amazon-pay-credit-card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"852a6-65ddda86aefc0\"",
   "file": "text/www.icici.bank.in-031d9aa9b0.txt",
   "last_modified": "Thu, 15 Oct 2026 09:27:35 GMT",
   "sha256": "fc6f355db05007fd8509e49427998346da796330f551780bfb0a07d426805d85"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.icici.bank.in-ccc2b049eb.txt",
   "last_modified": null,
   "length": 23126,
-  "sha256": "5c4229e2ed47c82220edbec6806baadca63516fce151fb9d7b9ad87fdfa0ae0c"
+  "sha256": "d9cd65f82d2e8c2fd1eeabdecd68550aa4b4bf67b1156d81c93f1b34488a05fa"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.icici.bank.in-3807baa58f.txt",
   "last_modified": null,
   "length": 23781,
-  "sha256": "7a4663350aac77a4d57327a2f42b2f93ecd7b686fef2ee3ee2f5b938428708d9"
+  "sha256": "38a83da6b3fc0b22891e33b78cdd9c1bbdb1fbbb1a2caf249183e788e9c39ecc"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.icici.bank.in-bab3e1cbad.txt",
   "last_modified": null,
   "length": 32571,
-  "sha256": "7d81d93f832b44da3e96e5919e7fb300afd9a7b7b9c5e3c97d3cc39dc0d30c3f"
+  "sha256": "1d31227a128e39ba802058f009e689efff1f9ef06955fab91fb478353df12c77"
  },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-reward-points": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.icici.bank.in-53fac949cb.txt",
   "last_modified": null,
@@ -1099,7 +1099,7 @@
   "sha256": "031a8eb0899ecdc447c783e195ab67323503ee030c82933c7bbc8f6a032e0af7"
  },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.icici.bank.in-6abe52049a.txt",
   "last_modified": null,
@@ -1107,7 +1107,7 @@
   "sha256": "b510a5072ec4c2090330bfa1251ab219a2246a3eba82bb4e31ba30df0cb0eab5"
  },
  "https://www.idbi.bank.in/credit-card-faq.aspx": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idbi.bank.in-fdba5f1d0c.txt",
   "last_modified": null,
@@ -1115,7 +1115,7 @@
   "sha256": "3fd2deb018278e2607e1b89f08ff075ea2b113360183a45d83769e2a5e64fdce"
  },
  "https://www.idbi.bank.in/pdf/MITC-CC.PDF": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"c53b5443df62dd1:0\"",
   "file": "text/www.idbi.bank.in-7dd3389d85.txt",
   "last_modified": "Fri, 23 Oct 2026 11:11:33 GMT",
@@ -1123,7 +1123,7 @@
   "sha256": "3200c3d3842e20590af00be7045d7c438369540de77b5979f5fdba6007bc5952"
  },
  "https://www.idbi.bank.in/winnings-credit-card.aspx": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idbi.bank.in-29027837d7.txt",
   "last_modified": null,
@@ -1131,21 +1131,21 @@
   "sha256": "3ba4749a4e6605ce717bfc74dbcce910b4b177e3cf47a822c06d9978979c1075"
  },
  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card-Communication-May-26.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idfcfirst.bank.in-4c15957a73.txt",
   "last_modified": "Thu, 07 May 2026 11:01:04 GMT",
   "sha256": "68b98fc0e7a8743cdd31b9d5d66e8c1293d471f4a2eb0e74056d0e863e294ace"
  },
  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idfcfirst.bank.in-0524e79c7e.txt",
   "last_modified": "Tue, 16 Dec 2025 10:49:31 GMT",
   "sha256": "2956ed5df6fae3fe16e39609efba5300295ddf6d5d4875ca6631f10196ba5bff"
  },
  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Select-Credit-Card-Communication-May-26.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idfcfirst.bank.in-5826b27222.txt",
   "last_modified": "Mon, 11 May 2026 06:55:12 GMT",
@@ -1153,7 +1153,7 @@
   "sha256": "e4b71043d1fd6346179d2eefb064efebd51cb895a331fe25210c8942f6f53a3a"
  },
  "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idfcfirst.bank.in-dd70d11785.txt",
   "last_modified": "Tue, 15 Dec 2026 15:20:36 GMT",
@@ -1161,31 +1161,31 @@
   "sha256": "cba7ca231d5f44dd41dba98aedd92fde30bad12d38132b275b381c62515ecbe3"
  },
  "https://www.idfcfirst.bank.in/credit-card/classic": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idfcfirst.bank.in-d40bbac77c.txt",
-  "last_modified": "Mon, 21 Dec 2026 13:17:45 GMT",
+  "last_modified": "Tue, 22 Dec 2026 13:13:04 GMT",
   "length": 53223,
   "sha256": "73d5d8bdd0b52b63a2def603c20b295cb84fd99bccec919d8bbae105ba1826a8"
  },
  "https://www.idfcfirst.bank.in/credit-card/millennia": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idfcfirst.bank.in-a1e7831389.txt",
-  "last_modified": "Sat, 19 Dec 2026 07:25:39 GMT",
+  "last_modified": "Tue, 22 Dec 2026 13:15:02 GMT",
   "length": 53993,
   "sha256": "ca25ec0f13a061c8a0de96d86d7201af8bcb68e90f3685fd6397c2f82c573514"
  },
  "https://www.idfcfirst.bank.in/credit-card/select": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.idfcfirst.bank.in-50cc6ad3e1.txt",
-  "last_modified": "Mon, 21 Dec 2026 13:17:22 GMT",
+  "last_modified": "Tue, 22 Dec 2026 13:14:25 GMT",
   "length": 57180,
   "sha256": "406f202b23786227c7e5d0dab28bfa264ce6ff90bf27f34971bd08ed0c24299a"
  },
  "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"4efb4-65dc7695028c0\"",
   "file": "text/www.indusind.bank.in-197cfd1fe1.txt",
   "last_modified": "Wed, 14 Oct 2026 06:55:07 GMT",
@@ -1193,7 +1193,7 @@
   "sha256": "2458bed120e5a02fc07b8a2ae8db94a23366b57736a2c2d26ba7374fb2822cc2"
  },
  "https://www.indusind.bank.in/content/dam/indusind-corporate/schedule-of-charges/debit-cards/Schedule-of-Benefits-Charges-Paid-DC.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"43c03-657cd8e164400\"",
   "file": "text/www.indusind.bank.in-415649221b.txt",
   "last_modified": "Thu, 30 Jul 2026 05:43:44 GMT",
@@ -1201,7 +1201,7 @@
   "sha256": "52e46e601eb8fefa53cdf3f2b08ce2f669bc4bfab440389d9add368d823e1427"
  },
  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"c4b97-662ed859c5b27-gzip\"",
   "file": "text/www.indusind.bank.in-4359c2b573.txt",
   "last_modified": "Fri, 18 Dec 2026 19:29:08 GMT",
@@ -1209,119 +1209,119 @@
   "sha256": "118329b9cc4cb7a6efc446320fb5b03c6500ba0bedf9c548eb51311dfe179030"
  },
  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-rupay-credit-card.html": {
-  "checked_at": "2026-12-22",
-  "etag": "\"b6ce9-662ed692930fd-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"b6ce9-662ed6f2cd34f-gzip\"",
   "file": "text/www.indusind.bank.in-9403a65df1.txt",
-  "last_modified": "Fri, 18 Dec 2026 19:21:11 GMT",
+  "last_modified": "Fri, 18 Dec 2026 19:22:52 GMT",
   "length": 40339,
   "sha256": "82a04e13dc350be4abeaccfbfa982907827d9d270947232eb7cdd82577a57c7b"
  },
  "https://www.indusind.bank.in/in/en/personal/cards/debit-card/visa-platinum-debit-card.html": {
-  "checked_at": "2026-12-22",
-  "etag": "\"a9390-662ed8759764e-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"a9390-662efe3cacc18-gzip\"",
   "file": "text/www.indusind.bank.in-b12f1e1ebb.txt",
-  "last_modified": "Fri, 18 Dec 2026 19:29:37 GMT",
+  "last_modified": "Fri, 18 Dec 2026 22:18:38 GMT",
   "length": 26917,
   "sha256": "f3a3121e28d7c3703927b418b112d6cc8138b744e3b44c03d63046d1450913a0"
  },
  "https://www.indusind.bank.in/in/en/personal/cash-credit-legend.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9c26f-663336a039a25-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"9c26f-66346f966c3d3-gzip\"",
   "file": "text/www.indusind.bank.in-c1cf48f059.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:13 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:23 GMT",
   "length": 24480,
   "sha256": "dbc1ca604837aef40851541a138e8cd24be16d256e70de643b1b69dfb37ff420"
  },
  "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html": {
-  "checked_at": "2026-12-22",
-  "etag": "\"90e07-662edbed54be2-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"90e07-662ed8ff0a636-gzip\"",
   "file": "text/www.indusind.bank.in-7568ea78ee.txt",
-  "last_modified": "Fri, 18 Dec 2026 19:45:08 GMT",
+  "last_modified": "Fri, 18 Dec 2026 19:32:01 GMT",
   "length": 40950,
   "sha256": "30e290710d355fa86616a93b06f31602450f412f1c43fa753dc56280d245f859"
  },
  "https://www.indusind.bank.in/in/en/personal/insurance-on-card.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"a0084-663336a957a34-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"a0084-66346f9f5ea41-gzip\"",
   "file": "text/www.indusind.bank.in-fe9ecab201.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:22 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:32 GMT",
   "length": 34059,
   "sha256": "e35b6dc076d04659033192a8ace1335803a70be64bbf21e8680db2d282c6acba"
  },
  "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9d417-663336adcbd31-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"9d417-66346f5be7708-gzip\"",
   "file": "text/www.indusind.bank.in-60a1a9ae58.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:27 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:11:22 GMT",
   "length": 27636,
   "sha256": "6ede7a2d30eb548bcae2637d1408fa1eb818b41e24898256bafc6b438e708a3e"
  },
  "https://www.indusind.bank.in/in/en/personal/tnc-petrol-surcharge-waiver.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9c5b5-663336b174cda-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"9c5b5-66346fa921aee-gzip\"",
   "file": "text/www.indusind.bank.in-5c66d4678f.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:31 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:43 GMT",
   "length": 24950,
   "sha256": "d72bd02825aa44d647c454093dd121cd8b4f20d37ada08bb3954f9d9d51e08e9"
  },
  "https://www.indusind.bank.in/in/en/personal/tnc-platinum-rupay-fuel-surcharge-waiver.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9c579-663336b717ee3-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"9c579-66346fae9787d-gzip\"",
   "file": "text/www.indusind.bank.in-9a8b7ed195.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:37 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:48 GMT",
   "length": 24940,
   "sha256": "0e76e3d3ac81fe35e223d32f44f0449b16dd82fe2c7de24297ef450f9414dc49"
  },
  "https://www.indusind.bank.in/in/en/personal/tnc-rupay-cc-cash-credit.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9c2ed-663336bb50c84-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"9c2ed-66346fb31cc38-gzip\"",
   "file": "text/www.indusind.bank.in-f044cf609c.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:41 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:53 GMT",
   "length": 24455,
   "sha256": "86e6d06e549892ede56842c86dd82155849236398b1f160f51a3625d0891794d"
  },
  "https://www.indusind.bank.in/in/en/personal/tnc-signature-legend-bonus-rewards-on-spends.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9c56a-663336bf3da41-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"9c56a-66346fb7c1da1-gzip\"",
   "file": "text/www.indusind.bank.in-d28da78757.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:45 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:58 GMT",
   "length": 25157,
   "sha256": "3c7521deea18afe633e0db71f88c8fff28139030c0535fe1bd91edb3967162a7"
  },
  "https://www.indusind.bank.in/in/en/personal/tnc-signatureLegend-BMS.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9da62-663336c3c0b50-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"9da62-66346fbb0b2ab-gzip\"",
   "file": "text/www.indusind.bank.in-2cd72952ae.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:50 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:13:01 GMT",
   "length": 29925,
   "sha256": "5ac2712c2b04442cd70199014940bd16d3168c648cf379e9681380572c849c6f"
  },
  "https://www.indusind.bank.in/in/en/personal/tnc-travelinsurance.html": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"9ca4b-663336c69be99-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "W/\"9ca4b-66346fbf95877-gzip\"",
   "file": "text/www.indusind.bank.in-8f84ae0d82.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:53 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:13:06 GMT",
   "length": 26475,
   "sha256": "9ea4a4fcc673ac704b30e2b270aeb40612b4c12a764cee5b09b975d6cd892db4"
  },
  "https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/DreamDifferent.pdf": {
-  "checked_at": "2026-12-22",
-  "etag": "\"1e921-65a811f6fc7dc\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"1e921-65a7f52285014\"",
   "file": "text/www.kotak.bank.in-c1f5ff831b.txt",
-  "last_modified": "Wed, 02 Sep 2026 14:48:04 GMT",
+  "last_modified": "Wed, 02 Sep 2026 12:39:05 GMT",
   "length": 19511,
   "sha256": "5cfe0a4162c1d08faf0007ed124a5ce3b84f20d28ecdaaefc9d430978d42031e"
  },
  "https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-league-platinum.pdf": {
-  "checked_at": "2026-12-22",
-  "etag": "\"1e028-657d3d8897ba5\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"1e028-657d49a2a9dd8\"",
   "file": "text/www.kotak.bank.in-715bcde453.txt",
-  "last_modified": "Thu, 30 Jul 2026 13:14:02 GMT",
+  "last_modified": "Thu, 30 Jul 2026 14:08:11 GMT",
   "length": 19477,
   "sha256": "127a19a22668bd7263640d1fed1a8105ef7c21ff9a5e906917146909c23ff8fb"
  },
  "https://www.kotak.bank.in/content/dam/Kotak/gsfcfiles/credit-cards/list-of-mccs-with-respect-to-revised-fees-and-rewards_june_01_2025.pdf": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": "\"48408-65b9946d4f349\"",
   "file": "text/www.kotak.bank.in-b9ffa526f6.txt",
   "last_modified": "Wed, 16 Sep 2026 13:02:16 GMT",
@@ -1329,39 +1329,39 @@
   "sha256": "03e85ca700074dfb0e6c9ef846b4320bed8289a26d072fc89e413fbcfd3c1398"
  },
  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.kotak.bank.in-c79830c094.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:26:54 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:48 GMT",
   "length": 23637,
   "sha256": "0e674b06cc7cf48beb3e22e5bc83db5921ff14af01fd6753ad867dad191eef54"
  },
  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card/league-platinum-card-faqs.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.kotak.bank.in-f5cb2cf658.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:40 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:51 GMT",
   "length": 18123,
   "sha256": "c50b76be65d0c74844484af0beb7079201f2d4edd10ec8f5f16628854c5b34fb"
  },
  "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/best-credit-cards-india-2025.html": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.kotak.bank.in-43f87bc013.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:45 GMT",
+  "last_modified": "Wed, 23 Dec 2026 06:12:56 GMT",
   "length": 25544,
   "sha256": "b99f67e9faf1e2e36cb8657fecda6aab1bcc2e5e3aaa018d3413aec784fdbd05"
  },
  "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.kotak811.bank.in-872484d40f.txt",
   "last_modified": null,
-  "length": 18844,
-  "sha256": "43a71bcd3ea2593c4971e3195d5624ab5ed209fc33f0bd4f80a67d927df117bf"
+  "length": 18830,
+  "sha256": "703ba3137dcaef8b53066e9e52092e280933c7b922cbe9514fe4c69b6ad2e06f"
  },
  "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd/terms-and-conditions": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.kotak811.bank.in-d3c33de130.txt",
   "last_modified": null,
@@ -1369,7 +1369,7 @@
   "sha256": "f2c9e56ceda3fffbb67f433c6186963afb5ddafe1cd43c3222714d5afe386cdf"
  },
  "https://www.kotak811.bank.in/debit-cards/811-debit-card": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.kotak811.bank.in-4e8e21d290.txt",
   "last_modified": null,
@@ -1377,12 +1377,12 @@
   "sha256": "622d1ca043981e02c1daa101011b64855fca5db09fc5ad44bf82d59952c14af2"
  },
  "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543": {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "etag": null,
   "file": "text/www.rbi.org.in-423c40f14f.txt",
   "last_modified": null,
   "length": 32206,
-  "sha256": "b517c5b0447a903b37bb7806bdcf08e353fd35d022705b68e6a903c44a6d6185"
+  "sha256": "8dbd845f18f9b6b04ea8cae3a966d42441e069f1b7d3ec286e270be0cf6437e7"
  },
  "https://www.sbicard.com/en/customer-notices.page": {
   "checked_at": "2026-12-21",
@@ -1566,18 +1566,18 @@
   "sha256": "4a5168b059e409cc12e6f3b76224f407d1c3d49551364f4e57812a69c082625e"
  },
  "https://www.sc.bank.in/credit-cards/rewards-credit-card/": {
-  "checked_at": "2026-12-22",
-  "etag": "\"51739-66332e47806f7-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"51739-6633adfc6d4ad-gzip\"",
   "file": "text/www.sc.bank.in-dc816dc223.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:14:52 GMT",
+  "last_modified": "Tue, 22 Dec 2026 15:46:13 GMT",
   "length": 19852,
   "sha256": "bf501a90e676230b6d1d6fce76da3360e1b03eaad2f32cbcd1f4c9ddebe5abfe"
  },
  "https://www.sc.bank.in/credit-cards/tariffs-and-charges/": {
-  "checked_at": "2026-12-22",
-  "etag": "W/\"3981d-663336990b45d-gzip\"",
+  "checked_at": "2026-12-23",
+  "etag": "\"3981d-6633c15773afd-gzip\"",
   "file": "text/www.sc.bank.in-823eef6d97.txt",
-  "last_modified": "Tue, 22 Dec 2026 06:52:05 GMT",
+  "last_modified": "Tue, 22 Dec 2026 17:12:49 GMT",
   "length": 21938,
   "sha256": "999eac8590bc34b6b254fa02345d2cd72699a7c64ed5f6d25308df1d595c6444"
  },

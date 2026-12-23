@@ -1,14 +1,32 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "changed": [
-  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/freedom-credit-card/freedom-tncs.pdf",
-  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
-  "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf",
-  "https://www.hdfc.bank.in/important-messages"
+  "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.delhi-and-hyderabad-duty-free.html",
+  "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+  "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd",
+  "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
  ],
  "noise": [
-  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card"
+  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card"
  ],
- "failed": [],
- "total": 25
+ "failed": [
+  {
+   "url": "https://offers.smartbuy.hdfc.bank.in/v2/accelerated-earn-rules",
+   "error": "HTTP 403"
+  },
+  {
+   "url": "https://rbi.org.in/notifications_rss.xml",
+   "error": "text shrank 212 -> 0 chars"
+  },
+  {
+   "url": "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home",
+   "error": "HTTP 403"
+  }
+ ],
+ "total": 158
 }
