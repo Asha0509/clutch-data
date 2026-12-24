@@ -1,18 +1,40 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "changed": [
-  "https://www.americanexpress.com/en-in/benefits/amex-offers/offers/membership-rewards-card/retail.delhi-and-hyderabad-duty-free.html",
+  "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+  "https://www.axis.bank.in/cards/credit-card/rupay-credit-card",
   "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
   "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
-  "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
-  "https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd",
+  "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
   "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
  ],
  "noise": [
-  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
   "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card"
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+  "https://www.idfcfirst.bank.in/credit-card/classic",
+  "https://www.idfcfirst.bank.in/credit-card/millennia",
+  "https://www.idfcfirst.bank.in/credit-card/select",
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-rupay-credit-card.html",
+  "https://www.indusind.bank.in/in/en/personal/cards/debit-card/visa-platinum-debit-card.html",
+  "https://www.indusind.bank.in/in/en/personal/cash-credit-legend.html",
+  "https://www.indusind.bank.in/in/en/personal/insurance-on-card.html",
+  "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-petrol-surcharge-waiver.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-platinum-rupay-fuel-surcharge-waiver.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-rupay-cc-cash-credit.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-signature-legend-bonus-rewards-on-spends.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-signatureLegend-BMS.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-travelinsurance.html"
  ],
  "failed": [
   {

@@ -1,10 +1,16 @@
 {
- "date": "2026-12-23",
- "new": {},
- "failed": [
-  {
-   "url": "https://www.sbicard.com/en/personal/credit-cards.html",
-   "error": ""
-  }
- ]
+ "date": "2026-12-24",
+ "new": {
+  "https://www.axis.bank.in/cards/credit-card": [
+   "https://www.axis.bank.in/cards/0b64b9ca-3303-46c1-b472-c8b1530a79ad"
+  ],
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html": [
+   "https://www.indusind.bank.in/in/en/personal/cards/credit-card/cashin-rupay-credit-card.html",
+   "https://www.indusind.bank.in/in/en/personal/cards/credit-card/cashinplus-rupay-credit-card.html"
+  ],
+  "https://www.sbicard.com/en/personal/credit-cards.html": [
+   "https://www.sbicard.com/creditcards/app/service/create-dispute-page"
+  ]
+ },
+ "failed": []
 }

@@ -126,6 +126,8 @@ Careers
  FREE
  Credit Card Against FD
  View All Credit Cards
+ Cashin Credit Card
+ Cashin Plus Credit Card
  Quick Links
  IndusInd Bank Offers
  Debit Card Related
@@ -603,6 +605,8 @@ Careers
  FREE
  Credit Card Against FD
  View All Credit Cards
+ Cashin Credit Card
+ Cashin Plus Credit Card
  Quick Links
  IndusInd Bank Offers
  Debit Card Related
@@ -1406,7 +1410,7 @@ Fuel Surcharge waiver
  Important Messages - IBA
  Corporate Internet Banking
  Cash management Services T&C
- IndusCollect Merchant TnCs
+ Digital Collections Platform
  Roles & Responsibilities for UPI
  Corporate Client Servicing Branch Locations
  Service Providers

@@ -251,27 +251,6 @@ Cruise through toll plazas with FASTag, a cashless, convenient way of paying tol
 Now send money overseas to your family members, friends and other loved ones instantly from the convienence of your home.
  Udyam Registration
 Register for Udyam or update your Udyog Aadhaar and avail priority sector lending benefits by as offered by the Government of India. 
- Vehicle Auction
- Indus EasyWheels
-Pre-owned vehicle sales platform. Now bid for your favorite pre-owned cars and two-wheelers, anytime anywhere.
- Register Now
-Register on Indus EasyWheels completely FREE of cost with just your email ID and phone number
- Login 
-Login to your Indus EasyWheels account
- Blogs
-Detailed analysis, industry news and interesting hacks to help expedite your journey to own your pre-owned vehicle
- View all LIVE auctions
-Search. Bid. Win. Select from our extensive range of pre-owned vehicles
- View all vehicles
-We offer 360 degree vehicle information, inspection report and much more for you to make the right choice.
- View all Two-Wheelers
-View and select from our range of pre-owned two-wheeler vehicle options up for bidding
- View all Cars
-Choose from our range of pre-owned cars vehicle options up for bidding
- FAQs
-Have doubts? Here’s a set of frequently asked questions to help you get started.
- Partner Services
-Enjoy our partner services at discounted rates. Explore now!
  Reach Us
  Help Centre
  Aadhaar Enrolment Branches
@@ -1605,7 +1584,7 @@ Please click here for details
  Important Messages - IBA
  Corporate Internet Banking
  Cash management Services T&C
- IndusCollect Merchant TnCs
+ Digital Collections Platform
  Roles & Responsibilities for UPI
  Corporate Client Servicing Branch Locations
  Service Providers
