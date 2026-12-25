@@ -980,6 +980,7 @@ Rates
  Insurance on Debit Card
 Insurance on Debit Card
 Details of Insurance Cover
+Salary insurance
 How to claim Insurance
 Terms and conditions apply. Click here to view detailed terms and conditions.
 Details of Insurance Cover
@@ -1136,65 +1137,6 @@ All
 Not
 Applicable
 25,000
-Salary A/C- Indus Pioneer, Grande, Exclusive,
- Select
-Pioneer- 52789808,
-52789809,52789810,
-40533820
-Indus
-Comfort
-Pioneer
-10,00,000
-50,000
-3,00,00,000
-15,00,000
-25,000
-Grande- 52789817,
-40534230
-Indus
-Comfort
-Grande
-10,00,000
-50,000
-2,00,00,000
-15,00,000
-25,000
-Exclusive- 43639325,
-43639326, 40534225,
-52789805
-Indus
-Comfort
-Exclusive
-10,00,000
-50,000
-1,00,00,000
-10,00,000
-25,000
-Select- 43639323,
-40533801, 40534223,
-52789806
-Indus
-Comfort
-Select
-10,00,000
-50,000
-1,00,00,000
-10,00,000
-25,000
-Titanium- 52562202,
-52562204, 52562208,
-52562216, 52562217,
-52562218
-Indus Mass
-Comfort
-Account
-below
-Select
-3,00,000
-50,000
-15,00,000
-5,00,000
-25,000
 Classic
 All cards starting
 with 421324
@@ -1318,6 +1260,73 @@ In case of any claim, the claimant should inform IndusInd Bank by visiting the n
 All documents to be submitted within 30 days from the date of intimation to New India Assurance by the bank
 Any claim due to deliberate breach of law would not be payable
 The settlement of claims would be done within 30 days after the receipt of last necessary documents submitted to New India Assurance. Any rejections if done, would be provided with proper reasons
+Salary Insurance
+Card Type
+Debit card starting with
+Account type
+Lost Card Liability
+Purchase Protection
+Air Accident*
+Personal Accident*
+Delay of Checked in Baggage
+Cyber Insurance*
+Salary Account
+Gold - 42168105, 42168121
+Comfort Maxima/ Salary Privilege Easy
+3L
+50k
+Upto 15L
+Upto 5L
+25k
+NA
+Titanium- 52562202, 52562204, 52562208, 52562216, 52562217, 52562218, 52562214
+Comfort Maxima/ Salary Privilege Easy
+3L
+50k
+Upto 15L
+Upto 5L
+25k
+NA
+Comfort Optima/ Salary Privilege Max
+3L
+50k
+Upto 50L
+Upto 15L
+25k
+Upto 10k
+Exclusive- 43639325, 43639326, 40534225, 52789805
+Select- 43639323, 40533801, 40534223, 52789806, 52789813, 52789815
+Comfort Select/Comfort Exclusive/Salary Exclusive/Salary Select
+10L
+50k
+Upto 1 Cr
+Upto 30L
+25k
+Upto 25k
+Grande- 52789817, 40534230
+Comfort Grande/ Salary Grande
+10L
+50k
+Upto 2 Cr
+Upto 40L
+25k
+Upto 50k
+Pioneer- 52789808, 52789809,52789810, 40533820, 40350601, 40350602
+Comfort Pioneer/ Salary Pioneer
+10L
+50k
+Upto 3 Cr
+Upto 50L
+25k
+Upto 1L
+Pioneer Private- 40350605
+Comfort Pioneer Private/ Salary Pioneer Private
+10L
+50k
+Upto 3 Cr
+Upto 50L
+25k
+Upto 1L
 How to claim Insurance:
 In case of any claim, the claimant should inform IndusInd Bank by visiting the nearest branch within 7 days from the date of loss or damage
 The claim to be intimated by IBL to New India Assurance within 7 working days from the date the bank is informed about the loss

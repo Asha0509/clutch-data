@@ -809,6 +809,9 @@ Others
  See more
 Calculators & Tools
  Personal Loan EMI Calculator
+ Simple Interest Calculator
+ Saving Account Interest Calculator
+ Compound Interest Calculator
  Car Loan EMI Calculator
  Home Loan EMI Calculator
  Fixed Deposit Calculator

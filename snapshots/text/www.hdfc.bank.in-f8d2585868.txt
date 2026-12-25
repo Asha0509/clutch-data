@@ -1677,6 +1677,13 @@ Exclusive deals with your card on electronics, travel and shopping!
  Important Messages
  Important Messages
  Important Messages
+Important Update: Discontinuation of SMS Alerts up to ₹500
+Effective 1st January 2027, SMS alerts for UPI transactions of ₹500 or less will be discontinued.
+What will continue:
+SMS alerts for transactions above ₹500.
+Email alerts for all transactions, regardless of amount.
+This applies to UPI transactions done on Debit/Credit cards.
+To continue receiving email alerts, please ensure your registered email ID is updated with HDFC Bank. Click here to update your email ID. Visit your nearest branch for assistance.
 Important Update: NEFT Service Maintenance
 NEFT transactions will be temporarily unavailable on 26th December 2026 (Saturday, between 01:30 AM and 04:00 AM IST) due to scheduled system maintenance. During this period, you can continue to make payments through UPI, IMPS or RTGS. We regret the inconvenience and appreciate your understanding.
 Important Update: IMPS Service Maintenance
