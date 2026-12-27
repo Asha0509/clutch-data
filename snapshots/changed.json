@@ -1,10 +1,12 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "changed": [
-  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
-  "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
+  "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card",
+  "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
  ],
  "noise": [
+  "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
   "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
   "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card"
  ],
