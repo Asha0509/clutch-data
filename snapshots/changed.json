@@ -1,14 +1,28 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "changed": [
-  "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
-  "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+  "https://gokiwi.in/rewards-policy-v2/",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
   "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
  ],
  "noise": [
   "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card"
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
+  "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html",
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-rupay-credit-card.html",
+  "https://www.indusind.bank.in/in/en/personal/cards/debit-card/visa-platinum-debit-card.html",
+  "https://www.indusind.bank.in/in/en/personal/cash-credit-legend.html",
+  "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
+  "https://www.indusind.bank.in/in/en/personal/insurance-on-card.html",
+  "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-petrol-surcharge-waiver.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-platinum-rupay-fuel-surcharge-waiver.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-rupay-cc-cash-credit.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-signature-legend-bonus-rewards-on-spends.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-signatureLegend-BMS.html",
+  "https://www.indusind.bank.in/in/en/personal/tnc-travelinsurance.html"
  ],
  "failed": [
   {
@@ -18,6 +32,10 @@
   {
    "url": "https://offers.smartbuy.hdfc.bank.in/v2/regaliagold/home",
    "error": "HTTP 403"
+  },
+  {
+   "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+   "error": "UnsupportedProtocol"
   }
  ],
  "total": 158
