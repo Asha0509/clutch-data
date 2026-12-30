@@ -27,6 +27,7 @@ Letter spacing:
  Cards
  Accounts View All
  Savings Account
+ Quantum+ Zero Balance Savings Account
  Senior Citizens Savings Account
  FIRST Power Women Savings Account
  Minor Savings Account
@@ -762,6 +763,7 @@ Corporate/Wholesale
 Accounts 
  View All
  Savings Account
+ Quantum+ Zero Balance Savings Account
  Senior Citizens Savings Account
  FIRST Power Women Savings Account
  Minor Savings Account
@@ -924,7 +926,6 @@ Trade & Forex
  BXP - Online Trade Portal
 Loans & Finance 
  View all Business Loans
- Loan Against Property
  Business Loan for Women
  Working Capital Loan
  Inventory Funding
@@ -936,6 +937,7 @@ Loans & Finance
  ECLGS
  ECLGS
  Professional Loan
+ Loan Against Property
  Startups
  Liquidity Management
  Startup Working Capital

@@ -1,17 +1,9 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "new": {
-  "https://www.icici.bank.in/personal-banking/cards/credit-card": [
-   "https://www.icici.bank.in/personal-banking/cards/credit-card/membership-kits"
-  ],
-  "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html": [
-   "https://www.indusind.bank.in/in/en/personal/cards/credit-card/indusInd-bank-kiwi-credit-card.html"
+  "https://www.axis.bank.in/cards/debit-card": [
+   "https://www.axis.bank.in/cards/debit-card/atm-card"
   ]
  },
- "failed": [
-  {
-   "url": "https://www.sbicard.com/en/personal/credit-cards.html",
-   "error": ""
-  }
- ]
+ "failed": []
 }
