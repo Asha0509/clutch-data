@@ -1677,6 +1677,10 @@ Exclusive deals with your card on electronics, travel and shopping!
  Important Messages
  Important Messages
  Important Messages
+Important Update: EPI / Merchant Payment services Maintenance
+EPI / Merchant Payment services will be unavailable on 31st December 2026, from 00:00 hrs to 00:15 hrs (IST). 
+Customers are requested to use alternative payment methods during this period.
+ We regret the inconvenience caused.
 Important Update: Discontinuation of SMS Alerts up to ₹500
 Effective 1st January 2027, SMS alerts for UPI transactions of ₹500 or less will be discontinued.
 What will continue:

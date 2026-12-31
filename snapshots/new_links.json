@@ -1,9 +1,5 @@
 {
- "date": "2026-12-30",
- "new": {
-  "https://www.axis.bank.in/cards/debit-card": [
-   "https://www.axis.bank.in/cards/debit-card/atm-card"
-  ]
- },
+ "date": "2026-12-31",
+ "new": {},
  "failed": []
 }

@@ -120,7 +120,7 @@ preceding card
 anniversary
 year)
 AXIS BANK
-ATLAS Credit 5,000 5,000 Nil
+ATLAS Credit Not Applicable 10,000 Nil
 Card
 1,00,000 1,00,000
 (Burgundy (Burgundy
@@ -164,27 +164,63 @@ year)
 eligible
 spends* of INR
 25,00,000 in
-12,500 (Nil^ for the preceding
-customers with card
-MAGNUS Credit a Burgundy anniversary
-Card Salary Account year) Nil
-opened on or
-after 1st July (Nil^ for
-2026) customers with
-a Burgundy
-Salary Account
-opened on or
-after 1st July
-2026)
+the preceding
+card
+anniversary
+Nil year)
+(Issuance of
+new cards is Effective 1 July
+subject to a 2027:
+minimum Total 15,000
+Relationship (Waived off on
+MAGNUS Credit Value (TRV)** maintaining
+Card of ₹30 lakh or TRV** of INR Nil
+an active 30 Lakh or
+Burgundy above or
+Salary Account meeting the
+with a net applicable
+monthly salary Burgundy
+credit of ₹2 Salary Account
+lakh or above) eligibility and
+net salary
+credit of 2
+Lakh or above
+for at least 9
+out of the
+preceding 12
+months of the
+card
+Axis Bank|Public
+anniversary
+year)
 30,000#
 (Waived on
 eligible
-MAGNUS FOR
 spends* of INR
-BURGUNDY 30,000# Nil#
 30,00,000 in
-Credit Card#
 preceding card
+anniversary
+year)
+Nil#
+(Issuance of
+Effective 1 July
+new cards is
+MAGNUS FOR 2027:
+subject to a
+BURGUNDY 40,000# Nil#
+minimum Total
+Credit Card# (Waived off on
+Relationship
+maintaining
+Value (TRV)**
+TRV** of INR
+of ₹ 75 lakh)
+75 Lakh or
+above for at
+least 9 out of
+the preceding
+12 months of
+the card
 anniversary
 year)
 AXIS BANK
@@ -193,19 +229,19 @@ VISTARA
 INFINITE Credit
 Card
 AXIS BANK
-3,000 0 Nil
 VISTARA
-Axis Bank|Public
+3,000 0 Nil
 SIGNATURE
 Credit Card
 AXIS BANK
 VISTARA 1,500 0 Nil
 Credit Card
 1,500 (Waived
-on spends of
-PRIVILEGE INR 5 lakhs in
-Credit Card 1,500 the preceding Nil
+PRIVILEGE on spends of
+Credit Card 1,500 INR 5 lakhs in Nil
+the preceding
 card
+Axis Bank|Public
 anniversary
 year)
 MILES and
@@ -244,7 +280,6 @@ anniversary
 year)
 MY WINGS
 Credit Card 1,200 500 Nil
-Axis Bank|Public
 250 (Fee for
 MY CHOICE an Image Card Nil
 250
@@ -252,6 +287,7 @@ Credit Card is an additional
 INR 150)
 MY ZONE
 Credit Card 500 500 Nil
+Axis Bank|Public
 200 (Waived
 500 (Waived on
 on spends of
@@ -292,19 +328,19 @@ SIGNATURE Nil in the Nil
 Credit Card preceding card
 anniversary
 year)
-Axis Bank|Public
 1,000 (Waived
 on spends of
 INR 2,00,000
 in the
 preceding card
-anniversary
-year*)
 REWARDS
-1000 * Applicable for Nil
+1000 anniversary Nil
 Credit Card
+year*)
+* Applicable for
 customers who
 have applied
+Axis Bank|Public
 for and been
 issued the Axis
 Bank Rewards
@@ -334,7 +370,6 @@ in the
 Card
 preceding
 year)
-Axis Bank|Public
 1,000 (Waived
 IndianOil Axis on spends of
 Bank Premium 1,000 INR 30,000 in Nil
@@ -351,6 +386,7 @@ Credit Card
 opened on or opened on or
 after 1st July after 1st July
 2026) 2026)
+Axis Bank|Public
 1,000 (Waived
 on eligible
 spends of INR
@@ -372,26 +408,30 @@ Axis Bank
 Axis Bank
 OLYMPUS 20,000 20,000 Nil
 Credit Card
-5,00,000 3,00,000
-Axis Bank 1 card
-(for cards (for cards
-PRIMUS Credit complimentary
-issued after 31 issued after 31
-Card
-Jul 2024) Jul 2024)
-Axis Bank|Public
+1 card
+complimentary
 For each
-1,80,000 1,80,000 subsequent
-(for cards (for cards add-on card
-issued until 31 issued until 31 (upto 4):
-Jul 2024) Jul 2024) 25,000 (for
+5,00,000 3,00,000
+subsequent
+(for cards (for cards
+add-on card
+issued after 31 issued after 31
+(upto 4):
+Axis Bank Jul 2024) Jul 2024)
+25,000 (for
+PRIMUS Credit
 cards issued
+Card 1,80,000 1,80,000
 after 31 Jul
+(for cards (for cards
 2024)
+issued until 31 issued until 31
+Jul 2024) Jul 2024)
 15,000 (for
 cards issued
 until 31 Jul
 2024)
+Axis Bank|Public
 Axis Bank
 SUPERMONEY
 NIL NIL NIL
@@ -411,7 +451,6 @@ BANK Credit NIL NIL NIL
 Card
 ‘Anniversary Year’ refers to the period of 12 months from the date
 of issuance of the card and every 12-month period thereafter.
-Axis Bank|Public
 The bank may choose to run promotional offers from time to time,
 such offers will be governed by the promotional T&Cs
 communicated at the time of application.
@@ -424,9 +463,10 @@ registration transaction, SMS / Email / Communication based
 activation initiated through a web page, Activation initiated through
 Phone Banking via Saksham - OTP validation on IVR, and Any
 specific activation request / consent obtained from the customer.
+Axis Bank|Public
 The above channels are subject to change from time to time based
 on various factors.
-Annual Fee Waiver Criteria
+*Annual Fee Waiver Criteria
 Cashback Credit Card - The spend threshold for annual fee
 reversal will exclude transactions identified under Rent, Wallet and
 Gift Card.
@@ -446,7 +486,6 @@ annual fee reversal will exclude transactions identified under Rent,
 Wallet, Gift Card, Priority Pass, EMI, Government Institutions,
 Utility, Telecom, Utility & Telecom, Insurance, Gold & Jewellery,
 Cash Withdrawals, Reversals, Fees & Charges and Fuel.
-Axis Bank|Public
 Additionally, effective 20 Apr 2024, spends threshold for Annual
 Fee reversal will also exclude transactions identified through
 Merchant Category Codes falling under the following categories:
@@ -455,12 +494,13 @@ for Annual Fee reversal shall also exclude transactions on Gift Card
 category.
 #Applicable only for Burgundy customers maintaining the requisite
 individual Burgundy relationship. For more details, visit
-http://www.axis.bank.in/magnus. By applying for Magnus Credit
+https://www.axis.bank.in/magnus. By applying for Magnus Credit
 Card for Burgundy, you also agree to the Bank’s policy of replacing
 Magnus Credit Card for Burgundy with new Magnus Credit Card in
 case the requisite Burgundy ‘Total Relationship Value’ criteria is not
+Axis Bank|Public
 maintained by the customer. The new Magnus Credit Card will also
-incur Joining and Annual Fee of INR 12,500++.
+incur Joining and Annual Fee of INR 15,000 + GST.
 ^This offering is at the sole discretion of Axis Bank and may be
 revised or withdrawn at any time. Continuation of benefits is subject
 to the customer maintaining the requisite Burgundy relationship as
@@ -473,7 +513,8 @@ funds (AIF), RBI bonds, PPF & NPS. Any product not mentioned
 here is not considered as part of TRV. Demat is not considered as
 part of TRV. Investment products through/with Axis Bank are
 considered in TRV. For more details, please visit Burgundy Private
-Partner - Fees & Charges - Axis Bank.
+Partner - Fees & Charges - Axis Bank. For Magnus and Magnus
+for Burgundy, please visit https://www.axis.bank.in/magnus.
 FINANCE / INTEREST CHARGE (Effective 20th Dec 2024)
 Overdue Interest
 Interest on Cash
@@ -488,7 +529,6 @@ BURGUNDY PRIVATE
 per per per per
 Credit Card
 month annum month annum
-Axis Bank|Public
 PRIDE PLATINUM Credit
 3.75% 55.55% 3.75% 55.55%
 Card, PRIDE
@@ -498,12 +538,13 @@ month annum month annum
 PRIVILEGE Credit Card /
 SELECT Credit Card
 /AXIS BANK ATLAS
-Credit Card / MILES and
-MORE Axis Bank World
-Select Card / MILES and
+Credit Card / MILES and 3.75% 55.55% 3.75% 55.55%
+MORE Axis Bank World per per per per
+Select Card / MILES and month annum month annum
 MORE Axis Bank World
 Card / MY ZONE Credit
 Card / MY CHOICE
+Axis Bank|Public
 Credit Card /MY WINGS
 Credit Card / AXIS BANK
 VISTARA SIGNATURE
@@ -512,11 +553,8 @@ AXIS BANK VISTARA
 Credit Card / PLATINUM
 Credit Card / TITANIUM
 Credit Card / NEO Credit
-3.75% 55.55% 3.75% 55.55%
 Card / AXIS BANK BUZZ
-per per per per
 Credit Card / VISA GOLD
-month annum month annum
 Credit Card / VISA
 SILVER Credit Card /
 INDIAN OIL AXIS BANK
@@ -534,7 +572,6 @@ Credit Card / AXIS BANK
 HORIZON Credit Card/
 Axis Bank CASHBACK
 Credit Card
-Axis Bank|Public
 RESERVE Credit Card /
 MAGNUS Credit Card / 3.0% 42.58% 3.0% 42.58%
 MAGNUS FOR per per per per
@@ -544,20 +581,24 @@ FLIPKART AXIS BANK
 Credit Card /FLIPKART
 AXIS BANK SUPER
 ELITE Credit Card AXIS
+3.75% 55.55% 3.75% 55.55%
 AXIS BANK
+per per per per
 FREECHARGE Credit
+month annum month annum
 Card / AXIS BANK
 FREECHARGE PLUS
 Credit Card / ACE Credit
 Card / AIRTEL AXIS
+Axis Bank|Public
 BANK Credit Card
 /SPICEJET AXIS BANK
 VOYAGE Credit Card /
 SPICEJET AXIS BANK
 VOYAGE BLACK Credit
-Card / Samsung Axis 3.75% 55.55% 3.75% 55.55%
-Bank SIGNATURE Credit per per per per
-Card / Samsung Axis month annum month annum
+Card / Samsung Axis
+Bank SIGNATURE Credit
+Card / Samsung Axis
 Bank INFINITE Credit
 Card / FIBE AXIS BANK
 Credit Card,
@@ -574,25 +615,22 @@ SCAPIA AXIS BANK
 Credit Card / All other
 credit cards
 SECURED GOLD Credit
-3.4% 49.36% 3.4% 49.36%
 Card / SECURED
-per per per per
 SILVER Credit Card /
-month annum month annum
 PLATINUM SECURED
-Axis Bank|Public
 Credit Card / INSTA
 EASY Credit Card / MY
 ZONE EASY Credit Card
-/ PRIVILEGE EASY
-Credit Card / AXIS BANK
-FLIPKART SECURED
+/ PRIVILEGE EASY 3.4% 49.36% 3.4% 49.36%
+Credit Card / AXIS BANK per per per per
+FLIPKART SECURED month annum month annum
 Credit Card / INDIAN OIL
 AXIS BANK EASY Credit
 Card / AXIS Bank Easy
 Gold - Salaried and Axis
 Bank Easy Gold Credit
 Card - Self Employed
+Axis Bank|Public
 12.68% 12.68%
 Axis Bank PRIMUS 1% per 1% per
 per per
@@ -619,16 +657,15 @@ and EMIs (excluding EMIs for Over‑the‑Limit Instant Loan
 on Credit Card from 30th May 2026).
 • The Finance Charges as above will be applicable till the
 date of payment, including the date of payment.
-Axis Bank|Public
 • For Burgundy Private - The One Card, no interest is
 levied on cash withdrawals until the payment due date.
 2) OTHER FEES and CHARGES
 2.5% (Min. INR 500) of the
 cash amount;
-2% (Min. INR 300) of the
+Cash withdrawal Fees** 2% (Min. INR 300) of the
 cash amount; for OLYMPUS
 Credit Card
-Cash withdrawal Fees**
+Axis Bank|Public
 Waived for BURGUNDY PRIVATE
 Credit Card, RESERVE Credit
 Card, MAGNUS Credit Card and
@@ -658,10 +695,11 @@ between INR 10,001 and INR
 INR 1,300 if total payment due is
 greater than INR 50,000
 Additional INR 100 on missing
-Recurring Late Payment Fee payment of Minimum Amount Due
-for all other Credit Cards (MAD) by the due date for two
+payment of Minimum Amount Due
+(MAD) by the due date for two
+Recurring Late Payment Fee
 consecutive cycles. This charge
-Axis Bank|Public
+for all other Credit Cards
 will continue to be applicable for
 every payment cycle until the MAD
 is cleared
@@ -676,6 +714,7 @@ and OLYMPUS Credit Card
 Charge slip Retrieval Fee or
 Waived
 Copy Request Fee
+Axis Bank|Public
 Outstation Cheque Fee Waived
 2% of the payment amount subject
 Cheque return or Dishonour to Min. INR 500.
@@ -698,17 +737,15 @@ SIGNATURE Credit Card,
 PRIVILEGE Credit Card,
 FLIPKART AXIS BANK Credit
 Card, AXIS BANK SUPERMONEY
-Fuel Transaction Surcharge
 RuPay Credit Card, Axis Bank My
 Zone Credit Card, Select Credit
 Card, Axis Bank My Zone Easy
 Credit Card, Axis Bank My Zone
 Instant Credit Card, Fibe Axis Bank
 Credit Card, Reserve Credit Card,
-Magnus Credit Card, Magnus for
+Fuel Transaction Surcharge Magnus Credit Card, Magnus for
 Burgundy Credit Card, Burgundy
 Private Credit Card, up to INR 500
-Axis Bank|Public
 for ACE Credit Card, SAMSUNG
 AXIS BANK SIGNATURE Credit
 Card and AIRTEL AXIS BANK
@@ -721,6 +758,7 @@ Refund not applicable on MILES
 and MORE Axis Bank World Select
 Credit Card, MILES and MORE
 Axis Bank World Credit Card, MY
+Axis Bank|Public
 CHOICE Credit Card, NEO Credit
 Card, AXIS BANK BUZZ Credit
 Card, AXIS BANK VISTARA Credit
@@ -747,7 +785,6 @@ SHOPPERS STOP Credit Card,
 AXIS BANK HORIZON Credit
 Card, IKEA Family Credit Card by
 Axis Bank
-Axis Bank|Public
 1% of transaction amount
 (Refunded for fuel transactions
 between INR 400 to INR 10,000.
@@ -759,6 +796,7 @@ Credit Cardholders are eligible for
 (Only at authorized IndianOil
 outlets)
 1% of transaction amount
+Axis Bank|Public
 (Refunded for fuel transactions up
 to INR 5,000. Maximum benefits up
 to INR 500 per Statement Cycle for
@@ -782,15 +820,16 @@ surcharge (if any) will not be
 waived and will need to be
 borne by the cardholder
 2% of the transaction value for
-Foreign Currency MAGNUS Credit Card and
-Transaction Fee1 MAGNUS FOR BURGUNDY Credit
+MAGNUS Credit Card and
+MAGNUS FOR BURGUNDY Credit
 Card;
-Axis Bank|Public
 1.8% of the transaction value for
 OLYMPUS Credit Card;
 1.5% of the transaction value for
 RESERVE Credit Card;
+Foreign Currency
 Nil for BURGUNDY PRIVATE
+Transaction Fee1
 Credit Card, PRIMUS Credit Card
 and SCAPIA AXIS BANK Credit
 Card;
@@ -799,6 +838,7 @@ INDIGO AXIS BANK PREMIUM
 Credit Card;
 3.50% of the transaction value for
 all other cards
+Axis Bank|Public
 3.5% plus taxes will be
 applicable on each International
 transaction performed in Indian
@@ -825,7 +865,6 @@ Nil for BURGUNDY PRIVATE
 Credit Card, PRIMUS Credit Card
 and SCAPIA AXIS BANK Credit
 Card
-Axis Bank|Public
 1% fee per transaction will be
 applicable on each rental
 transaction. Taxes will be
@@ -840,6 +879,7 @@ cumulative spends of INR 10,000
 or more on wallet loads per
 2024)
 statement cycle
+Axis Bank|Public
 1% fee will be applicable on
 Fuel Transaction Fee5
 cumulative spends of INR 50,000
@@ -866,7 +906,6 @@ Mobile Alerts for Transactions Waived
 Hot listing Charges Waived
 Balance Enquiry Charges Waived
 Replacement Fee Waived
-Axis Bank|Public
 Note: i) GST, as notified by the Government of India, is applicable
 on all fees, interest and other charges, and is subject to change as
 per relevant regulations of the Government of India.
@@ -878,6 +917,7 @@ conversion charges, exchange rate fluctuations, or other
 merchant/network adjustments applicable at the time of settlement.
 The final transaction amount will be updated in your card account
 once the transaction is settled.
+Axis Bank|Public
 iii) The Bank retains the right to alter any charges or fees from time
 to time, or to introduce any new charges or fees, as it may deem
 appropriate, with due intimation of at least one month to the
@@ -903,7 +943,6 @@ charges, which are not linked to the Bank.
 ***Over-limit Fee: The Bank may approve certain transactions
 attempted by the Cardholder which are over and above the Credit
 limit subject to internal policy, eligibility with respect to transaction,
-Axis Bank|Public
 customer profile and customer consent. If the outstanding amount
 exceeds the Credit Limit, an over limit-fee of 2.5% of the over-limit
 amount (subject to a minimum of INR 500) will be levied. Interest,
@@ -916,6 +955,7 @@ converted into Indian Rupees. The conversion will take place on
 the date the transaction is settled with Axis Bank, which may not
 be the same date on which the transaction was made. If the
 transaction is not in US Dollars, the conversion will be made
+Axis Bank|Public
 through US Dollars, by converting the charged amount into US
 Dollars and then by converting the US Dollar amount into Indian
 Rupees. Unless a specific rate is required by applicable law, the
@@ -942,7 +982,6 @@ Mark-up fee of plus taxes will be levied on the transaction amount.
 DCC Mark-up fee to be levied is as below:
 Card Type DCC Mark-up Fee
 Axis Bank Retail Credit Cards 3.5%
-Axis Bank|Public
 IndiGo Premium Credit Card 2.5%
 Magnus & Magnus for Burgundy
 2%
@@ -956,6 +995,7 @@ BANK Credit Card
 MCC 6513, a rent surcharge fee of 1% per transaction will be levied
 on the transaction amount. Taxes will be applicable as notified by
 Government of India. For example - If you pay INR 20,000 on a
+Axis Bank|Public
 third-party rent payment platform using your Axis Bank credit card,
 1% of transaction amount i.e., INR 200 plus taxes will be charged
 as surcharge fee. This is applicable on each transaction.
@@ -980,7 +1020,6 @@ transactions) is INR 50,000, 1% of transaction amount i.e., INR 500
 plus taxes will be charged as surcharge fee. Similarly, assuming
 your cumulative spends on fuel transactions in a particular
 statement cycle is INR 30,000, then no surcharge will be levied.
-Axis Bank|Public
 6Education Transaction fee: For each education payment
 identified through MCC 8211, 8220, 8241, 8244, 8249, 8299, made
 via third party apps like, a surcharge fee of 1% will be levied on the
@@ -993,6 +1032,7 @@ Payments and transactions made directly through education
 institutional websites, or their POS machines will not incur this fees.
 7Utility Transaction fee: 1% fee will be applicable on cumulative
 spends of INR 25,000 or more on utilities payments per statement
+Axis Bank|Public
 cycle. Transactions on Utilities are identified through 4814, 4899,
 4900. Taxes will be applicable as notified by Government of India.
 For example - In a statement cycle, if your total spends on utilities
@@ -1017,7 +1057,6 @@ Interest is levied on all transactions that are carried out during the
 time the customer uses the revolving facility (has revolving credit
 and has paid less than Total Amount Due in previous month). An
 illustration for the same is provided below:
-Axis Bank|Public
 • Statement Cycle – 12th to 11th of every month
 • Statement Generation Date – 11th of every month
 • Interest Rate – 3.75% per month
@@ -1028,6 +1067,7 @@ a purchase of INR500 is made on 30th Mar followed by a cash
 withdrawal for INR4,000 on 2nd Apr. Statement for INR5,148.19 will
 be generated on 11th Apr with due date of 1st May with the following
 components:
+Axis Bank|Public
 Transaction Amount
 Date Explanation
 Type (INR )
@@ -1058,7 +1098,6 @@ Minimum Amount Due (MAD) for this cycle will be INR 738.19.
 MAD calculation is as follows MAD= 2%*(500+4,000) +
 (500+90+49.32+8.88)= INR 738.19.
 Cycle 2: 12th Apr to 11th May
-Axis Bank|Public
 Suppose a new purchase is made for INR 2,500 on 1st May and
 MAD payment is made on 15th Apr, then the statement generated
 on 11th May with due date of 31st May will consist of following
@@ -1074,6 +1113,7 @@ previous Minimum
 Payment 738.19 Cr
 Amount Due = INR
 15th Apr 738.19
+Axis Bank|Public
 Purchases made on
 Purchase 2,500 Dr
 1st May credit card
@@ -1103,7 +1143,6 @@ May
 11th Apr
 49.32 to 15th 5 49.32*5*3.75%*12/365 0.30
 Apr
-Axis Bank|Public
 16th Apr
 4,410 to 11th 26 4,410*26*3.75%*12/365 141.36
 May
@@ -1119,6 +1158,7 @@ full payment of previous closing balance i.e. INR 7,152.81 is
 made on 25th May, before due date. Another purchase of INR
 5,000 is made on 31st May. Statement generated on 11th June will
 consist of following components:
+Axis Bank|Public
 Transaction Amount
 Date Explanation
 Type (INR )
@@ -1146,7 +1186,6 @@ Closing Balance 6,164.14 Dr Total Payment Due
 Interest Charged consists of following components, interest is
 charged on all previous dues and fresh transactions till date of full
 payment of previous dues:
-Axis Bank|Public
 No.
 Balance Interest
 Period of Calculation
@@ -1170,6 +1209,7 @@ May
 Interest
 139.10
 Charged
+Axis Bank|Public
 Minimum Amount Due (MAD)-
 The monthly payment should cover at least the MAD. Any unpaid
 MAD from the previous statements will also be added to the current
@@ -1191,7 +1231,6 @@ No. Date (INR) Db Contribution MAD (INR)
 25th
 a Purchase 5,000 Db 2% 100
 Sep
-Axis Bank|Public
 1st
 b Joining Fee 1,000 Db 100% 1,000
 Oct
@@ -1219,6 +1258,7 @@ h 6.66 Db 100% 6.66
 Oct Interest
 Total Due (INR) 8,813.65
 Minimum Amount Due (MAD) 1,953.65
+Axis Bank|Public
 MAD = 2%*(5,000+2,000) +
 100%*(1,000+180+500+90+36.99+6.66) = 1,953.65
 Minimum Amount Due will be INR1,953.65
@@ -1846,7 +1886,7 @@ issues/Cards-Credit-BlockReplaceCreditCard-1.aspx
 The lost card option is provided as option – 0 on the following
 numbers: 1800 4030 and 1800 8911 (Both Toll-Free). Domestic
 customers calling the bank from outside of India can call us on
-+91 6802 6802 (Chargeable).
++91 80 6802 6802 (Chargeable).
 A Police Complaint / First Information Report (FIR) must be
 lodged immediately with the nearest police station, a copy of
 which must be submitted to the Bank. In case of misuse, the
@@ -2393,9 +2433,9 @@ Customer Services
 1800 4030 or 1800 8911(both toll-free) accessible from any
 landline or cell phone in India
 For Burgundy Private cards: 1800 210 8888 (toll-free)
-For premium cards: Vistara Infinite, Reserve, Select, Atlas,
-Miles and More World Select and Infinite, please contact at:
-1800 419 0065
+For premium cards: Magnus, Magnus for Burgundy, Vistara
+Infinite, Reserve, Select, Atlas, Miles and More World
+Select and Infinite, please contact at: 1800 419 0065
 To call us from outside India: +91 80 6802 6802 or +91 40 4886
 8888
 E-mail ID for ACE Credit Card: service.acecard@axis.bank.in
@@ -2410,8 +2450,8 @@ Airoli Knowledge Park, Airoli, Navi Mumbai - 400 708. E-mail ID:
 nodal.officer@axis.bank.in, Ph. 91-080-61865200. Timings:
 9:30am to 5:30pm (Monday to Friday)
 9:30am to 2:00pm (Saturday) Except Banking Holidays
-Grievance Redressal Officer-Digital Lending
-Name: Mr. Ashish Rajput
+Grievance Redressal Officer - Digital Lending
+Name: Mr. Jagdish Panjumal Raikhanghar
 Designation: Assistant Vice President
 Address: Axis Bank Limited, NPC1, 5th Floor, Gigaplex, Plot No
 I.T.5. MIDC. Airoli Knowledge Park, Airoli, Navi Mumbai 400708
