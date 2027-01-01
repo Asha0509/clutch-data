@@ -281,8 +281,8 @@ Issue with our Services? Let us help you out
 Offers
 Rates
 Savings Account (up to)6%*
-Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.85%*
+Fixed Deposit7.40%*
+Fixed Deposit Sr. Citizen8.00%*
 Quick Links
 V-KYC
 Re-KYC
@@ -444,8 +444,8 @@ Grievance Redressal
  Rates
  Rates
 Savings Account (up to)6%*
-Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.75%*
+Fixed Deposit7.40%*
+Fixed Deposit Sr. Citizen8.00%*
  Quick Links
  Quick Links
  V-KYC
@@ -608,8 +608,8 @@ Grievance Redressal
  Rates
  Rates
 Savings Account (up to)6%*
-Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.75%*
+Fixed Deposit7.40%*
+Fixed Deposit Sr. Citizen8.00%*
  Quick Links
  Quick Links
  V-KYC
@@ -772,8 +772,8 @@ Grievance Redressal
  Rates
  Rates
 Savings Account (up to)6%*
-Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.75%*
+Fixed Deposit7.40%*
+Fixed Deposit Sr. Citizen8.00%*
  Quick Links
  Quick Links
  V-KYC
@@ -936,8 +936,8 @@ Grievance Redressal
  Rates
  Rates
 Savings Account (up to)6%*
-Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.75%*
+Fixed Deposit7.40%*
+Fixed Deposit Sr. Citizen8.00%*
  Quick Links
  Quick Links
  V-KYC
@@ -1100,8 +1100,8 @@ Grievance Redressal
  Rates
  Rates
 Savings Account (up to)6%*
-Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.75%*
+Fixed Deposit7.40%*
+Fixed Deposit Sr. Citizen8.00%*
  Quick Links
  Quick Links
  V-KYC
@@ -1264,8 +1264,8 @@ Grievance Redressal
  Rates
  Rates
 Savings Account (up to)6%*
-Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.75%*
+Fixed Deposit7.40%*
+Fixed Deposit Sr. Citizen8.00%*
  Quick Links
  Quick Links
  V-KYC
@@ -1428,8 +1428,8 @@ Grievance Redressal
  Rates
  Rates
 Savings Account (up to)6%*
-Fixed Deposit7.25%*
-Fixed Deposit Sr. Citizen7.75%*
+Fixed Deposit7.40%*
+Fixed Deposit Sr. Citizen8.00%*
  Quick Links
  Quick Links
  V-KYC

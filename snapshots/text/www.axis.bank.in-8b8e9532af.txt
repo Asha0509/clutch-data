@@ -597,7 +597,7 @@ Best Seller
 Flipkart Axis
  Bank Credit Cards 
 Axis Bank My
- Zone Credit Card Lifetime Free
+ Zone Credit Card 
 Neo Credit
  Card Lifetime Free
 Axis Bank
@@ -626,7 +626,7 @@ Axis Bank
 IndianOil Axis
  Bank Credit Card
 Axis Bank My
- Zone Credit Card Lifetime Free
+ Zone Credit Card 
 Flipkart Axis
  Bank Credit Card 
 Airtel Axis
@@ -634,7 +634,7 @@ Airtel Axis
 Axis HORIZON Credit Card
 Privilege Credit Card Lifetime Free
 Axis Bank My
- Zone Credit Card Lifetime Free
+ Zone Credit Card 
 Neo Credit
  Card Lifetime Free
 Privilege Credit Card Lifetime Free
@@ -3247,7 +3247,8 @@ WITH YOU EVERY STEP
 OF THE WAY
 More Benefits
 Annual Fee Waiver
-Annual fee of ₹12,500 + Taxes waived off* on spend of ₹25 Lakhs in preceding year.
+Annual fee of ₹12,500 + Taxes waived off* on spend of ₹25 Lakhs in preceding year (effective till 30th June, 2027); w.e.f. 1st July, 2027 Annual Fee of ₹15,000 + Taxes will be waived off on maintaining the TRV criteria or maintaining salary credit in Burgundy salary account
+Magnus Credit Card for Burgundy holders Annual Fee of Rs. 30,000 + Taxes waived off on spend of Rs. 30 Lakhs in preceding year (effective till 30th June, 2027); w.e.f. 1st July, 2027 Annual Fee of ₹40,000 + Taxes will be waived off on maintaining the TRV criteria
  Know More
 Benefits on fees and charges
 Lowered interest rate of 3% on extended credit.
@@ -3257,15 +3258,16 @@ Fuel surcharge waiver of 1% for transactions between ₹400 to ₹4000 (Capped a
  10 + GST instead of 1% + GST).
  Know More
 Rewards program
-Earn 12 EDGE Reward points per ₹200 on spends up to ₹1.50 Lakhs and 35 EDGE Reward points per ₹200 on incremental spends above ₹1.50 lakhs in a calendar month.
-5X Reward points on spends via Travel EDGE.
-Earn 2 partner# miles for every 5 EDGE Reward points across 20 travel partners.
+Earn 12 EDGE Reward points per ₹200 on spends up to ₹1.50 Lakhs and 24^ EDGE REWARD Points* per ₹200 on incremental spends above ₹1.50 Lakhs in a calendar month.
+5X Reward points on spends via Travel EDGE^.
+Dynamic EDGE REWARD Point conversion rates across multiple airline and hotel loyalty partners.
  Know More
-*35 EDGE reward points are capped on spends up to your assigned credit card limit + ₹1.50 Lakhs per calendar month.
-#Customers holding new Magnus Credit Card for Burgundy will earn up to 4 partner miles for every 5 EDGE Reward points across 20 travel partners.
-Know more about the eligibility criteria to apply for MAGNUS Credit Card for Burgundy
-Magnus Credit Card for Burgundy holders Annual Fee of Rs. 30,000 + Taxes waived off on spend of Rs. 30 Lakhs in preceding
-year
+*on spends done on eligible merchant categories.
+^ w.e.f.1 January 2027 
+Effective 1st January, 2027
+24 EDGE Reward points are capped at 20,000 Points per calendar month for Magnus Credit Card and 40,000 Points for Magnus Credit Card for Burgundy or on eligible spends equivalent to the assigned credit limit + ₹1.5 Lakhs per calendar month, whichever is lower. Thereafter, earn 12 EDGE REWARD Points per ₹200 spent.
+5X Reward Points are capped at Travel EDGE bookings of up to ₹50,000 on Magnus Credit Card and ₹1,00,000 on Magnus Credit Card for Burgundy cumulatively in a calendar month. Thereafter, you will earn 12 EDGE REWARD Points per ₹200 spent.
+Know more about the eligibility criteria to apply for MAGNUS Credit Card for Burgundy 
 Your Axis Magnus Credit Card awaits you!Check Eligibility
 Know
  your Axis Bank Magnus Credit Card
@@ -3413,6 +3415,8 @@ Details of SEBI registration
 Unclaimed Assets Portal
 CBG list of DSAs
 Wheels list of DSAs
+Mortgages List of DSAs
+Consumers List of DSAs
 Our Offerings
 Savings Account
 Digital Current Account

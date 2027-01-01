@@ -1,5 +1,13 @@
 {
- "date": "2026-12-31",
- "new": {},
+ "date": "2027-01-01",
+ "new": {
+  "https://www.axis.bank.in/cards/debit-card": [
+   "https://www.axis.bank.in/cards/05a76056-71b7-45ad-9ce7-52032f87bbe1",
+   "https://www.axis.bank.in/cards/5c957a55-8b34-421b-81bb-0968e8a760d5"
+  ],
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards": [
+   "https://www.rbl.bank.in/list-of-bc-for-credit-cards"
+  ]
+ },
  "failed": []
 }

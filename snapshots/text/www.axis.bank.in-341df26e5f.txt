@@ -597,7 +597,7 @@ Best Seller
 Flipkart Axis
  Bank Credit Cards 
 Axis Bank My
- Zone Credit Card Lifetime Free
+ Zone Credit Card 
 Neo Credit
  Card Lifetime Free
 Axis Bank
@@ -607,7 +607,7 @@ Axis Bank
 IndiGo Axis Bank 
  Credit Card 
 Axis Bank My Zone Credit
- Card Lifetime Free
+ Card 
 Privilege
  Credit Card Lifetime Free
 Neo Credit Card Lifetime Free
@@ -626,7 +626,7 @@ Axis Bank
 IndianOil Axis
  Bank Credit Card
 Axis Bank My
- Zone Credit Card Lifetime Free
+ Zone Credit Card 
 Flipkart Axis
  Bank Credit Card 
 Airtel Axis
@@ -634,7 +634,7 @@ Airtel Axis
 Axis HORIZON Credit Card
 Privilege Credit Card Lifetime Free
 Axis Bank My
- Zone Credit Card Lifetime Free
+ Zone Credit Card 
 Neo Credit
  Card Lifetime Free
 Privilege Credit Card Lifetime Free
@@ -2565,7 +2565,6 @@ Annual Fee: ₹0
  Apply Now
  Lifestyle
  Fuel
- UPI card
  Co-branded
  Entertainment
  INDIANOIL AXIS BANK Credit Card
@@ -2576,9 +2575,10 @@ Joining Fee: ₹500
 Annual Fee: ₹500
  Know More
  Apply Now
+ Best Seller
  Lifestyle
+ Travel
  Fuel
- Fee waiver
  Shopping
  Food & Dining
  Entertainment
@@ -2586,10 +2586,8 @@ Annual Fee: ₹500
 Complimentary Sony LIV Premium subscription for 1 Year worth ₹1499
 Flat ₹120 off* on Swiggy; twice a month 
 Enjoy complimentary airport lounge access* (4 times per year)
-Lifetime free offer valid till 31st December 
-Joining Fee: ₹0
-Annual Fee: ₹0
- (This card is currently Lifetime Free on the Visa Network) 
+Joining Fee: ₹500
+Annual Fee: ₹500
  Know More
  Apply Now
  Lifestyle
@@ -2607,7 +2605,6 @@ Annual Fee: ₹0
  Apply Now
  Best Seller
  Travel
- UPI card
  Co-branded
  IndiGo Axis Bank Credit Card
 Welcome & Renewal benefit vouchers worth 1200 IndiGo BluChips on fee payment
@@ -2870,6 +2867,8 @@ Details of SEBI registration
 Unclaimed Assets Portal
 CBG list of DSAs
 Wheels list of DSAs
+Mortgages List of DSAs
+Consumers List of DSAs
 Our Offerings
 Savings Account
 Digital Current Account
