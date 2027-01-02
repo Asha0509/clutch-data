@@ -931,7 +931,7 @@ Commercial Vehicle & Construction
 Personal Loan
 Personal Loan Interest Rates
 Personal Loan Eligibility Calculator
-EMI Calculator
+Personal Loan EMI Calculator
 Explore
  MoreApply now
 Axis Bank Personal Loan. Your
@@ -958,9 +958,9 @@ Car Loan EMI Calculator
 Track your application
 Digital Lending Products 
 Home Loan
-Eligibility Calculator
-EMI Calculator
-Interest Rates
+Home Loan Eligibility Calculator
+Home Loan EMI Calculator
+Home Loan Interest Rates
 Types of Home Loan
 Balance Transfer
 Top-up Home Loan
@@ -1476,7 +1476,7 @@ Learn
  Concepts
 Financial Firsts
 Blogs
-Plan-o-meter 
+Calculators 
 Open
  Dialogue Podcast
 Life

@@ -1,12 +1,11 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "new": {
-  "https://www.axis.bank.in/cards/debit-card": [
-   "https://www.axis.bank.in/cards/05a76056-71b7-45ad-9ce7-52032f87bbe1",
-   "https://www.axis.bank.in/cards/5c957a55-8b34-421b-81bb-0968e8a760d5"
-  ],
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards": [
-   "https://www.rbl.bank.in/list-of-bc-for-credit-cards"
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html": [
+   "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/add-on-credit-card-spending-controls-benefits-and-eligibility.html",
+   "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/arijit-singh-tour-2027-dates-tickets-kotak-card-benefits.html",
+   "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/recurring-payments-after-credit-card-renewal-or-replacement.html",
+   "https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/why-international-online-credit-card-payments-fail.html"
   ]
  },
  "failed": []
